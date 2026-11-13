@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Connectia · Recursos Humanos</title>
+<style>
+@font-face{font-family:'CH';src:url('fonts/CooperHewitt-Book.otf');font-weight:400}
+@font-face{font-family:'CH';src:url('fonts/CooperHewitt-Bold.otf');font-weight:700}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:'CH',Helvetica,Arial,sans-serif;color:#231F20;background:#fff;display:flex;flex-direction:column;min-height:100vh}
+.franja{height:10px;background:#872B90}
+main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 24px}
+.card{max-width:640px;width:100%;text-align:center}
+.eyebrow{color:#872B90;font-weight:700;font-size:12px;letter-spacing:3px;text-transform:uppercase;margin:0 0 18px}
+h1{font-weight:700;font-size:clamp(28px,5vw,42px);line-height:1.12;margin:0 0 22px}
+.frase{font-size:clamp(18px,2.6vw,22px);line-height:1.5;color:#231F20;margin:0 0 18px}
+p{font-size:17px;line-height:1.6;color:#4a444e;margin:0 0 14px}
+.lema{font-weight:700;color:#872B90;font-size:clamp(20px,3vw,26px);line-height:1.35;margin:30px 0 0}
+footer{padding:36px 24px 44px;text-align:center}
+footer img{height:46px;width:auto}
+footer .slogan{display:block;margin-top:10px;color:#872B90;font-style:italic;font-size:15px;letter-spacing:.5px}
+.oculto{display:none}
+</style>
+</head>
+<body>
+<div class="franja"></div>
+<main>
+  <div class="card">
+    <section id="acepta" class="oculto">
+      <p class="eyebrow">Oferta aceptada</p>
+      <h1>¡Bienvenida a Connectia<span class="nom"></span>!</h1>
+      <p class="frase">Las grandes historias empiezan con una decisión valiente. Hoy tomaste la tuya, y lo que construyamos juntos va a dejar huella.</p>
+      <p>Gracias por aceptar nuestra oferta. Recursos Humanos te contactará muy pronto con los siguientes pasos para tu incorporación.</p>
+      <p class="lema">Bienvenida a una nueva forma de trabajar, conectemos juntos.</p>
+    </section>
+    <section id="rechaza" class="oculto">
+      <p class="eyebrow">Respuesta recibida</p>
+      <h1>Gracias por tu tiempo<span class="nom"></span></h1>
+      <p class="frase">Valoramos mucho el tiempo y la confianza que le dedicaste a este proceso.</p>
+      <p>Respetamos tu decisión y te deseamos todo el éxito en tus próximos proyectos. Las puertas de Connectia quedan abiertas.</p>
+    </section>
+    <section id="error" class="oculto">
+      <p class="eyebrow">Recursos Humanos</p>
+      <h1>No pudimos registrar tu respuesta</h1>
+      <p>La liga no es válida o ya fue utilizada. Por favor responde directamente al correo que recibiste.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <img src="../assets/logo/connectia-purple.png" alt="connectia">
+  <span class="slogan">everything is connected</span>
+</footer>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), r=q.get('r'), n=(q.get('n')||'').replace(/[<>&"]/g,'').slice(0,40);
+  var id = r==='acepta' ? 'acepta' : (r==='rechaza' ? 'rechaza' : 'error');
+  document.getElementById(id).classList.remove('oculto');
+  if(n){ document.querySelectorAll('#'+id+' .nom').forEach(function(e){ e.textContent=', '+n; }); }
+})();
+</script>
+</body>
+</html>
