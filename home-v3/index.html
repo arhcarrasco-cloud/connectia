@@ -1,391 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Connectia — La ciudad es el medio. La cultura es el mensaje.</title>
-<meta name="description" content="Connectia: OOH, Print (flotillas e impresión 3D), Creatividad y Experiencias. Cuatro unidades, un solo cerebro creativo. CDMX desde 2018.">
-<meta name="theme-color" content="#0B0A0E">
-<meta property="og:title" content="Connectia — everything is connected">
-<meta property="og:description" content="OOH · Print · Creatividad · Experiencias. Una agencia creativa que no amplifica marcas: las vuelve cultura.">
-<meta property="og:image" content="assets/img/ooh_hamburgo.jpg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Connectia — everything is connected</title>
+<meta name="description" content="Connectia: OOH, Print, Creatividad y Experiencias. CDMX, Monterrey y Guadalajara.">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#07060A">
 <link rel="icon" href="assets/logo/favicon.png">
-<link rel="preload" href="assets/fonts/Coplette.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/CooperHewitt-Book.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="assets/fonts/CooperHewitt-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
 </head>
-<body>
-
-<div class="loader" id="loader"><canvas id="loaderCanvas"></canvas><img src="assets/logo/connectia-white.png" alt="connectia"></div>
-<div class="cursor" id="cursor"><span>Ver</span></div>
-<div class="preview" id="preview">
-  <video data-u="ooh" src="assets/video/u_ooh.mp4" poster="assets/video/u_ooh_poster.jpg" muted loop playsinline preload="none"></video>
-  <video data-u="pr" src="assets/video/u_pr.mp4" poster="assets/video/u_pr_poster.jpg" muted loop playsinline preload="none"></video>
-  <video data-u="cr" src="assets/video/u_cr.mp4" poster="assets/video/u_cr_poster.jpg" muted loop playsinline preload="none"></video>
-  <video data-u="ex" src="assets/video/u_ex.mp4" poster="assets/video/u_ex_poster.jpg" muted loop playsinline preload="none"></video>
-</div>
-
-<!-- NAV -->
-<header class="nav" id="nav">
-  <a href="#top" class="nav__logo" aria-label="Connectia"><img src="assets/logo/connectia-white.png" alt="connectia"></a>
-  <nav class="nav__links">
-    <a href="#ooh"><sup>01</sup>OOH</a>
-    <a href="#print"><sup>02</sup>Print</a>
-    <a href="#creatividad"><sup>03</sup>Creatividad</a>
-    <a href="#experiencias"><sup>04</sup>Experiencias</a>
-  </nav>
-  <a href="#contacto" class="btn"><i></i>Hablemos</a>
-  <button class="nav__burger" id="burger" aria-label="Menú"><span></span><span></span></button>
+<body data-page="home">
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="nav__logo" href="" aria-label="Connectia, inicio"><img src="assets/logo/connectia-white.png" alt="connectia" width="884" height="445"></a>
+  <ul class="nav__units"><li><a href="ooh/" class=""><sup>01</sup>OOH</a></li><li><a href="print/" class=""><sup>02</sup>Print</a></li><li><a href="creatividad/" class=""><sup>03</sup>Creatividad</a></li><li><a href="experiencias/" class=""><sup>04</sup>Experiencias</a></li></ul>
+  <a class="nav__cta" href="#contacto"><i></i>Hablemos</a>
+  <button class="nav__burger" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
 </header>
-<div class="mmenu" id="mmenu">
-  <div>
-    <a class="big" href="#ooh"><sup>01</sup>OOH</a>
-    <a class="big" href="#print"><sup>02</sup>Print</a>
-    <a class="big" href="#creatividad"><sup>03</sup>Creatividad</a>
-    <a class="big" href="#experiencias"><sup>04</sup>Experiencias</a>
-  </div>
-  <a href="#contacto" class="btn btn--solid"><i></i>hola@connectia.mx</a>
-</div>
+<nav class="menu" aria-label="Unidades"><a href="ooh/"><sup>01</sup>OOH</a><a href="print/"><sup>02</sup>Print</a><a href="creatividad/"><sup>03</sup>Creatividad</a><a href="experiencias/"><sup>04</sup>Experiencias</a><a href="#contacto"><sup>05</sup>Contacto</a><a class="menu__mail" href="mailto:hola@connectia.mx">hola@connectia.mx</a></nav>
+<main>
+  <section class="intro" aria-label="Connectia">
+    <div class="intro__brand">
+      <h1 class="sr">Connectia</h1>
+      <img src="assets/logo/connectia-white.png" alt="connectia" width="884" height="445">
+      <p class="slogan">everything is connected</p>
+    </div>
+    <div class="scrollcue"></div>
+    <div class="intro__units"><span>OOH</span><span>Print</span><span>Creatividad</span><span>Experiencias</span></div>
+  </section>
 
-<main id="top">
+  <section class="galaxy" aria-label="Unidades de negocio">
+    <div class="galaxy__head"><p>Cuatro unidades · una sola red</p></div>
+    
+    <a class="const" data-u="ooh" href="ooh/">
+      <span class="const__media"><video data-src="assets/video/ooh_s.mp4" muted loop playsinline preload="none" poster="assets/video/ooh_poster.jpg"></video></span>
+      <span class="const__label"><sup>01</sup><b>OOH</b><em>Muros · Landmarks · Espectaculares · Pantallas</em></span>
+    </a>
+    <a class="const" data-u="print" href="print/">
+      <span class="const__media"><video data-src="assets/video/print_s.mp4" muted loop playsinline preload="none" poster="assets/video/print_poster.jpg"></video></span>
+      <span class="const__label"><sup>02</sup><b>Print</b><em>Branding de flotillas · Impresión 3D</em></span>
+    </a>
+    <a class="const" data-u="creatividad" href="creatividad/">
+      <span class="const__media"><video data-src="assets/video/creatividad_s.mp4" muted loop playsinline preload="none" poster="assets/video/creatividad_poster.jpg"></video></span>
+      <span class="const__label"><sup>03</sup><b>Creatividad</b><em>Producción y creatividad</em></span>
+    </a>
+    <a class="const" data-u="experiencias" href="experiencias/">
+      <span class="const__media"><video data-src="assets/video/experiencias_s.mp4" muted loop playsinline preload="none" poster="assets/video/experiencias_poster.jpg"></video></span>
+      <span class="const__label"><sup>04</sup><b>Experiencias</b><em>Taller BTL · Tecnología</em></span>
+    </a>
+  </section>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero__media">
-    <video id="heroVideo" autoplay muted loop playsinline poster="assets/video/hero_poster.jpg">
-      <source src="assets/video/hero_m.mp4" type="video/mp4" media="(max-width: 700px)">
-      <source src="assets/video/hero.mp4" type="video/mp4">
-    </video>
-  </div>
-  <div class="hero__shade"></div>
-  <div class="hero__grain"></div>
-  <div class="hero__content">
-    <div class="hero__top">
-      <span class="eyebrow fade-up">Connectia · CDMX · desde 2018</span>
+  <section class="reel">
+    <div class="sec__head" style="margin-bottom:clamp(30px,4vw,56px)">
+      <div><p class="eyebrow rv">Trabajo reciente</p><h2 class="h2 rv d1">De la calle<br>a la cancha.</h2></div>
+      <p class="lead rv d2">Walmart, Kavak, Lala, Banamex y Consomate. Cada proyecto conecta varias unidades en una sola campaña.</p>
     </div>
-    <h1>
-      <span class="ln"><span>La ciudad es el medio.</span></span>
-      <span class="ln"><span class="tint">La cultura, el mensaje.</span></span>
-    </h1>
-    <div class="hero__bottom fade-up" style="transition-delay:.5s">
-      <p>OOH, Print, Creatividad y Experiencias bajo un mismo techo. Una agencia creativa que no amplifica marcas: <em>las vuelve cultura</em>.</p>
-      <div class="hero__meta">Out of Noise<br><span class="slogan">everything is connected</span></div>
-      <div class="hero__scroll" aria-hidden="true"></div>
-    </div>
-  </div>
-</section>
+    <div class="reel__frame rv"><video data-auto data-src="assets/video/reel.mp4" data-src-m="assets/video/reel_s.mp4" muted loop playsinline preload="none" poster="assets/video/reel_poster.jpg"></video></div>
+    <div class="reel__cap"><div class="reel__chips"><button class="on" data-v="assets/video/reel.mp4">Todo</button><button data-v="assets/video/ooh.mp4">OOH</button><button data-v="assets/video/print.mp4">Print</button><button data-v="assets/video/creatividad.mp4">Creatividad</button><button data-v="assets/video/experiencias.mp4">Experiencias</button></div><span>Proyectos reales</span></div>
+  </section>
 
-<!-- MANIFIESTO -->
-<section class="manifesto">
-  <div class="wrap">
-    <div class="manifesto__grid">
-      <span class="eyebrow rv">Manifiesto</span>
-      <p class="manifesto__txt" id="manifesto">No compramos inventario: curamos presencia. Llevamos la marca al muro, a la calle, a la flotilla, a la cancha y a la pantalla, y la hacemos hablar el idioma de su audiencia. Pensamos, producimos e instalamos con equipo y taller propios. Out of Noise.</p>
-    </div>
-    <div class="facts">
-      <div class="fact rv"><b data-count="2018">2018</b><p>Construyendo presencia de marca en la ciudad.</p></div>
-      <div class="fact rv rv-d1"><b><span data-count="35">35</span></b><p>Unidades de flotilla rotuladas para Walmart de México en CDMX, Guadalajara y Monterrey.</p></div>
-      <div class="fact rv rv-d2"><b><span data-count="108">108</span><small>m</small></b><p>De lona en la Mega Valla de Churubusco.</p></div>
-      <div class="fact rv rv-d3"><b><span data-count="500">500</span><small>m²</small></b><p>De centro de producción: impresión, rotulación y fabricación.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ÍNDICE DE UNIDADES -->
-<section class="units" id="unidades">
-  <canvas class="const" id="constCanvas"></canvas>
-  <div class="wrap">
-    <div class="units__head">
-      <div>
-        <span class="eyebrow rv">Unidades de negocio</span>
-        <h2 class="h2 mask"><span>Cuatro unidades. Un solo cerebro creativo.</span></h2>
-      </div>
-      <p class="rv">Cada unidad opera con su equipo y su oficio. Juntas resuelven la campaña completa: de la idea al vinil, del muro a la experiencia.</p>
-    </div>
-    <ul class="ulist" id="ulist">
-      <li class="urow" data-u="ooh"><a href="#ooh">
-        <span class="n">01</span><span class="t">OOH</span>
-        <span class="d"><b>Out of Noise</b>Landmarks, muros, espectaculares y pantallas en los corredores que mueven la ciudad.</span>
-        <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
-      <li class="urow" data-u="pr"><a href="#print">
-        <span class="n">02</span><span class="t">Print</span>
-        <span class="d"><b>Flotillas · Impresión 3D</b>Cada unidad convertida en un medio que rueda. Gran formato y piezas 3D hechas en taller propio.</span>
-        <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
-      <li class="urow" data-u="cr"><a href="#creatividad">
-        <span class="n">03</span><span class="t">Creatividad</span>
-        <span class="d"><b>Producción y creatividad</b>Estrategia, concepto, dirección de arte y contenido 4K: foto, video, dron y after movies.</span>
-        <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
-      <li class="urow" data-u="ex"><a href="#experiencias">
-        <span class="n">04</span><span class="t">Experiencias</span>
-        <span class="d"><b>Taller BTL · Tecnología</b>Stands, activaciones y patrocinios que se viven en persona, con datos en tiempo real.</span>
-        <span class="ar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===================== 01 · OOH ===================== -->
-<section class="chapter" id="ooh">
-  <div class="wrap">
-    <div class="chapter__head">
-      <div>
-        <div class="chapter__idx rv"><span class="num">01</span><span class="eyebrow">Unidad de negocio</span></div>
-        <h2 class="chapter__title mask"><span>OOH<span class="sub">Out of Noise · Gran formato y landmarks</span></span></h2>
-      </div>
-      <div class="chapter__intro rv">
-        <p class="lead">La marca aparece donde importa. <span>Curamos muros, landmarks, espectaculares y pantallas en movimiento, sitio por sitio, para que la ciudad se vuelva el escenario.</span></p>
-      </div>
-    </div>
-  </div>
-  <div class="window" data-window>
-    <video src="assets/video/u_ooh.mp4" poster="assets/video/u_ooh_poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
-    <div class="window__cap"><span>Lala · Landmark Hamburgo · Col. Juárez · toma de dron</span><span>Banamex · LED · Reforma</span></div>
-  </div>
-  <div class="wrap">
-    <div class="services">
-      <span class="eyebrow rv">Qué hacemos</span>
-      <ul class="services__list">
-        <li class="rv"><span class="sn">01</span><h4>Landmarks y muros</h4><p>Muros icónicos y dobles muros en los puntos que la ciudad ya mira.</p></li>
-        <li class="rv rv-d1"><span class="sn">02</span><h4>Espectaculares y vallas</h4><p>Gran formato en los corredores de mayor flujo, con curaduría por sitio.</p></li>
-        <li class="rv"><span class="sn">03</span><h4>Pantallas LED móviles</h4><p>Ad trucks, plataformas en recorrido y cubo 360° que llevan la marca a la calle.</p></li>
-        <li class="rv rv-d1"><span class="sn">04</span><h4>Show Bus</h4><p>Un showroom que rueda hasta donde está la audiencia.</p></li>
-      </ul>
-    </div>
-  </div>
-  <div class="gallery" data-gallery>
-    <div class="gallery__track">
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/ooh_hamburgo_b.webp" alt="Landmark Hamburgo Lala"></figure><figcaption><b>Lala</b>Landmark Hamburgo · CDMX</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/ooh_patron.webp" alt="Tequila Patrón doble muro"></figure><figcaption><b>Tequila Patrón</b>Doble muro · Toreo</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/ooh_banamex_led.webp" alt="Banamex LED Reforma"></figure><figcaption><b>Banamex</b>LED en recorrido · Reforma</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/ooh_banamex_angel.webp" alt="Banamex LED Ángel de la Independencia"></figure><figcaption><b>Banamex</b>LED 3D · Reforma</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/ooh_patron_b.webp" alt="Tequila Patrón Periférico"></figure><figcaption><b>Tequila Patrón</b>Periférico · Toreo</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/ooh_showbus.webp" alt="Show Bus Alpura"></figure><figcaption><b>Alpura</b>Show Bus</figcaption></div>
-    </div>
-    <div class="gallery__hint"><span>Arrastra</span><span class="gallery__bar"><i></i></span><span>06 sitios</span></div>
-  </div>
-  <div class="wrap"><p class="close-line aforismo rv">La marca aparece donde importa, no donde sobra.</p></div>
-</section>
-
-<!-- ===================== 02 · PRINT ===================== -->
-<section class="chapter" id="print">
-  <div class="wrap">
-    <div class="chapter__head">
-      <div>
-        <div class="chapter__idx rv"><span class="num">02</span><span class="eyebrow">Unidad de negocio</span></div>
-        <h2 class="chapter__title mask"><span>Print<span class="sub">Branding de flotillas · Impresión 3D</span></span></h2>
-      </div>
-      <div class="chapter__intro rv">
-        <p class="lead">Cada unidad, un medio que rueda. <span>Diseñamos, imprimimos e instalamos con taller propio: de la prueba de color al remolque de 53", y de la impresora 3D a la pieza terminada.</span></p>
-      </div>
-    </div>
-  </div>
-  <div class="window" data-window>
-    <img src="assets/img/pr_cedis_walmart.webp" alt="Banderazo de flotilla Walmart en CEDIS">
-    <div class="window__cap"><span>Walmart · Bodega Aurrerá · Banderazo CEDIS</span><span>Remolques 53"</span></div>
-  </div>
-  <div class="wrap">
-    <div class="feature">
-      <div class="feature__media rv"><img loading="lazy" src="assets/img/pr_cedis.webp" alt="Remolques Walmart y Bodega Aurrerá"><span class="tag">Caso · Walmart de México</span></div>
-      <div class="rv rv-d1">
-        <span class="eyebrow">Flotillas</span>
-        <h3>Walmart, Sam's Club y Bodega Aurrerá, con el mismo acabado en tres plazas.</h3>
-        <ul class="steps">
-          <li><b>Reto</b><span>Vestir la flotilla de entrega de tres formatos con un acabado idéntico en CDMX, Guadalajara y Monterrey.</span></li>
-          <li><b>Ejecución</b><span>Arte por modelo de unidad, prueba de color, rotulación en taller y en sitio.</span></li>
-          <li><b>Resultado</b><span>Unidades en calle con evidencia por unidad y banderazo de remolques de 53" en el CEDIS.</span></li>
-        </ul>
-        <div class="kpis"><div><b>35</b><p>Unidades</p></div><div><b>3</b><p>Plazas</p></div><div><b>53"</b><p>Remolques</p></div></div>
-      </div>
-    </div>
+  <div class="facts">
+    <div class="rv"><b>2018</b><p>En la calle desde entonces, con equipo y taller propios.</p></div>
+    <div class="rv d1"><b>35</b><p>Unidades de flotilla rotuladas para Walmart de México en tres plazas.</p></div>
+    <div class="rv d2"><b>108<small>m</small></b><p>De lona en la Mega Valla de Churubusco.</p></div>
+    <div class="rv d3"><b>500<small>m²</small></b><p>De centro de producción: impresión, rotulación y fabricación.</p></div>
   </div>
 
-  <div class="studio">
-    <div class="wrap">
-      <div class="studio__head">
-        <div><span class="eyebrow rv">Estudio · fotografía 8K</span><h2 class="h2 mask"><span>Medios que ruedan.</span></h2></div>
-        <p class="rv">Arte adaptado milímetro a milímetro a cada modelo de unidad. Vinil de fundición, laminado y evidencia fotográfica por pieza.</p>
-      </div>
-    </div>
-    <div class="studio__rail" id="studioRail">
-      <img loading="lazy" src="assets/img/pr_van_lateral.webp" alt="Van rotulada Bodega Aurrerá, vista lateral">
-      <img loading="lazy" src="assets/img/pr_kangoo.webp" alt="Renault Kangoo rotulada Bodega Aurrerá">
-      <img loading="lazy" src="assets/img/pr_i10.webp" alt="Hyundai Grand i10 rotulado Bodega Aurrerá">
-      <img loading="lazy" src="assets/img/pr_van_lateral.webp" alt="" aria-hidden="true">
-      <img loading="lazy" src="assets/img/pr_kangoo.webp" alt="" aria-hidden="true">
-    </div>
-    <div class="wrap"><div class="studio__foot"><span>Bodega Aurrerá · Flotilla de entrega</span><span>Van · Kangoo · Grand i10</span></div></div>
-  </div>
-
-  <div class="wrap" style="padding-top:clamp(60px,10vh,120px)">
-    <div class="services" style="padding-top:0">
-      <span class="eyebrow rv">Impresión 3D y gran formato</span>
-      <ul class="services__list">
-        <li class="rv"><span class="sn">01</span><h4>Branding de flotillas</h4><p>Autos, vans, cajas secas y tractos de 53". Diseño, impresión, instalación y reporte.</p></li>
-        <li class="rv rv-d1"><span class="sn">02</span><h4>Gran formato, vinil y POP</h4><p>Vinil de fundición 3M, Avery y Arlon. Arte a escala real y prueba de color física.</p></li>
-        <li class="rv"><span class="sn">03</span><h4>Impresión 3D</h4><p>Granja de impresoras en taller propio: letreros, tótems, trofeos, piezas y merch a medida.</p></li>
-        <li class="rv rv-d1"><span class="sn">04</span><h4>Stands y letreros 3D</h4><p>Escenografía, mobiliario y estructuras fabricadas para cada activación.</p></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="split3">
-      <div class="card rv"><video src="assets/video/u_pr.mp4" poster="assets/video/u_pr_poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video><div class="lbl"><h4>Taller de impresión 3D</h4><p>Granja de impresoras · CDMX</p></div></div>
-      <div class="card rv rv-d1"><img loading="lazy" src="assets/img/pr_wm_plotter.webp" alt="Arte a escala real Walmart"><div class="lbl"><h4>Arte a escala real</h4><p>Walmart · prueba antes de rotular</p></div></div>
-      <div class="card txt rv rv-d2"><h4>De la idea al vinil, bajo un mismo techo.</h4><p>Impresión, rotulación y fabricación en 500 m² de centro de producción, con QA por pieza y evidencia de cada unidad instalada.</p></div>
-    </div>
-  </div>
-  <div class="gallery" data-gallery>
-    <div class="gallery__track">
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/pr_cedis_equipo.webp" alt="Equipo en banderazo CEDIS"></figure><figcaption><b>Walmart · Bodega Aurrerá</b>Banderazo CEDIS</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/pr_sams.webp" alt="Flotilla Sam's Club"></figure><figcaption><b>Sam's Club</b>Flotilla · CDMX</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/pr_ba_rotulacion.webp" alt="Rotulación Bodega Aurrerá"></figure><figcaption><b>Bodega Aurrerá</b>Rotulación en sitio</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/pr_wm_instal.webp" alt="Instalación Walmart"></figure><figcaption><b>Walmart</b>Instalación en sitio</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/pr_sams_b.webp" alt="Sam's Club detalle"></figure><figcaption><b>Sam's Club</b>Detalle de acabado</figcaption></div>
-      <div class="gcard"><figure><img loading="lazy" src="assets/img/pr_ba_instaladores.webp" alt="Instaladores Bodega Aurrerá"></figure><figcaption><b>Bodega Aurrerá</b>Instaladores certificados</figcaption></div>
-    </div>
-    <div class="gallery__hint"><span>Arrastra</span><span class="gallery__bar"><i></i></span><span>Flotillas</span></div>
-  </div>
-  <div class="wrap"><p class="close-line aforismo rv">Cada camión, un medio rodante.</p></div>
-</section>
-
-<!-- ===================== 03 · CREATIVIDAD ===================== -->
-<section class="chapter" id="creatividad">
-  <div class="wrap">
-    <div class="chapter__head">
-      <div>
-        <div class="chapter__idx rv"><span class="num">03</span><span class="eyebrow">Unidad de negocio</span></div>
-        <h2 class="chapter__title mask"><span>Creatividad<span class="sub">Producción y creatividad</span></span></h2>
-      </div>
-      <div class="chapter__intro rv">
-        <p class="lead">Ideas que pertenecen. <span>Insight cultural, concepto y dirección de arte que se adaptan a cada soporte, y un equipo de producción que lo filma en 4K.</span></p>
-      </div>
-    </div>
-  </div>
-  <div class="window" data-window>
-    <video src="assets/video/u_cr.mp4" poster="assets/video/u_cr_poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
-    <div class="window__cap"><span>Walmart Park · After movie</span><span>Contenido 4K</span></div>
-  </div>
-  <div class="wrap">
-    <div class="services">
-      <span class="eyebrow rv">Qué hacemos</span>
-      <ul class="services__list">
-        <li class="rv"><span class="sn">01</span><h4>Estrategia y concepto</h4><p>Insight cultural, idea y narrativa por audiencia.</p></li>
-        <li class="rv rv-d1"><span class="sn">02</span><h4>Dirección de arte</h4><p>Adaptación milimétrica por soporte: muro, unidad, stand o pantalla.</p></li>
-        <li class="rv"><span class="sn">03</span><h4>Producción audiovisual</h4><p>Foto, video, dron y after movies de cada campaña.</p></li>
-        <li class="rv rv-d1"><span class="sn">04</span><h4>Contenido para redes</h4><p>Piezas verticales y cortes por plataforma, listos el mismo día.</p></li>
-      </ul>
-    </div>
-    <div class="mosaic">
-      <figure class="m-a rv"><img loading="lazy" src="assets/img/cr_wpark.webp" alt="Walmart Park inauguración"><figcaption>Walmart Park · Sultanes</figcaption></figure>
-      <figure class="m-b rv rv-d1"><img loading="lazy" src="assets/img/cr_tigres.webp" alt="Kavak por Tigres"><figcaption>Kavak × Tigres</figcaption></figure>
-      <figure class="m-c rv"><img loading="lazy" src="assets/img/cr_consomate_b.webp" alt="Consomate"><figcaption>Consomate</figcaption></figure>
-      <figure class="m-d rv rv-d1"><img loading="lazy" src="assets/img/cr_wpark_b.webp" alt="Walmart Park fachada"><figcaption>Walmart Park</figcaption></figure>
-      <figure class="m-e rv"><img loading="lazy" src="assets/img/cr_consomate.webp" alt="Consomate Pre Pal Norte"><figcaption>Consomate · Pre Pal Norte</figcaption></figure>
-      <figure class="m-f rv rv-d1"><img loading="lazy" src="assets/img/cr_kavak_cdmx.webp" alt="Kavak Concacaf Cruz Azul"><figcaption>Kavak · Concacaf</figcaption></figure>
-    </div>
-  </div>
-  <div class="wrap"><p class="close-line aforismo rv">La marca habla el idioma de su audiencia.</p></div>
-</section>
-
-<!-- ===================== 04 · EXPERIENCIAS ===================== -->
-<section class="chapter" id="experiencias">
-  <div class="wrap">
-    <div class="chapter__head">
-      <div>
-        <div class="chapter__idx rv"><span class="num">04</span><span class="eyebrow">Unidad de negocio</span></div>
-        <h2 class="chapter__title mask"><span>Experiencias<span class="sub">Taller BTL · Tecnología</span></span></h2>
-      </div>
-      <div class="chapter__intro rv">
-        <p class="lead">Wow factor en el espacio. <span>Stands, activaciones y patrocinios que se viven en persona, fabricados en nuestro taller y medidos con tecnología propia.</span></p>
-      </div>
-    </div>
-  </div>
-  <div class="window" data-window>
-    <video src="assets/video/u_ex.mp4" poster="assets/video/u_ex_poster.jpg" muted loop playsinline preload="metadata" data-autoplay></video>
-    <div class="window__cap"><span>Kavak · Concacaf · Cruz Azul</span><span>Activación en estadio</span></div>
-  </div>
-  <div class="wrap">
-    <div class="services">
-      <span class="eyebrow rv">Taller BTL</span>
-      <ul class="services__list">
-        <li class="rv"><span class="sn">01</span><h4>Stands y activaciones</h4><p>Estructura, mobiliario, dinámicas y staff, de la idea al montaje.</p></li>
-        <li class="rv rv-d1"><span class="sn">02</span><h4>Patrocinios deportivos</h4><p>Fútbol y NFL: la marca dentro del ritual del fan.</p></li>
-        <li class="rv"><span class="sn">03</span><h4>Festivales y conciertos</h4><p>Barras, sampling y experiencias de marca.</p></li>
-        <li class="rv rv-d1"><span class="sn">04</span><h4>Tecnología y datos</h4><p>Pantallas LED, registro digital, GPS, testigos diarios y plataforma de monitoreo en vivo.</p></li>
-      </ul>
-    </div>
-    <div class="mosaic">
-      <figure class="m-a rv"><img loading="lazy" src="assets/img/ex_kavak_ipad.webp" alt="Registro digital Kavak NFL"><figcaption>Kavak × NFL · Registro</figcaption></figure>
-      <figure class="m-b rv rv-d1"><img loading="lazy" src="assets/img/ex_kavak_fans.webp" alt="Mostrador de premios Kavak" style="object-position:50% 40%"><figcaption>Mostrador de premios</figcaption></figure>
-      <figure class="m-c rv"><img loading="lazy" src="assets/img/ex_kavak_claw.webp" alt="Claw machine Kavak"><figcaption>Claw machine</figcaption></figure>
-      <figure class="m-d rv rv-d1"><img loading="lazy" src="assets/img/ex_kavak_casco.webp" alt="Tótem 3D Kavak"><figcaption>Tótem 3D</figcaption></figure>
-      <figure class="m-e rv"><img loading="lazy" src="assets/img/ex_kavak_stand.webp" alt="Stand Kavak NFL Kick Off" style="object-position:50% 60%"><figcaption>Kavak × NFL Kick Off 2026</figcaption></figure>
-      <figure class="m-f rv rv-d1"><img loading="lazy" src="assets/img/ex_plataforma.webp" alt="Plataforma de monitoreo Connectia" style="object-position:0 0"><figcaption>Plataforma de monitoreo</figcaption></figure>
-    </div>
-  </div>
-  <div class="wrap"><p class="close-line aforismo rv">La ciudad se convierte en el escenario de la marca.</p></div>
-</section>
-
-<!-- PROCESO -->
-<section class="process">
-  <div class="wrap">
-    <span class="eyebrow rv">Cómo trabajamos</span>
-    <h2 class="h2 mask" style="margin-top:22px;max-width:16ch"><span>Una sola cadena, de punta a punta.</span></h2>
-    <div class="process__grid">
-      <div class="rv"><b>01</b><h4>Brief e insight</h4><p>Objetivo, audiencia y el código cultural que la marca quiere habitar.</p></div>
-      <div class="rv rv-d1"><b>02</b><h4>Estrategia</h4><p>Mix de unidades, curaduría de sitios, rutas y calendario.</p></div>
-      <div class="rv rv-d2"><b>03</b><h4>Creatividad</h4><p>Concepto, arte y adaptación por soporte, con mockup real.</p></div>
-      <div class="rv"><b>04</b><h4>Producción</h4><p>Prueba de color, impresión y fabricación en taller propio.</p></div>
-      <div class="rv rv-d1"><b>05</b><h4>Instalación</h4><p>Montaje certificado, staff en sitio y QA por pieza.</p></div>
-      <div class="rv rv-d2"><b>06</b><h4>Evidencia</h4><p>Testigos, GPS, datos de registro y reporte de cierre.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CLIENTES -->
-<section class="clients">
-  <div class="wrap clients__head">
-    <div><span class="eyebrow rv">Confían en nosotros</span><h2 class="h2 mask" style="margin-top:22px"><span>Marcas que ya hablan cultura.</span></h2></div>
-  </div>
-  <div class="marquee"><div class="marquee__in" id="marquee">
-    <img src="assets/clients/walmart.png" alt="Walmart"><img src="assets/clients/kavak.png" alt="Kavak"><img src="assets/clients/banamex.png" alt="Banamex"><img class="tall" src="assets/clients/patron.png" alt="Tequila Patrón"><img src="assets/clients/sams-club.png" alt="Sam's Club"><img src="assets/clients/lala.png" alt="Lala"><img src="assets/clients/bodega-aurrera.png" alt="Bodega Aurrerá"><img src="assets/clients/banco-azteca.png" alt="Banco Azteca"><img class="tall" src="assets/clients/herdez.png" alt="Herdez"><img class="tall" src="assets/clients/totalplay.png" alt="Total Play">
-  </div></div>
-</section>
-
-<!-- CONTACTO -->
-<section class="contact" id="contacto">
-  <div class="contact__bg"></div>
-  <canvas id="contactCanvas"></canvas>
-  <div class="wrap contact__in">
-    <span class="eyebrow rv">Hablemos</span>
-    <h2 class="mask"><span>¿Hacemos algo <em>memorable</em>?</span></h2>
-    <a class="contact__mail rv" href="mailto:hola@connectia.mx" data-cursor="Escribir">hola@connectia.mx <svg width="22" height="22" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12L12 4M5 4h7v7"/></svg></a>
-    <div class="offices">
-      <div class="rv"><b>CDMX</b><p>Insurgentes Sur 601, Col. Nápoles</p></div>
-      <div class="rv rv-d1"><b>Monterrey</b><p>Centrito Valle</p></div>
-      <div class="rv rv-d2"><b>Guadalajara</b><p>Providencia</p></div>
-    </div>
-  </div>
-</section>
-
+  <section class="clients">
+    <p class="eyebrow">Marcas con las que trabajamos</p>
+    <div class="marquee"><div class="marquee__track"><img src="assets/clients/walmart.png" alt="walmart" loading="lazy"><img src="assets/clients/kavak.png" alt="kavak" loading="lazy"><img src="assets/clients/banamex.png" alt="banamex" loading="lazy"><img src="assets/clients/patron.png" alt="patron" loading="lazy"><img src="assets/clients/sams-club.png" alt="sams-club" loading="lazy"><img src="assets/clients/lala.png" alt="lala" loading="lazy"><img src="assets/clients/bodega-aurrera.png" alt="bodega-aurrera" loading="lazy"><img src="assets/clients/banco-azteca.png" alt="banco-azteca" loading="lazy"><img src="assets/clients/herdez.png" alt="herdez" loading="lazy"><img src="assets/clients/totalplay.png" alt="totalplay" loading="lazy"><img src="assets/clients/walmart.png" alt="walmart" loading="lazy"><img src="assets/clients/kavak.png" alt="kavak" loading="lazy"><img src="assets/clients/banamex.png" alt="banamex" loading="lazy"><img src="assets/clients/patron.png" alt="patron" loading="lazy"><img src="assets/clients/sams-club.png" alt="sams-club" loading="lazy"><img src="assets/clients/lala.png" alt="lala" loading="lazy"><img src="assets/clients/bodega-aurrera.png" alt="bodega-aurrera" loading="lazy"><img src="assets/clients/banco-azteca.png" alt="banco-azteca" loading="lazy"><img src="assets/clients/herdez.png" alt="herdez" loading="lazy"><img src="assets/clients/totalplay.png" alt="totalplay" loading="lazy"></div></div>
+  </section>
 </main>
-
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__top">
-      <div>
-        <img src="assets/logo/connectia-white.png" alt="connectia">
-        <p class="footer__slogan" style="margin-top:26px">everything is connected</p>
-      </div>
-      <div class="footer__nav">
-        <div><h5>Unidades</h5><ul><li><a href="#ooh">OOH</a></li><li><a href="#print">Print</a></li><li><a href="#creatividad">Creatividad</a></li><li><a href="#experiencias">Experiencias</a></li></ul></div>
-        <div><h5>Contacto</h5><ul><li><a href="mailto:hola@connectia.mx">hola@connectia.mx</a></li><li><a href="https://connectia.mx/privacidad/">Aviso de privacidad</a></li></ul></div>
-      </div>
-    </div>
-    <div class="footer__bot"><span>Facilitadores Publicitarios HS, S.A. de C.V.</span><span>© 2026 Connectia · CDMX</span></div>
+<section class="contact" id="contacto">
+  <p class="eyebrow rv">Hablemos</p>
+  <a class="contact__big rv d1" href="mailto:hola@connectia.mx">Conectemos<br>tu marca.</a>
+  <a class="contact__mail rv d2" href="mailto:hola@connectia.mx">hola@connectia.mx</a>
+  <div class="offices rv d3">
+    <div><b>CDMX</b><p>Insurgentes Sur 601, Col. Nápoles</p></div>
+    <div><b>Monterrey</b><p>Centrito Valle</p></div>
+    <div><b>Guadalajara</b><p>Providencia</p></div>
   </div>
+</section>
+<footer class="foot">
+  <img src="assets/logo/connectia-white.png" alt="connectia" width="884" height="445">
+  <span class="slogan">everything is connected</span>
+  <span>Facilitadores Publicitarios HS, S.A. de C.V. · © 2026</span>
 </footer>
-
-<script src="main.js"></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
