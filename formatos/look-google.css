@@ -3,8 +3,8 @@
    los trazos de firma (canvas) y la firma manuscrita tampoco se tocan. */
 @media screen{
   :root{
-    --indigo:#1F1A1F; --violet-mid:#872B90; --violet:#872B90; --violet-hot:#872B90; --hot:#872B90;
-    --lime:#137333; --ink:#1F1A1F; --graphite:#1F1A1F; --slate:#4E444D; --mist:#E7DCE4; --paper:#FBF0F8;
+    --indigo:#1F1F1F; --violet-mid:#872B90; --violet:#872B90; --violet-hot:#872B90; --hot:#872B90;
+    --lime:#137333; --ink:#1F1F1F; --graphite:#1F1F1F; --slate:#444746; --mist:#DADCE0; --paper:#F1F3F4;
     --hero:none; --radius:16px; --shadow:0 1px 3px rgba(0,0,0,.2);
     --ok:#137333; --warn:#B06000; --bad:#C5221F;
   }
@@ -32,7 +32,7 @@
   .topbar{background:var(--g-surface-low);color:var(--g-on-surface);min-height:64px;padding:8px 22px}
   .topbar img.wordmark.light{content:url('../assets/logo/connectia-purple.png');height:44px}
   .navlink{color:var(--g-on-surface-var);font-size:14px;min-height:40px;padding:0 16px;border-radius:20px;display:inline-flex;align-items:center}
-  .navlink:hover{background:rgba(31,26,31,.08);color:var(--g-on-surface)}
+  .navlink:hover{background:rgba(31,31,31,.08);color:var(--g-on-surface)}
   .navlink.active{background:var(--g-secondary-container);color:var(--g-on-secondary-container)}
   .userchip{font-size:14px;color:var(--g-on-surface)}
   .avatar{background:var(--g-primary);font-family:var(--g-font-display);font-weight:500;width:36px;height:36px}

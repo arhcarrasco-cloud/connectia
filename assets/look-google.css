@@ -15,16 +15,16 @@
   --g-primary-container:#FAD7FC;  --g-on-primary-container:#36003D;
   --g-secondary-container:#F3DDF0;--g-on-secondary-container:#2A1528;
   --g-surface:#FFFFFF;
-  --g-surface-low:#FBF0F8;
-  --g-surface-container:#F5EAF2;
-  --g-surface-high:#EFE4EC;
-  --g-on-surface:#1F1A1F;         --g-on-surface-var:#4E444D;
-  --g-outline:#D3C2CF;            --g-outline-soft:#E7DCE4;  --g-divider:#F1EAF0;
+  --g-surface-low:#F1F3F4;
+  --g-surface-container:#E9EBEE;
+  --g-surface-high:#E1E3E6;
+  --g-on-surface:#1F1F1F;         --g-on-surface-var:#444746;
+  --g-outline:#C4C7C5;            --g-outline-soft:#DADCE0;  --g-divider:#EEF0F2;
   --g-green:#137333; --g-green-c:#E6F4EA;
   --g-amber:#B06000; --g-amber-c:#FEF0D7;
   --g-red:#C5221F;   --g-red-c:#FCE8E6;
   --g-blue:#1A73E8;  --g-blue-c:#E8F0FE;
-  --g-hover:#FAF6F9;
+  --g-hover:#F8F9FA;
   --g-font-display:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
   --g-font:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
 }

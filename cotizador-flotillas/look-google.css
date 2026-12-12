@@ -2,8 +2,8 @@
    #printArea) y el Excel quedan como estaban. */
 @media screen{
   :root{
-    --indigo:#1F1A1F; --violet-mid:#872B90; --violet:#872B90; --violet-hot:#872B90;
-    --navy:#1F1A1F; --mist:#F1EAF0; --paper:#FBF0F8; --ink:#1F1A1F; --slate:#4E444D;
+    --indigo:#1F1F1F; --violet-mid:#872B90; --violet:#872B90; --violet-hot:#872B90;
+    --navy:#1F1F1F; --mist:#EEF0F2; --paper:#F1F3F4; --ink:#1F1F1F; --slate:#444746;
     --good:#137333; --bad:#C5221F;
   }
   html{-webkit-text-size-adjust:100%}

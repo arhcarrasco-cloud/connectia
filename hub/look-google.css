@@ -1,7 +1,7 @@
 /* Look Google — App Hub. Solo pantalla. El HTML lo genera _hub/hub.py (ahí también va el <link>). */
 @media screen{
   :root{
-    --bg:#FBF0F8; --card:#FFFFFF; --ink:#1F1A1F; --ink-2:#4E444D; --ink-3:#4E444D; --line:#E7DCE4;
+    --bg:#F1F3F4; --card:#FFFFFF; --ink:#1F1F1F; --ink-2:#444746; --ink-3:#444746; --line:#DADCE0;
     --violet:#872B90; --violet-soft:#F3DDF0;
     --display:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
     --body:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
@@ -26,7 +26,7 @@
   .reelhead h2,.fname{font-family:var(--g-font-display);font-size:16px;font-weight:500;letter-spacing:0}
   .reelhead>span,.fnote{font-size:13px;color:var(--g-on-surface-var)}
   .nav button{width:44px;height:44px;border:none;background:transparent;color:var(--g-on-surface-var);font-size:18px}
-  .nav button:hover:not(:disabled){background:rgba(31,26,31,.08);color:var(--g-on-surface)}
+  .nav button:hover:not(:disabled){background:rgba(31,31,31,.08);color:var(--g-on-surface)}
   .slide{border:1px solid var(--g-outline-soft);border-radius:16px;box-shadow:none;transition:none}
   .slide:hover{transform:none;border-color:var(--g-outline-soft);box-shadow:none;background:var(--g-hover)}
   .shot{background:var(--g-surface-high);border-bottom:1px solid var(--g-outline-soft)}

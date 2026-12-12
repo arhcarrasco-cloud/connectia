@@ -22,7 +22,7 @@
     color:var(--g-on-surface-var) !important; -webkit-text-fill-color:var(--g-on-surface-var) !important;
     border-radius:20px !important; padding:8px 14px !important; font-size:13px !important; font-weight:500 !important;
   }
-  html body:not(.is-mobile-view) #topbar .tmenu-item:hover{background:rgba(135,43,144,.08) !important}
+  html body:not(.is-mobile-view) #topbar .tmenu-item:hover{background:rgba(60,64,67,.08) !important}
   html body:not(.is-mobile-view) #topbar .tmenu-item .ci-icon{color:var(--g-on-surface-var) !important}
 
   /* Buscadores: píldora uniforme */
