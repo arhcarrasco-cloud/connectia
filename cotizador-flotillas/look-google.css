@@ -1,0 +1,98 @@
+/* Look Google — Cotizador Rápido Flotillas. Solo pantalla: la impresión (@media print,
+   #printArea) y el Excel quedan como estaban. */
+@media screen{
+  :root{
+    --indigo:#1F1A1F; --violet-mid:#872B90; --violet:#872B90; --violet-hot:#872B90;
+    --navy:#1F1A1F; --mist:#F1EAF0; --paper:#FBF0F8; --ink:#1F1A1F; --slate:#4E444D;
+    --good:#137333; --bad:#C5221F;
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--g-font);background:var(--g-surface-low);color:var(--g-on-surface);font-size:14px}
+
+  /* Barra superior: mismo color que el fondo, sin degradado */
+  header{background:var(--g-surface-low);color:var(--g-on-surface);padding:20px 32px 12px;max-width:1304px;margin:0 auto}
+  header .wordmark{font-size:0;line-height:0;margin-bottom:14px;height:34px;
+    background:url('../assets/logo/connectia-purple.png') left center/contain no-repeat}
+  .eyebrow{color:var(--g-on-surface-var);font-size:11px;font-weight:500;letter-spacing:.08em}
+  header h1{font-family:var(--g-font-display);font-size:24px;font-weight:400;letter-spacing:0;margin:4px 0 4px}
+  header p{color:var(--g-on-surface-var);font-size:14px}
+
+  main{padding:8px 20px 60px}
+
+  .card{background:var(--g-surface);border:1px solid var(--g-outline-soft);border-radius:16px;box-shadow:none;padding:20px 24px}
+  .card h2{font-family:var(--g-font-display);font-size:16px;font-weight:500;color:var(--g-on-surface);text-transform:none;letter-spacing:0}
+  .hint{font-size:13px;color:var(--g-on-surface-var)}
+
+  table{font-size:14px}
+  thead th{background:transparent;color:var(--g-on-surface-var);text-transform:none;font-size:13px;font-weight:500;
+    letter-spacing:0;padding:10px 8px;border-bottom:1px solid var(--g-outline-soft)}
+  tbody td{border-bottom:1px solid var(--g-divider);padding:6px 8px}
+  tbody tr:nth-child(even){background:transparent}
+  tbody tr:hover{background:var(--g-hover)}
+  .num{font-variant-numeric:tabular-nums}
+  .readonly{color:var(--g-on-surface-var)}
+  tr.section-row td{background:var(--g-secondary-container);color:var(--g-on-secondary-container);text-transform:none;
+    font-size:13px;font-weight:500;letter-spacing:0}
+  tfoot td{background:var(--g-secondary-container);color:var(--g-on-secondary-container);font-weight:500;
+    font-variant-numeric:tabular-nums;padding:12px 8px}
+  tfoot td:first-child{border-radius:12px 0 0 12px}
+  tfoot td:last-child{border-radius:0 12px 12px 0}
+
+  select,input[type=number],input[type=text]{font-size:14px;min-height:40px;padding:8px 10px;border:1px solid var(--g-outline);
+    border-radius:8px;color:var(--g-on-surface);background:var(--g-surface)}
+  select:focus,input[type=number]:focus,input[type=text]:focus{outline:none;border-color:var(--g-primary);
+    box-shadow:inset 0 0 0 1px var(--g-primary)}
+  .vista-bar select{font-size:14px;padding:8px 10px}
+  .vista-bar label,.stat .label{text-transform:none;letter-spacing:0;font-weight:500;font-size:12px;color:var(--g-on-surface-var)}
+
+  .btn{font-family:var(--g-font-display);font-size:14px;font-weight:500;min-height:40px;padding:0 20px;border-radius:20px;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px}
+  .btn-add{background:transparent;color:var(--g-primary);border:1px solid var(--g-outline)}
+  .btn-add:hover{background:var(--g-hover)}
+  .btn-print{background:var(--g-primary);color:#fff}
+  .btn-print:hover{background:var(--g-primary);box-shadow:0 1px 3px rgba(0,0,0,.3)}
+  .btn-export{background:transparent;color:var(--g-primary);border:1px solid var(--g-outline);margin-left:0}
+  .btn-export:hover{background:var(--g-hover)}
+  .btn-del{color:var(--g-red);min-width:40px;padding:0;border-radius:50%;font-size:16px}
+  .btn-del:hover{background:var(--g-red-c);border-radius:50%}
+
+  .totals-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .stat{background:var(--g-surface);border:1px solid var(--g-outline-soft);border-radius:16px;padding:16px}
+  .stat .value{font-family:var(--g-font-display);font-size:24px;font-weight:400;color:var(--g-on-surface);
+    overflow-wrap:anywhere}
+  .stat.accent{background:var(--g-primary-container);border-color:transparent}
+  .stat.accent .label{color:var(--g-on-primary-container)}
+  .stat.accent .value{color:var(--g-on-primary-container)}
+  .stat.good{background:var(--g-green-c);border-color:transparent}
+  .stat.good .value{color:var(--g-green)}
+
+  .tarifa-label{color:var(--g-on-surface);font-weight:500;font-size:14px}
+  footer{color:var(--g-on-surface-var);font-size:12px}
+
+  @media (max-width:1023px){
+    .totals-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:599px){
+    header{padding:16px 16px 8px}
+    header h1{font-size:22px}
+    main{padding:8px 0 48px}
+    .card{border-radius:24px;border-left:none;border-right:none;padding:20px 16px;margin-bottom:12px}
+    select,input[type=number],input[type=text]{font-size:16px;min-height:44px}
+    .btn{min-height:44px}
+    .btn-del{min-width:44px}
+    .vista-bar,.export-bar{width:100%}
+    .vista-bar select,.export-bar select{flex:1;min-width:0}
+    .tarifa-label{min-width:100%}
+    .stat .value{font-size:20px}
+  }
+}
+@media screen and (max-width:1024px){
+  .card{overflow-x:auto}
+  select,input[type=number],input[type=text],.btn{min-height:44px}
+  .btn-del{min-width:44px}
+}
+@media screen and (max-width:599px){
+  .stat{padding:14px 12px}
+  .stat .value{font-size:17px}
+  .export-bar select{flex:1 1 100%}
+}

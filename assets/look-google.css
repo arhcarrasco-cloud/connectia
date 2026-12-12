@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Look "app de Google" (Material 3, semilla morado Connectia #872B90)
+   Capa de tema compartida para las plataformas de connectia.mx.
+   - Solo PANTALLA: todo va dentro de @media screen. Lo impreso / exportado
+     (PDF, @media print, plantillas de documento) conserva la marca Connectia.
+   - Reversible: quitar el <link> de esta hoja y la de la plataforma.
+   Guía: erp-estilo-google/GUIA_LOOK_GOOGLE.md
+   ========================================================================== */
+/* Google Sans Flex — SIL OFL 1.1, self-hosted (latin + latin-ext, variable 400–700) */
+@font-face{font-family:'Google Sans Flex';src:url('fonts/google-sans-flex-latin-ext.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Google Sans Flex';src:url('fonts/google-sans-flex-latin.woff2') format('woff2');font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+:root{
+  --g-primary:#872B90;            --g-on-primary:#FFFFFF;
+  --g-primary-container:#FAD7FC;  --g-on-primary-container:#36003D;
+  --g-secondary-container:#F3DDF0;--g-on-secondary-container:#2A1528;
+  --g-surface:#FFFFFF;
+  --g-surface-low:#FBF0F8;
+  --g-surface-container:#F5EAF2;
+  --g-surface-high:#EFE4EC;
+  --g-on-surface:#1F1A1F;         --g-on-surface-var:#4E444D;
+  --g-outline:#D3C2CF;            --g-outline-soft:#E7DCE4;  --g-divider:#F1EAF0;
+  --g-green:#137333; --g-green-c:#E6F4EA;
+  --g-amber:#B06000; --g-amber-c:#FEF0D7;
+  --g-red:#C5221F;   --g-red-c:#FCE8E6;
+  --g-blue:#1A73E8;  --g-blue-c:#E8F0FE;
+  --g-hover:#FAF6F9;
+  --g-font-display:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --g-font:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+
+@media screen{
+  /* Foco de teclado común */
+  :where(a,button,input,select,textarea,[tabindex],[role="button"]):focus-visible{
+    outline:2px solid var(--g-primary); outline-offset:2px;
+  }
+}
