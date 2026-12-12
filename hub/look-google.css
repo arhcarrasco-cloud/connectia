@@ -1,0 +1,57 @@
+/* Look Google — App Hub. Solo pantalla. El HTML lo genera _hub/hub.py (ahí también va el <link>). */
+@media screen{
+  :root{
+    --bg:#FBF0F8; --card:#FFFFFF; --ink:#1F1A1F; --ink-2:#4E444D; --ink-3:#4E444D; --line:#E7DCE4;
+    --violet:#872B90; --violet-soft:#F3DDF0;
+    --display:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --body:"Google Sans Flex","Google Sans",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  body{background:var(--g-surface-low);color:var(--g-on-surface);font-family:var(--g-font)}
+  header{background:var(--g-surface-low);border-bottom:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .bar{min-height:64px;padding:8px 26px}
+  .brand{min-height:44px}
+  .brand b{font-family:var(--g-font-display);font-size:20px;font-weight:400;letter-spacing:0}
+  .brand span{font-size:11px;letter-spacing:.08em;font-weight:500;color:var(--g-on-surface-var)}
+  .spot{max-width:420px}
+  .spot input{background:var(--g-surface-high);border:none;border-radius:24px;height:48px;font-size:16px;padding:0 20px 0 48px;transition:none}
+  .spot input:focus{background:var(--g-surface);border:none;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+  .spot .mag{left:18px;width:18px;height:18px;stroke:var(--g-on-surface-var)}
+
+  /* Hoja de contenido */
+  main{background:var(--g-surface);border-radius:16px 16px 0 0;padding-top:1px;padding-bottom:64px}
+  .top{padding:36px 0 6px}
+  .eyebrow{font-size:11px;letter-spacing:.08em;font-weight:500;color:var(--g-on-surface-var)}
+  h1{font-family:var(--g-font-display);font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:0;max-width:none}
+  .sub{font-size:14px;color:var(--g-on-surface-var)}
+  .reelhead h2,.fname{font-family:var(--g-font-display);font-size:16px;font-weight:500;letter-spacing:0}
+  .reelhead>span,.fnote{font-size:13px;color:var(--g-on-surface-var)}
+  .nav button{width:44px;height:44px;border:none;background:transparent;color:var(--g-on-surface-var);font-size:18px}
+  .nav button:hover:not(:disabled){background:rgba(31,26,31,.08);color:var(--g-on-surface)}
+  .slide{border:1px solid var(--g-outline-soft);border-radius:16px;box-shadow:none;transition:none}
+  .slide:hover{transform:none;border-color:var(--g-outline-soft);box-shadow:none;background:var(--g-hover)}
+  .shot{background:var(--g-surface-high);border-bottom:1px solid var(--g-outline-soft)}
+  .meta .txt b{font-family:var(--g-font-display);font-weight:500;letter-spacing:0}
+  .meta .txt span{font-size:13px;color:var(--g-on-surface-var)}
+  .meta .open{background:transparent;border:1px solid var(--g-outline);color:var(--g-primary);font-family:var(--g-font-display);font-size:14px;
+    font-weight:500;letter-spacing:0;height:40px;padding:0 20px;display:inline-flex;align-items:center;border-radius:20px}
+  .slide:hover .open{background:var(--g-primary);border-color:var(--g-primary);color:#fff}
+  .fhead{border-bottom:1px solid var(--g-outline-soft);min-height:44px;padding-bottom:8px}
+  .fhead:hover .fname{color:var(--g-primary)}
+  .fcount{font-size:12px;font-weight:500;color:var(--g-on-surface-var);background:var(--g-surface-high);border:none;border-radius:12px;padding:3px 10px}
+  .app{border-radius:16px;transition:none}
+  .app:hover{background:var(--g-hover);box-shadow:none}
+  .app:hover .ico{transform:none}
+  .lbl{font-size:13px;color:var(--g-on-surface)}
+  .void{border:1px dashed var(--g-outline);border-radius:16px;color:var(--g-on-surface-var)}
+  .instalar{border:1px solid var(--g-outline-soft);border-radius:16px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+  .instalar button{width:44px;height:44px;background:transparent;color:var(--g-on-surface-var)}
+  footer{border-top:none;font-size:12px;letter-spacing:0;text-transform:none;color:var(--g-on-surface-var);background:var(--g-surface);max-width:1120px}
+  @media (max-width:1167px){
+    main{border-radius:24px 24px 0 0}
+  }
+  @media (max-width:620px){
+    .bar{padding:8px 16px}
+    .brand b{font-size:18px}
+    .top{padding-top:24px}
+  }
+}
