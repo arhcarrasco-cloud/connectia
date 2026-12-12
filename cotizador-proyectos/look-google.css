@@ -246,6 +246,7 @@
     .d-resumen,.seal-resumen{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
   @media (max-width:1024px){
+    #viewProyectos thead th.sortable{height:44px}
     html .cx-userbar button,html .cxa-tab,.btn,.viewtab,.comm-add-btn,.add-concept-btn,.comm-item,
     .seal-field input,.seal-field select,#viewProyectos .f-item input,#viewProyectos .f-item select,
     .rc-item input[type=text],.rc-item input[type=number],.etapa-btn,#viewProyectos .chip,
