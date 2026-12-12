@@ -1,0 +1,29 @@
+/* Look Google — Análisis de evaluación (RH).
+   OJO: el reporte (.report: portada, veredicto, secciones, gráficas) ES el entregable que se
+   imprime / guarda como PDF, así que conserva la marca Connectia y NO se toca.
+   Aquí solo se viste la interfaz que lo rodea: fondo, barra de herramientas y estados. Solo pantalla. */
+@media screen{
+  body{background:var(--g-surface-low)}
+  .tools{background:var(--g-surface-low);backdrop-filter:none;border-bottom:none;min-height:64px;padding:10px 22px;gap:12px;flex-wrap:wrap;
+    font-family:var(--g-font)}
+  .tools .lft{font-size:14px;color:var(--g-on-surface-var)}
+  .tools > div:last-child{flex-wrap:wrap}
+  .tools .btn{font-family:var(--g-font-display);font-size:14px;font-weight:500;min-height:40px;padding:0 20px;border-radius:20px;
+    background:var(--g-primary);border:1px solid var(--g-primary);color:#fff;justify-content:center}
+  .tools .btn:hover{background:var(--g-primary);box-shadow:0 1px 3px rgba(0,0,0,.3)}
+  .tools .btn.ghost{background:transparent;color:var(--g-primary);border-color:var(--g-outline)}
+  .tools .btn.ghost:hover{background:var(--g-hover);box-shadow:none}
+  .state{font-family:var(--g-font);color:var(--g-on-surface-var);background:var(--g-surface);border:1px solid var(--g-outline-soft);
+    border-radius:16px;padding:32px 24px;margin:32px auto}
+  .state h2{font-family:var(--g-font-display);font-weight:400;font-size:22px;color:var(--g-on-surface);margin-top:0}
+  @media (max-width:1024px){
+    .tools .btn{min-height:44px}
+  }
+  @media (max-width:599px){
+    .tools{padding:10px 12px;position:static}
+    .tools > div:last-child{width:100%}
+    .tools .btn{flex:1 1 auto}
+    .report{padding:0 12px}
+    .state{margin:20px 0}
+  }
+}
