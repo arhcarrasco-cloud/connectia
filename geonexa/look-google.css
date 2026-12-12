@@ -1,0 +1,131 @@
+/* ==========================================================================
+   Geonexa — look "app de Google" (solo pantalla, capa conservadora)
+   Viste la barra superior, los buscadores, la barra de herramientas, los
+   botones flotantes, el estado y los paneles. NO toca: el mapa (#map y todo
+   lo que vive dentro), colores de datos/capas, ni los reportes que se abren
+   en ventana nueva (traen su propio <style>).
+   Los selectores van con "html body" + !important porque la página trae
+   decenas de rondas de estilos con !important.
+   ========================================================================== */
+@media screen{
+  html body{font-family:var(--g-font) !important}
+  html body :where(button,input,select,textarea){font-family:inherit}
+
+  /* ---------- Barra superior (escritorio) ---------- */
+  html body:not(.is-mobile-view) #topbar{
+    background:var(--g-surface-low) !important;
+    -webkit-backdrop-filter:none !important; backdrop-filter:none !important;
+    border-bottom:0 !important; box-shadow:none !important;
+  }
+  html body:not(.is-mobile-view) #topbar::after{background:none !important}
+  html body:not(.is-mobile-view) #topbar .tmenu-item{
+    color:var(--g-on-surface-var) !important; -webkit-text-fill-color:var(--g-on-surface-var) !important;
+    border-radius:20px !important; padding:8px 14px !important; font-size:13px !important; font-weight:500 !important;
+  }
+  html body:not(.is-mobile-view) #topbar .tmenu-item:hover{background:rgba(135,43,144,.08) !important}
+  html body:not(.is-mobile-view) #topbar .tmenu-item .ci-icon{color:var(--g-on-surface-var) !important}
+
+  /* Buscadores: píldora uniforme */
+  html body:not(.is-mobile-view) #search-input,
+  html body:not(.is-mobile-view) #geo-selector-input,
+  html body:not(.is-mobile-view) #ai-search-input{
+    height:40px !important; padding:0 16px !important; border-radius:20px !important;
+    border:1px solid transparent !important; background:var(--g-surface-high) !important;
+    color:var(--g-on-surface) !important; font-size:14px !important; box-shadow:none !important;
+  }
+  html body:not(.is-mobile-view) #search-input::placeholder,
+  html body:not(.is-mobile-view) #geo-selector-input::placeholder,
+  html body:not(.is-mobile-view) #ai-search-input::placeholder{color:var(--g-on-surface-var) !important; opacity:1 !important}
+  html body:not(.is-mobile-view) #search-input:focus,
+  html body:not(.is-mobile-view) #geo-selector-input:focus,
+  html body:not(.is-mobile-view) #ai-search-input:focus{
+    background:var(--g-surface) !important; border-color:var(--g-primary) !important;
+    box-shadow:0 0 0 1px var(--g-primary) !important; outline:none !important;
+  }
+
+  /* ---------- Barra de herramientas (escritorio) ---------- */
+  html body:not(.is-mobile-view) #toolbar{
+    background:var(--g-surface) !important; border:1px solid var(--g-outline-soft) !important;
+    border-radius:16px !important; box-shadow:0 1px 3px rgba(0,0,0,.12) !important;
+    -webkit-backdrop-filter:none !important; backdrop-filter:none !important;
+  }
+  html body #toolbar .tb{border-radius:12px !important}
+  html body #toolbar .tb:hover{background:var(--g-hover) !important}
+  html body #toolbar .tb .ci-icon{color:var(--g-on-surface-var) !important}
+  html body #toolbar .tb .tb-lbl{color:var(--g-on-surface-var) !important}
+  html body .tb-group-title{color:var(--g-on-surface-var) !important; text-transform:none !important; letter-spacing:0 !important; font-weight:500 !important; font-size:8px !important; line-height:1.15 !important}
+
+  /* Estado activo: contenedor secundario (sin degradado) */
+  html body .tb.is-active, html body .tb.active, html body .tb[aria-pressed="true"],
+  html body .mob-tool.is-active, html body .mob-tool.active,
+  html body .drawer-tool.is-active, html body .drawer-tool.active,
+  html body .mob-chip.active, html body .cat-chip.active{
+    background:var(--g-secondary-container) !important; color:var(--g-on-secondary-container) !important;
+    border:1.5px solid transparent !important; border-image:none !important; box-shadow:none !important;
+  }
+  html body .tb.is-active *, html body .tb.active *, html body .tb[aria-pressed="true"] *,
+  html body .mob-tool.is-active *, html body .mob-tool.active *,
+  html body .drawer-tool.is-active *, html body .drawer-tool.active *,
+  html body .mob-chip.active *, html body .cat-chip.active *{
+    color:var(--g-on-secondary-container) !important; -webkit-text-fill-color:var(--g-on-secondary-container) !important;
+  }
+
+  /* ---------- Botones flotantes ---------- */
+  html body #cn-share-fab, html body #cn28-fab, html body #cn-layers-fab, html body #cn-cmp-fab{
+    background:var(--g-primary) !important; background-image:none !important;
+    border-radius:16px !important; box-shadow:0 1px 3px rgba(0,0,0,.2),0 4px 8px rgba(0,0,0,.12) !important;
+  }
+
+  /* ---------- Estado, botones y selects ---------- */
+  html body #status{
+    background:var(--g-surface) !important; color:var(--g-on-surface-var) !important;
+    border:1px solid var(--g-outline-soft) !important; border-radius:8px !important;
+    -webkit-backdrop-filter:none !important; backdrop-filter:none !important;
+  }
+  html body .export-btn{
+    background:var(--g-primary) !important; color:var(--g-on-primary) !important;
+    border-radius:20px !important; min-height:40px !important; font-weight:500 !important; letter-spacing:0 !important;
+  }
+  html body .export-btn:hover{box-shadow:0 1px 3px rgba(0,0,0,.25) !important}
+
+  /* ---------- Paneles ---------- */
+  html body #afl-panel, html body #auto-report, html body #report-panel, html body #global-filter-panel,
+  html body #reports-layer-panel, html body #places-menu, html body #nse-layers-menu, html body #cn-cmp-panel,
+  html body #cn-cmp-v2, html body #cn-layers-panel, html body #cn-poi-heatmaps{
+    border-radius:16px !important; border-color:var(--g-outline-soft) !important;
+  }
+  html body #cn-share-modal .modal-card{border-radius:28px !important}
+
+  /* ---------- Móvil ---------- */
+  html body.is-mobile-view #mob-nav{
+    background:var(--g-surface-container) !important; border-top:0 !important;
+    -webkit-backdrop-filter:none !important; backdrop-filter:none !important;
+  }
+  html body.is-mobile-view .mob-nav-btn{min-height:48px !important}
+  html body.is-mobile-view .mob-nav-btn .mn-lbl{font-size:11px !important; color:var(--g-on-surface-var)}
+  html body.is-mobile-view .mob-chip{min-height:44px !important; border-radius:8px !important}
+  html body.is-mobile-view #mob-menu-btn{min-width:44px !important; min-height:44px !important}
+  html body.is-mobile-view #mob-tool-drawer .drawer-tool{min-height:44px !important; border-radius:12px !important}
+
+  /* ---------- Tableta / ventana angosta en vista de escritorio ----------
+     La barra no cabía en una fila (se cortaba a la derecha). Los buscadores
+     bajan a una segunda fila y la barra de herramientas se recorre. */
+  @media (max-width:1100px){
+    html body:not(.is-mobile-view) #topbar{
+      height:auto !important; min-height:76px; flex-wrap:wrap !important; row-gap:4px; padding-bottom:10px !important;
+    }
+    html body:not(.is-mobile-view) #search-box,
+    html body:not(.is-mobile-view) #geo-selector-box,
+    html body:not(.is-mobile-view) #ai-search-box{order:10; flex:1 1 28% !important; min-width:0}
+    html body:not(.is-mobile-view) #topbar #coords{margin-left:auto}
+    html body:not(.is-mobile-view) #toolbar{top:140px !important; max-height:calc(100vh - 190px); overflow-y:auto}
+    html body:not(.is-mobile-view) #topbar .tmenu-item{min-height:44px; display:inline-flex !important; align-items:center}
+    html body:not(.is-mobile-view) #search-input,
+    html body:not(.is-mobile-view) #geo-selector-input,
+    html body:not(.is-mobile-view) #ai-search-input{height:44px !important; border-radius:22px !important}
+  }
+  @media (max-width:900px){
+    /* lectura de coordenadas (solo informativa): no cabe junto al menú */
+    html body:not(.is-mobile-view) #topbar #coords{display:none !important}
+  }
+}
