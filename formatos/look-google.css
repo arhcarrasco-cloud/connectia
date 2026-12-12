@@ -1,0 +1,192 @@
+/* Look Google — Portal de Formatos (index.html) y Firma electrónica (firmar.html).
+   Solo pantalla. Los PDF de los formatos se generan en el servidor y no dependen de esta hoja;
+   los trazos de firma (canvas) y la firma manuscrita tampoco se tocan. */
+@media screen{
+  :root{
+    --indigo:#1F1A1F; --violet-mid:#872B90; --violet:#872B90; --violet-hot:#872B90; --hot:#872B90;
+    --lime:#137333; --ink:#1F1A1F; --graphite:#1F1A1F; --slate:#4E444D; --mist:#E7DCE4; --paper:#FBF0F8;
+    --hero:none; --radius:16px; --shadow:0 1px 3px rgba(0,0,0,.2);
+    --ok:#137333; --warn:#B06000; --bad:#C5221F;
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:var(--g-font);background:var(--g-surface-low);color:var(--g-on-surface);font-size:14px}
+  a{color:var(--g-primary)}
+  .eyebrow{font-size:11px;font-weight:500;letter-spacing:.08em;color:var(--g-on-surface-var) !important}
+
+  button{font-family:var(--g-font-display);font-weight:500;border-radius:20px}
+  .btn-primary{background:var(--g-primary);color:#fff;min-height:40px;padding:0 24px;font-size:14px}
+  .btn-primary:hover{background:var(--g-primary);box-shadow:0 1px 3px rgba(0,0,0,.3)}
+  .btn-ghost,.btn-line{background:transparent;color:var(--g-primary);border:1px solid var(--g-outline);min-height:40px;padding:0 20px;font-size:14px}
+  .btn-line:hover,.btn-ghost:hover{background:var(--g-hover);border-color:var(--g-outline)}
+  .btn-ok{background:var(--g-green);color:#fff;min-height:40px;padding:0 24px;font-size:14px}
+  .btn-bad{background:transparent;color:var(--g-red);border:1px solid var(--g-outline);min-height:40px;padding:0 24px;font-size:14px}
+  .btn-bad:hover{background:var(--g-red-c)}
+  .btn-sm{min-height:36px;padding:0 16px;font-size:13px}
+
+  input,select,textarea{font-size:14px;border:1px solid var(--g-outline);border-radius:8px;color:var(--g-on-surface);min-height:44px}
+  input:focus,select:focus,textarea:focus{border-color:var(--g-primary);box-shadow:inset 0 0 0 1px var(--g-primary)}
+  input[type=checkbox],input[type=radio]{min-height:0;accent-color:var(--g-primary)}
+  label{font-size:12px;font-weight:500;color:var(--g-on-surface-var)}
+
+  /* Barra superior clara */
+  .topbar{background:var(--g-surface-low);color:var(--g-on-surface);min-height:64px;padding:8px 22px}
+  .topbar img.wordmark.light{content:url('../assets/logo/connectia-purple.png');height:44px}
+  .navlink{color:var(--g-on-surface-var);font-size:14px;min-height:40px;padding:0 16px;border-radius:20px;display:inline-flex;align-items:center}
+  .navlink:hover{background:rgba(31,26,31,.08);color:var(--g-on-surface)}
+  .navlink.active{background:var(--g-secondary-container);color:var(--g-on-secondary-container)}
+  .userchip{font-size:14px;color:var(--g-on-surface)}
+  .avatar{background:var(--g-primary);font-family:var(--g-font-display);font-weight:500;width:36px;height:36px}
+  .rolepill{font-size:12px;font-weight:500;text-transform:none;letter-spacing:0;background:var(--g-secondary-container);
+    color:var(--g-on-secondary-container);border:none;height:24px;padding:0 12px;display:inline-flex;align-items:center;border-radius:12px}
+  #apbadge span,#fzbadge span{background:var(--g-primary) !important;color:#fff !important;font-weight:500 !important}
+
+  /* Encabezado de sección (antes héroe con degradado) */
+  .hero{background:transparent;color:var(--g-on-surface);padding:28px 0 8px}
+  .hero h1{font-family:var(--g-font-display);font-size:clamp(24px,3.4vw,32px);font-weight:400;letter-spacing:0;line-height:1.2;margin:8px 0 8px}
+  .hero p{font-size:14px;color:var(--g-on-surface-var)}
+  .hero .num{display:none}
+  .section{padding:28px 0}
+  .section h2,.page h1,.page h2{font-family:var(--g-font-display);letter-spacing:0 !important}
+  .section h2,.page h1{font-weight:400 !important}
+
+  .grid{gap:16px;margin-top:20px}
+  .card{border:1px solid var(--g-outline-soft);border-radius:16px;padding:24px}
+  .card:hover{transform:none;box-shadow:none;background:var(--g-hover)}
+  .card h3{font-family:var(--g-font-display);font-size:16px;font-weight:500;letter-spacing:0}
+  .card p{font-size:14px;color:var(--g-on-surface-var)}
+  .card .accent{display:none}
+  .chain{font-size:12px}
+  .chain .step{background:var(--g-surface-high);font-weight:500;color:var(--g-on-surface-var)}
+  .soon{background:var(--g-surface-high);color:var(--g-on-surface-var);opacity:1;font-size:11px;font-weight:500;letter-spacing:.04em}
+
+  /* Acceso */
+  .auth-wrap{background:var(--g-surface-low);min-height:100vh}
+  .auth-card{border-radius:28px;box-shadow:none;border:1px solid var(--g-outline-soft)}
+  .auth-card h2{font-family:var(--g-font-display);font-size:24px;font-weight:400;letter-spacing:0}
+  .auth-card .sub{font-size:14px;color:var(--g-on-surface-var)}
+  .auth-card input{min-height:48px;font-size:16px}
+  .auth-card .btn-primary{min-height:48px;border-radius:24px}
+  .switch b{color:var(--g-primary);font-weight:500}
+  .msg{border-radius:12px;border:none !important;font-size:13px}
+  .msg.err{background:var(--g-red-c);color:var(--g-red)}
+  .msg.ok{background:var(--g-green-c);color:var(--g-green)}
+
+  .page{padding:24px 0 80px}
+  .panel{border:1px solid var(--g-outline-soft);border-radius:16px;padding:24px}
+  .panel h2{font-family:var(--g-font-display);font-size:16px;font-weight:500;letter-spacing:0}
+  .panel .ph{font-size:13px;color:var(--g-on-surface-var)}
+
+  .tbl-wrap{border:1px solid var(--g-outline-soft);border-radius:12px}
+  thead th{background:transparent;color:var(--g-on-surface-var);font-size:13px;font-weight:500;text-transform:none;letter-spacing:0;
+    border-bottom:1px solid var(--g-outline-soft);padding:12px 10px}
+  tbody td{border-bottom:1px solid var(--g-divider)}
+  tbody td input,tbody td select{border-radius:8px;font-size:14px;min-height:40px}
+  .t-del{background:transparent;color:var(--g-red);border-radius:50%;width:40px;height:40px}
+  .t-del:hover{background:var(--g-red-c)}
+  .totalbox{background:var(--g-primary-container);color:var(--g-on-primary-container);font-family:var(--g-font-display);font-weight:500;
+    font-size:18px;border-radius:16px;font-variant-numeric:tabular-nums}
+  .drop{border:1px dashed var(--g-outline);border-radius:16px;color:var(--g-on-surface-var)}
+  .drop:hover{border-color:var(--g-primary);background:var(--g-hover)}
+  .att{border:1px solid var(--g-outline-soft);border-radius:12px}
+  .att .tag{font-size:11px;font-weight:500;border-radius:8px;text-transform:uppercase}
+  .tag.pdf{background:var(--g-red-c);color:var(--g-red)}.tag.xml{background:var(--g-blue-c);color:var(--g-blue)}
+  .tag.otro{background:var(--g-surface-high);color:var(--g-on-surface-var)}
+  .legalbox{background:var(--g-surface-low);border:none;border-radius:12px;color:var(--g-on-surface)}
+  .legalbox .t b{color:var(--g-primary);font-weight:500}
+
+  .status{height:24px;padding:0 12px;border-radius:12px;font-size:12px;font-weight:500}
+  .st-borrador{background:var(--g-surface-high);color:var(--g-on-surface-var)}
+  .st-pendiente,.st-comprobando{background:var(--g-amber-c);color:var(--g-amber)}
+  .st-aprobado{background:var(--g-green-c);color:var(--g-green)}
+  .st-por_firmar{background:var(--g-blue-c);color:var(--g-blue)}
+  .st-rechazado{background:var(--g-red-c);color:var(--g-red)}
+  .st-sellado{background:var(--g-secondary-container);color:var(--g-on-secondary-container)}
+  .plazo{font-size:12px;font-weight:500;border-radius:12px;height:24px;padding:0 12px;display:inline-flex;align-items:center}
+  .plazo.ok{background:var(--g-green-c);color:var(--g-green)}
+  .plazo.urge{background:var(--g-amber-c);color:var(--g-amber)}
+  .plazo.venc{background:var(--g-red-c);color:var(--g-red)}
+
+  .list-item{border:1px solid var(--g-outline-soft);border-radius:16px;min-height:56px}
+  .list-item:hover{border-color:var(--g-outline-soft);box-shadow:none;background:var(--g-hover)}
+  .list-item .folio{font-weight:500}
+  .list-item .amt{font-weight:500;font-variant-numeric:tabular-nums}
+  .filterbar{gap:8px}
+  .chip{background:transparent;border:1px solid var(--g-outline);color:var(--g-on-surface-var);min-height:32px;padding:0 12px;border-radius:8px;font-size:13px;font-weight:500}
+  .chip.on{background:var(--g-secondary-container);color:var(--g-on-secondary-container);border-color:transparent}
+
+  .tl-dot .circle{border:1px solid var(--g-outline);font-weight:500}
+  .tl-step.done .circle{background:var(--g-green);border-color:var(--g-green)}
+  .tl-step.rej .circle{background:var(--g-red);border-color:var(--g-red)}
+  .tl-step.curr .circle{background:var(--g-primary);border-color:var(--g-primary);animation:none}
+  .tl-dot .line{width:1px;background:var(--g-outline-soft)}
+  .tl-body .role{font-weight:500}
+  .dkv .k,.kpis span,.fiscal-grid span{font-size:12px;text-transform:none;letter-spacing:0;font-weight:500;color:var(--g-on-surface-var)}
+  .dkv .v{font-size:14px;font-weight:500}
+  .kpis b{font-family:var(--g-font-display);font-size:22px;font-weight:400}
+  .fiscal-grid b{font-weight:500;font-size:14px}
+  .fiscalbox{background:var(--g-surface);border:1px solid var(--g-outline-soft);border-left:1px solid var(--g-outline-soft);border-radius:16px}
+  .fiscalbox h3{font-family:var(--g-font-display);font-weight:500 !important;font-size:16px !important}
+  .warnbox{background:var(--g-amber-c);border:none;color:var(--g-on-surface);border-radius:12px}
+  .warnbox b{color:var(--g-on-surface)}
+  .banner{background:var(--g-secondary-container);border:none;color:var(--g-on-secondary-container);border-radius:12px}
+  .prog{height:8px;background:var(--g-surface-high)}
+  .mrow{border-radius:12px;min-height:44px}
+  .mrow:hover{background:var(--g-hover)}
+  .seg{background:transparent;padding:0;gap:8px}
+  .seg button{border:1px solid var(--g-outline);border-radius:8px;min-height:40px;color:var(--g-on-surface-var);font-size:14px}
+  .seg button.on{background:var(--g-secondary-container);color:var(--g-on-secondary-container);border-color:transparent;box-shadow:none}
+  .sigpad{border:1px dashed var(--g-outline)}
+
+  .modal-bg{background:rgba(0,0,0,.32)}
+  .modal{border-radius:28px;padding:24px}
+  .modal h3{font-family:var(--g-font-display);font-size:22px;font-weight:400}
+  .toast{background:#322F33;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+  .foot-aphorism{background:transparent;color:var(--g-on-surface-var);font-size:12px}
+  .foot-aphorism i{color:var(--g-on-surface-var)}
+  .spinner{border-color:var(--g-surface-high);border-top-color:var(--g-primary)}
+
+  /* ---- Firma electrónica (firmar.html) ---- */
+  .top{background:var(--g-surface-low);color:var(--g-on-surface);min-height:64px;padding:8px 22px}
+  .top img{content:url('../assets/logo/connectia-purple.png');height:44px}
+  .top span{color:var(--g-on-surface-var);font-size:11px;font-weight:500;letter-spacing:.08em}
+  .wrap h1{font-family:var(--g-font-display);font-size:24px;font-weight:400;letter-spacing:0}
+  .lead{font-size:14px;color:var(--g-on-surface-var)}
+  .doc{border-bottom:1px solid var(--g-divider)}
+  .doc b{font-weight:500}
+  .pill{font-size:12px;font-weight:500;border-radius:12px;height:24px;padding:0 12px;display:inline-flex;align-items:center}
+  .p-turno{background:var(--g-blue-c);color:var(--g-blue)}.p-ok{background:var(--g-green-c);color:var(--g-green)}
+  .p-wait{background:var(--g-amber-c);color:var(--g-amber)}.p-bad{background:var(--g-red-c);color:var(--g-red)}
+  .btn{font-family:var(--g-font-display);font-weight:500;font-size:14px;min-height:44px;padding:0 24px;border-radius:22px}
+  .wrap .btn-primary{min-height:48px;border-radius:24px}
+  .wrap .btn-line{border:1px solid var(--g-outline);background:transparent;min-height:44px}
+  .btn-link{color:var(--g-red);min-height:44px}
+  .viewer{border:1px solid var(--g-outline-soft)}
+  .nombre-in{border:1px solid var(--g-outline);border-radius:8px;font-size:16px;min-height:48px}
+  .pad{border:1px dashed var(--g-outline)}
+  .muted{color:var(--g-on-surface-var);font-size:13px}
+  label.chk{font-size:14px;font-weight:400;color:var(--g-on-surface)}
+
+  @media (max-width:1024px){
+    .btn-primary,.btn-ghost,.btn-line,.btn-ok,.btn-bad,.btn-sm,.navlink,.seg button,.chip{min-height:44px}
+    tbody td input,tbody td select{min-height:44px}
+    .t-del{width:44px;height:44px}
+  }
+  @media (max-width:599px){
+    .topbar{padding:8px 12px}
+    .topbar .nav{flex-wrap:nowrap;overflow-x:auto;max-width:100vw;margin:0 -12px;padding:0 12px;scrollbar-width:none}
+    .topbar .nav::-webkit-scrollbar{display:none}
+    .navlink{white-space:nowrap;flex:none}
+    .container{padding:0 16px}
+    .panel,.card{padding:20px 16px}
+    .auth-wrap{padding:16px}
+    .auth-card{padding:28px 20px}
+    input,select,textarea,.nombre-in{font-size:16px}
+    .list-item{flex-wrap:wrap}
+    .totalbar{flex-wrap:wrap}
+    .modal-bg{padding:12px;align-items:flex-end}
+    .modal{padding:20px 16px;max-height:92vh;overflow:auto}
+    .fiscalbox{padding:16px}
+    .viewer{height:420px}
+    .wrap{padding:12px 12px 60px}
+  }
+}
