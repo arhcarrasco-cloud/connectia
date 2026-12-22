@@ -9,7 +9,7 @@
 
 | Archivo | Qué es |
 |---|---|
-| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 31 sitios. Editando esto cambia el sitio web Y el PDF. |
+| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 43 sitios. Editando esto cambia el sitio web Y el PDF. |
 | `data/videos.json` | Los 13 videos de la pestaña Videos (fuente: Google Drive o mp4 propio). |
 | `assets/sitios/` | Las fotos con el mockup de campaña aplicado. |
 | `index.html` | El sitio. No necesitas tocarlo para agregar sitios. |
@@ -142,3 +142,9 @@ El detalle de la deduplicación vive en `_fuentes/merge_pdfs.py` (diccionario `D
 
 > Ojo: los PDFs originales del proveedor traen tarifas de compra. Las tarifas del JSON son
 > las de venta al cliente — no publicar las del PDF fuente.
+
+## Carga 2026-12-22 · Muros Publicitarios 2026
+
+De `Connectia_Muros_Publicitarios_2026.pdf` (15-dic-2026) se agregaron los 5 espacios que faltaban: I945A, I945B, M8,
+ALM1446 y R1386, y las medidas de RC1728. Los demás ya estaban (MAC2150FACHADA = OPP-SAT, MAC90AB = OPP-TOREO).
+Van sin tarifa. I945A, I945B, M8 y R1386 vienen "[Por confirmar]" en medidas.

@@ -1137,7 +1137,7 @@
   "titulo": "Río Consulado 1728 · Tepeyac",
   "ubic": "Av. Río Consulado 1728 · Gustavo A. Madero",
   "tarifa": 0,
-  "medidas": "Por confirmar · Lona front",
+  "medidas": "11 × 5.5 m · Lona front",
   "imp": "alto",
   "impMes": 6200000,
   "aud": "NSE C/D · Nororiente CDMX",
@@ -1280,6 +1280,149 @@
     "Condesa 500 m",
     "Chapultepec 1 km"
    ]
+  },
+  "zona": "Sur · Poniente"
+ },
+ {
+  "id": "OPP-I945A",
+  "cat": "muro",
+  "titulo": "Insurgentes 945 A · Nápoles",
+  "ubic": "Av. Insurgentes Sur 945 · Benito Juárez",
+  "tarifa": 0,
+  "medidas": "Por confirmar · Lona front",
+  "imp": "alto",
+  "impMes": 7741046,
+  "aud": "Nápoles–Del Valle",
+  "obj": "Muro en altura sobre Insurgentes Sur",
+  "beneficio": "Muro alto sobre Insurgentes Sur, en el corredor del Metrobús, visible por encima del arbolado. Se puede combinar con el Insurgentes 945 B.",
+  "estatus": "disponible",
+  "campanas": [
+   "Buen Fin",
+   "Hot Sale",
+   "Lanzamientos"
+  ],
+  "foto": "assets/sitios/OPP-I945A.jpg",
+  "fotoWm": "assets/sitios/OPP-I945A.jpg",
+  "dir": "Av. Insurgentes Sur 945, Benito Juárez, 03710, CDMX",
+  "lat": 19.385028,
+  "lng": -99.175564,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "zona": "Sur · Poniente",
+  "mockup": "Mercedes-Benz"
+ },
+ {
+  "id": "OPP-I945B",
+  "cat": "muro",
+  "titulo": "Insurgentes 945 B · Nápoles",
+  "ubic": "Av. Insurgentes Sur 945 · Benito Juárez",
+  "tarifa": 0,
+  "medidas": "Por confirmar · Lona front",
+  "imp": "alto",
+  "impMes": 7741046,
+  "aud": "Nápoles–Del Valle",
+  "obj": "Dos caras verticales sobre Insurgentes Sur",
+  "beneficio": "Dos caras verticales en el mismo edificio, junto al cruce hacia Holbein y San Antonio. Permite contar una campaña en dos tiempos.",
+  "estatus": "disponible",
+  "campanas": [
+   "Buen Fin",
+   "Hot Sale",
+   "Lanzamientos"
+  ],
+  "foto": "assets/sitios/OPP-I945B.jpg",
+  "fotoWm": "assets/sitios/OPP-I945B.jpg",
+  "dir": "Av. Insurgentes Sur 945, Benito Juárez, 03710, CDMX",
+  "lat": 19.385028,
+  "lng": -99.175564,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "zona": "Sur · Poniente",
+  "mockup": "LEGO"
+ },
+ {
+  "id": "OPP-M8",
+  "cat": "muro",
+  "titulo": "Minnesota 8 · Nápoles",
+  "ubic": "Minnesota 8, Col. Nápoles · Benito Juárez",
+  "tarifa": 0,
+  "medidas": "Por confirmar · Lona front",
+  "imp": "medio",
+  "impMes": 2913056,
+  "aud": "Nápoles",
+  "obj": "Muro vertical dentro de la colonia Nápoles",
+  "beneficio": "Vertical a escala de calle en la colonia Nápoles: cercanía con quien vive, trabaja y camina en la zona.",
+  "estatus": "disponible",
+  "campanas": [
+   "Buen Fin",
+   "Hot Sale",
+   "Lanzamientos"
+  ],
+  "foto": "assets/sitios/OPP-M8.jpg",
+  "fotoWm": "assets/sitios/OPP-M8.jpg",
+  "dir": "Minnesota 8, Col. Nápoles, Benito Juárez, 03810, CDMX",
+  "lat": 19.39392,
+  "lng": -99.175985,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "zona": "Sur · Poniente",
+  "mockup": "Pepsi"
+ },
+ {
+  "id": "OPP-ALM1446",
+  "cat": "muro",
+  "titulo": "Periférico · López Mateos 1446",
+  "ubic": "Blvd. Adolfo López Mateos 1446 · Álvaro Obregón",
+  "tarifa": 0,
+  "medidas": "12 × 8 m · Lona front",
+  "imp": "medio",
+  "impMes": 3765198,
+  "aud": "Periférico · Álvaro Obregón",
+  "obj": "Muro de 96 m² a la altura del Periférico elevado",
+  "beneficio": "Formato horizontal de 96 m² que queda de frente al conductor sobre los carriles elevados de Periférico.",
+  "estatus": "disponible",
+  "campanas": [
+   "Buen Fin",
+   "Hot Sale",
+   "Lanzamientos"
+  ],
+  "foto": "assets/sitios/OPP-ALM1446.jpg",
+  "fotoWm": "assets/sitios/OPP-ALM1446.jpg",
+  "dir": "Blvd. Adolfo López Mateos 1446, Álvaro Obregón, 03700, CDMX",
+  "lat": 19.378819,
+  "lng": -99.191397,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "zona": "Sur · Poniente"
+ },
+ {
+  "id": "OPP-R1386",
+  "cat": "muro",
+  "titulo": "Av. Revolución 1386 · Álvaro Obregón",
+  "ubic": "Av. Revolución 1386 · Álvaro Obregón",
+  "tarifa": 0,
+  "medidas": "Por confirmar · Lona mesh",
+  "imp": "medio",
+  "impMes": 3919350,
+  "aud": "Av. Revolución · Álvaro Obregón",
+  "obj": "Muro de gran formato sobre Av. Revolución",
+  "beneficio": "Fachada lateral completa de un edificio sobre Av. Revolución, visible desde el semáforo.",
+  "estatus": "disponible",
+  "campanas": [
+   "Buen Fin",
+   "Hot Sale",
+   "Lanzamientos"
+  ],
+  "foto": "assets/sitios/OPP-R1386.jpg",
+  "fotoWm": "assets/sitios/OPP-R1386.jpg",
+  "dir": "Av. Revolución 1386, Álvaro Obregón, 01020, CDMX",
+  "lat": 19.356781,
+  "lng": -99.189654,
+  "specs": {
+   "material": "Lona Mesh"
   },
   "zona": "Sur · Poniente"
  },
