@@ -9,7 +9,7 @@
 
 | Archivo | Qué es |
 |---|---|
-| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 42 sitios. Editando esto cambia el sitio web Y el PDF. |
+| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 48 sitios. Editando esto cambia el sitio web Y el PDF. |
 | `data/videos.json` | Los 13 videos de la pestaña Videos (fuente: Google Drive o mp4 propio). |
 | `assets/sitios/` | Las fotos con el mockup de campaña aplicado. |
 | `index.html` | El sitio. No necesitas tocarlo para agregar sitios. |
@@ -74,6 +74,7 @@ git add SitiosConnectia && git commit -m "Sitios Connectia" && git push
 | `interes` | lista de `{n, m}` | Sitios de interés: nombre y distancia en metros. El más cercano sale en la tarjeta. |
 | `imp` | `alto` · `medio` · `tactico` | Solo pinta el color del chip. |
 | `impMes` | número | Impactos de la presentación. `4100000` se muestra como `4.1 M`. |
+| `disp` | `Todo 2027` · `Marzo a diciembre de 2027` · `Ocupado todo 2027` | Opcional. Disponibilidad 2027 en la ficha. |
 | `estatus` | `disponible` · `bloqueada` · `no_disponible` | Semáforo verde / naranja / rojo. |
 | `campanas` | lista de textos | Chips amarillos al pie de la ficha. |
 | `lat` / `lng` | decimales | Alimentan el botón "Ver en mapa" (Geonexa). |
@@ -149,3 +150,8 @@ I945A, I945B, M8 y R1386 vienen "[Por confirmar]" en medidas.
 Segunda pasada el mismo día: medidas, impactos, direcciones, coordenadas y fotos igualadas a la presentación; se quitó
 MAC495C; sin costos en todo el sitio; mockups con Nu, Barcel, Banco Plata, Netflix, DiDi, Heineken, Lala, Corona, Amazon
 y Banamex. Los sitios de interés salen de OpenStreetMap (distancia en línea recta desde el pin).
+
+Tercera pasada (22-dic-2026): cruce con el catálogo 2027 del proveedor (28 espacios). Se agregaron MAC495C, T1535 y los
+puentes PLVA, PLVB, PTA y PTB; medidas de I945A, I945B, M8, ALM1446, RC1728 e I253B; disponibilidad 2027 al 18-dic.
+**Mockups a tamaño real:** el arte se arma con la misma proporción ancho × alto del soporte y nunca se estira; en la mega
+valla la foto muestra unos 22 de los 108 m, así que el arte se repite en módulos.

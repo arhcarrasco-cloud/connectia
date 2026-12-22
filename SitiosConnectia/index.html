@@ -579,6 +579,7 @@ function openSitio(id){
      ${(m.campanas||[]).length?`<div class="mt20"><div class="eyebrow">Campañas sugeridas</div>
        <div class="media-meta mt10">${m.campanas.map(c=>`<span class="chip wm">${c}</span>`).join('')}</div></div>`:''}
      <div class="semaforo mt20">${semaforoHtml(m.estatus)}</div>
+     ${m.disp?`<p class="body mt10"><b>Disponibilidad 2027:</b> ${m.disp.replace(/ (de )?2027$/,'').replace(/^Todo$/,'todo el año').replace(/^Ocupado todo$/,'ocupado todo el año')}</p><div class="nota">Dato al 18 de diciembre de 2026, sujeto a confirmación</div>`:''}
      ${(m.incluye||[]).length?`<div class="mt20"><div class="eyebrow">Qué incluye</div>
        <ul class="body mt10" style="padding-left:18px;line-height:1.8">
        ${m.incluye.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
@@ -888,7 +889,7 @@ function exportXLSX(){
     'Ubicación':m.ubic,'Dirección':m.dir||'','Medidas':m.medidas,
     'Impactos':m.impMes||0,'Cuánto interesa':NIVEL[SEL.get(m.id)],
     'Sitios de interés':(m.interes||[]).map(p=>p.n+' ('+fmtDist(p.m)+')').join(', '),
-    'Audiencia':m.aud||'','Nivel de impacto':m.imp||'','Estatus':m.estatus||'disponible',
+    'Audiencia':m.aud||'','Nivel de impacto':m.imp||'','Estatus':m.estatus||'disponible','Disponibilidad 2027':m.disp||'',
     'Latitud':m.lat,'Longitud':m.lng,
     'Mapa':m.lat?`https://connectia.mx/geonexa/?lat=${m.lat}&lng=${m.lng}&r=500`:''
   }));
@@ -897,7 +898,7 @@ function exportXLSX(){
     'Impactos':items.reduce((a,b)=>a+(b.impMes||0),0)});
   const ws=XLSX.utils.json_to_sheet(rows);
   ws['!cols']=[{wch:4},{wch:15},{wch:42},{wch:17},{wch:34},{wch:44},{wch:26},
-               {wch:14},{wch:16},{wch:70},{wch:30},{wch:16},{wch:14},{wch:11},{wch:11},{wch:52}];
+               {wch:14},{wch:16},{wch:70},{wch:30},{wch:16},{wch:14},{wch:28},{wch:11},{wch:11},{wch:52}];
   const wb=XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb,ws,'Selección');
   XLSX.writeFile(wb,'Sitios-Connectia-Seleccion.xlsx');

@@ -257,7 +257,8 @@
    {
     "src": "assets/sitios/OPP-SAT-3.jpg"
    }
-  ]
+  ],
+  "disp": "Febrero a diciembre de 2027"
  },
  {
   "id": "OPP-TOREO",
@@ -354,7 +355,8 @@
     "src": "assets/sitios/OPP-TOREO-banamex.jpg",
     "mockup": "Banamex"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-GLORIETA",
@@ -893,7 +895,7 @@
   "aud": "NSE C+/C · Periférico Norte",
   "obj": "El muro más grande del corredor: 71 m de frente sobre Periférico",
   "beneficio": "1,846 m² de superficie sobre Periférico Norte con vista sur e iluminación. Anchor: C. Comercial Sentura (10 M visitas). Atizapán 3 km · Satélite 4 km · CDMX 8 km.",
-  "estatus": "disponible",
+  "estatus": "no_disponible",
   "campanas": [
    "Lanzamientos",
    "Buen Fin",
@@ -951,7 +953,8 @@
    {
     "src": "assets/sitios/OPP-MAC2610-3.jpg"
    }
-  ]
+  ],
+  "disp": "Ocupado todo 2027"
  },
  {
   "id": "OPP-MAC2610B",
@@ -1022,7 +1025,8 @@
    {
     "src": "assets/sitios/OPP-MAC2610B-3.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-MAC2150A",
@@ -1094,7 +1098,8 @@
    {
     "src": "assets/sitios/OPP-MAC2150A-3.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-MAC2150B",
@@ -1166,7 +1171,8 @@
    {
     "src": "assets/sitios/OPP-MAC2150B-3.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-MAC2150C",
@@ -1238,7 +1244,8 @@
    {
     "src": "assets/sitios/OPP-MAC2150C-3.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-MAC495AB",
@@ -1300,8 +1307,304 @@
   "fotos": [
    {
     "src": "assets/sitios/OPP-MAC495AB-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC495AB-a.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-MAC495C",
+  "cat": "muro",
+  "imp": "alto",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "zona": "Periférico Norte · Satélite",
+  "titulo": "Naucalpan C · Periférico Norte",
+  "ubic": "Blvd. Manuel Ávila Camacho 495 · Naucalpan",
+  "medidas": "22.5 × 10.5 m",
+  "impMes": 1735045,
+  "aud": "NSE C+/C · Naucalpan",
+  "obj": "Gran formato horizontal de entrada a CDMX por Periférico",
+  "beneficio": "236 m² horizontales sobre Periférico Norte, en el tramo de acceso a la ciudad desde Satélite y Atizapán.",
+  "foto": "assets/sitios/OPP-MAC495C.jpg",
+  "dir": "Boulevard Manuel Ávila Camacho 495, Naucalpan, Edo. Méx.",
+  "lat": 19.470301,
+  "lng": -99.226353,
+  "specs": {
+   "material": "Lona Front",
+   "vista": "Natural",
+   "nse": "C+ C",
+   "iluminacion": "Sí",
+   "clasificacion": "AAA",
+   "zonas": [
+    "Satélite 4 km",
+    "Atizapán 6 km",
+    "CDMX 2 km",
+    "Polanco 3 km"
+   ]
+  },
+  "interes": [
+   {
+    "n": "Parque Revolución",
+    "m": 738
+   },
+   {
+    "n": "IMSS Hospital General de Zona 194",
+    "m": 834
+   },
+   {
+    "n": "Elektra",
+    "m": 1123
+   },
+   {
+    "n": "Museo Tlatilca",
+    "m": 1160
+   },
+   {
+    "n": "Cinemex Plaza San Esteban",
+    "m": 1485
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC495C-2.jpg"
+   }
+  ],
+  "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-PLVA",
+  "cat": "muro",
+  "imp": "alto",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "zona": "Periférico Norte · Satélite",
+  "titulo": "Puente Gustavo Baz A · Naucalpan",
+  "lat": 19.483444,
+  "obj": "Puente peatonal con vista de frente al conductor",
+  "beneficio": "Cara A del puente sobre Gustavo Baz: cruza la vialidad de lado a lado y queda de frente al tránsito. Se puede combinar con la cara B.",
+  "foto": "assets/sitios/OPP-PLVA.jpg",
+  "mockup": "Ford",
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-PLVA-2.jpg",
+    "mockup": "LEGO"
+   }
+  ],
+  "ubic": "Av. Dr. Gustavo Baz · Naucalpan",
+  "medidas": "Medidas por confirmar",
+  "impMes": 5622280,
+  "aud": "Vehicular · Naucalpan",
+  "dir": "Vía Dr. Gustavo Baz, Col. Santa María Nativitas, Naucalpan de Juárez, Edo. Méx.",
+  "lng": -99.230791,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "interes": [
+   {
+    "n": "Walmart Supercenter",
+    "m": 268
+   },
+   {
+    "n": "Museo Tlatilca",
+    "m": 509
+   },
+   {
+    "n": "The Home Depot",
+    "m": 712
+   },
+   {
+    "n": "Teatro de la Ciudad Bicentenario",
+    "m": 730
+   },
+   {
+    "n": "Hospital de Traumatología de Lomas Verdes",
+    "m": 909
+   },
+   {
+    "n": "Soriana",
+    "m": 1010
+   }
+  ],
+  "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-PLVB",
+  "cat": "muro",
+  "imp": "alto",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "zona": "Periférico Norte · Satélite",
+  "titulo": "Puente Gustavo Baz B · Naucalpan",
+  "lat": 19.483544,
+  "obj": "Puente peatonal con vista de frente al conductor",
+  "beneficio": "Cara B del mismo puente, para el sentido contrario de Gustavo Baz. Con la cara A cubre los dos sentidos de la vialidad.",
+  "foto": "assets/sitios/OPP-PLVB.jpg",
+  "mockup": "Trident",
+  "ubic": "Av. Dr. Gustavo Baz · Naucalpan",
+  "medidas": "Medidas por confirmar",
+  "impMes": 5622280,
+  "aud": "Vehicular · Naucalpan",
+  "dir": "Vía Dr. Gustavo Baz, Col. Santa María Nativitas, Naucalpan de Juárez, Edo. Méx.",
+  "lng": -99.230791,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "interes": [
+   {
+    "n": "Walmart Supercenter",
+    "m": 268
+   },
+   {
+    "n": "Museo Tlatilca",
+    "m": 509
+   },
+   {
+    "n": "The Home Depot",
+    "m": 712
+   },
+   {
+    "n": "Teatro de la Ciudad Bicentenario",
+    "m": 730
+   },
+   {
+    "n": "Hospital de Traumatología de Lomas Verdes",
+    "m": 909
+   },
+   {
+    "n": "Soriana",
+    "m": 1010
+   }
+  ],
+  "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-PTA",
+  "cat": "muro",
+  "imp": "alto",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "zona": "Periférico Norte · Satélite",
+  "titulo": "Puente Toreo A · Parque Central",
+  "lat": 19.453684,
+  "obj": "Puente peatonal en el acceso a Toreo Parque Central",
+  "beneficio": "Cara A del puente junto a Toreo Parque Central, con tránsito vehicular, transporte público y peatones a pie de sitio. Se puede combinar con la cara B.",
+  "foto": "assets/sitios/OPP-PTA.jpg",
+  "mockup": "Samsung",
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-PTA-2.jpg",
+    "mockup": "Banorte"
+   }
+  ],
+  "ubic": "Toreo Parque Central · Naucalpan",
+  "medidas": "Medidas por confirmar",
+  "impMes": 4586437,
+  "aud": "Vehicular y peatonal · Toreo",
+  "dir": "Blvd. Manuel Ávila Camacho, Col. Residencial Lomas de Sotelo, Naucalpan de Juárez, Edo. Méx.",
+  "lng": -99.21842,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "interes": [
+   {
+    "n": "Toreo Parque Central",
+    "m": 74
+   },
+   {
+    "n": "Liverpool",
+    "m": 106
+   },
+   {
+    "n": "Cinépolis Parque Toreo",
+    "m": 128
+   },
+   {
+    "n": "Pericentro",
+    "m": 186
+   },
+   {
+    "n": "Walmart Supercenter",
+    "m": 416
+   },
+   {
+    "n": "Metro Cuatro Caminos",
+    "m": 763
+   }
+  ],
+  "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-PTB",
+  "cat": "muro",
+  "imp": "alto",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "zona": "Periférico Norte · Satélite",
+  "titulo": "Puente Toreo B · Parque Central",
+  "lat": 19.453784,
+  "obj": "Puente peatonal en el acceso a Toreo Parque Central",
+  "beneficio": "Cara B del mismo puente, para el sentido contrario. Con la cara A cubre los dos sentidos del paso junto a Toreo Parque Central.",
+  "foto": "assets/sitios/OPP-PTB.jpg",
+  "mockup": "Banamex",
+  "ubic": "Toreo Parque Central · Naucalpan",
+  "medidas": "Medidas por confirmar",
+  "impMes": 4586437,
+  "aud": "Vehicular y peatonal · Toreo",
+  "dir": "Blvd. Manuel Ávila Camacho, Col. Residencial Lomas de Sotelo, Naucalpan de Juárez, Edo. Méx.",
+  "lng": -99.21842,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "interes": [
+   {
+    "n": "Toreo Parque Central",
+    "m": 74
+   },
+   {
+    "n": "Liverpool",
+    "m": 106
+   },
+   {
+    "n": "Cinépolis Parque Toreo",
+    "m": 128
+   },
+   {
+    "n": "Pericentro",
+    "m": 186
+   },
+   {
+    "n": "Walmart Supercenter",
+    "m": 416
+   },
+   {
+    "n": "Metro Cuatro Caminos",
+    "m": 763
+   }
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-I253A",
@@ -1367,21 +1670,25 @@
    },
    {
     "src": "assets/sitios/OPP-I253A-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-I253A-a.jpg"
    }
-  ]
+  ],
+  "disp": "Marzo a diciembre de 2027"
  },
  {
   "id": "OPP-I253B",
   "cat": "muro",
   "titulo": "Insurgentes 253 B · Roma",
   "ubic": "Av. Insurgentes Sur 253 · Roma Norte",
-  "medidas": "8.5 × 18.5 m",
+  "medidas": "8.5 × 22.5 m",
   "imp": "medio",
   "impMes": 7741046,
   "aud": "NSE C+/C · Roma–Condesa",
   "obj": "Formato vertical sobre el corredor Insurgentes",
   "beneficio": "Cara vertical del Hotel Hive: lectura larga para quien avanza sobre Insurgentes en el tramo Roma–Reforma.",
-  "estatus": "disponible",
+  "estatus": "no_disponible",
   "campanas": [
    "Lanzamientos",
    "Buen Fin",
@@ -1437,8 +1744,12 @@
    },
    {
     "src": "assets/sitios/OPP-I253B-4.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-I253B-a.jpg"
    }
-  ]
+  ],
+  "disp": "Ocupado todo 2027"
  },
  {
   "id": "OPP-MAC126",
@@ -1506,8 +1817,12 @@
    },
    {
     "src": "assets/sitios/OPP-MAC126-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC126-a.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-PSC18",
@@ -1574,8 +1889,12 @@
   "fotos": [
    {
     "src": "assets/sitios/OPP-PSC18-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-PSC18-a.jpg"
    }
-  ]
+  ],
+  "disp": "Febrero a diciembre de 2027"
  },
  {
   "id": "OPP-EN1031",
@@ -1588,7 +1907,7 @@
   "aud": "NSE A/B/C+ · Polanco",
   "obj": "Vertical de 161 m² en el corazón comercial de Polanco",
   "beneficio": "Sobre Ejército Nacional junto a Pabellón Polanco, con Antara como anchor: Palacio de Hierro, Nike, Apple, Cinépolis e Inditex a la redonda.",
-  "estatus": "disponible",
+  "estatus": "no_disponible",
   "campanas": [
    "Lanzamientos",
    "Buen Fin",
@@ -1644,8 +1963,12 @@
    },
    {
     "src": "assets/sitios/OPP-EN1031-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-EN1031-a.jpg"
    }
-  ]
+  ],
+  "disp": "Octubre a diciembre de 2027"
  },
  {
   "id": "OPP-H1818",
@@ -1712,7 +2035,8 @@
    {
     "src": "assets/sitios/OPP-H1818-3.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-MO193A",
@@ -1783,8 +2107,12 @@
    },
    {
     "src": "assets/sitios/OPP-MO193A-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MO193A-a.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-MO193B",
@@ -1855,15 +2183,19 @@
    },
    {
     "src": "assets/sitios/OPP-MO193B-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MO193B-a.jpg"
    }
-  ]
+  ],
+  "disp": "Febrero a diciembre de 2027"
  },
  {
   "id": "OPP-RC1728",
   "cat": "muro",
   "titulo": "Río Consulado 1728 · Tepeyac",
   "ubic": "Av. Río Consulado 1728 · Gustavo A. Madero",
-  "medidas": "11 × 5.5 m",
+  "medidas": "11 × 6.5 m",
   "imp": "alto",
   "impMes": 4025915,
   "aud": "NSE C/D · Nororiente CDMX",
@@ -1926,8 +2258,13 @@
    },
    {
     "src": "assets/sitios/OPP-RC1728-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-RC1728-a.jpg",
+    "mockup": "Kiven"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-RSC40",
@@ -1995,7 +2332,8 @@
    {
     "src": "assets/sitios/OPP-RSC40-3.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-R813",
@@ -2062,8 +2400,70 @@
   "fotos": [
    {
     "src": "assets/sitios/OPP-R813-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-R813-a.jpg"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-T1535",
+  "cat": "muro",
+  "imp": "alto",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "zona": "Sur · Poniente",
+  "titulo": "Calzada de Tlalpan 1535 · Ermita",
+  "ubic": "Calz. de Tlalpan 1535 · Metro Ermita",
+  "medidas": "16 × 12 m",
+  "impMes": 1284712,
+  "aud": "Vehicular · Tlalpan",
+  "obj": "Muro de 192 m² sobre Calzada de Tlalpan",
+  "beneficio": "192 m² a la altura del Metro Ermita, visible por encima de los comercios para quien circula por Calzada de Tlalpan.",
+  "foto": "assets/sitios/OPP-T1535.jpg",
+  "dir": "Calzada de Tlalpan 1535, CDMX",
+  "lat": 19.362567,
+  "lng": -99.14295,
+  "specs": {
+   "material": "Lona Front"
+  },
+  "interes": [
+   {
+    "n": "Metro Ermita",
+    "m": 66
+   },
+   {
+    "n": "Holiday Inn Coyoacán",
+    "m": 84
+   },
+   {
+    "n": "Sanborns",
+    "m": 449
+   },
+   {
+    "n": "Plaza Cascada",
+    "m": 791
+   },
+   {
+    "n": "Centro Nacional de las Artes",
+    "m": 874
+   },
+   {
+    "n": "Museo de las Intervenciones",
+    "m": 1067
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-T1535-2.jpg"
+   }
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-AJ254",
@@ -2133,7 +2533,7 @@
   "cat": "muro",
   "titulo": "Insurgentes 945 A · Nápoles",
   "ubic": "Av. Insurgentes Sur 945 · Benito Juárez",
-  "medidas": "Medidas por confirmar",
+  "medidas": "20 × 10 m",
   "imp": "alto",
   "impMes": 7741046,
   "aud": "Nápoles–Del Valle",
@@ -2189,14 +2589,15 @@
     "src": "assets/sitios/OPP-I945A-3.jpg",
     "mockup": "Mercedes-Benz"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-I945B",
   "cat": "muro",
   "titulo": "Insurgentes 945 B · Nápoles",
   "ubic": "Av. Insurgentes Sur 945 · Benito Juárez",
-  "medidas": "Medidas por confirmar",
+  "medidas": "4.8 × 20.5 m y 8.2 × 16.5 m",
   "imp": "alto",
   "impMes": 7741046,
   "aud": "Nápoles–Del Valle",
@@ -2250,15 +2651,20 @@
    },
    {
     "src": "assets/sitios/OPP-I945B-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-I945B-a.jpg",
+    "mockup": "LEGO"
    }
-  ]
+  ],
+  "disp": "Enero y julio a diciembre de 2027"
  },
  {
   "id": "OPP-M8",
   "cat": "muro",
   "titulo": "Minnesota 8 · Nápoles",
   "ubic": "Minnesota 8, Col. Nápoles · Benito Juárez",
-  "medidas": "Medidas por confirmar",
+  "medidas": "4.2 × 10 m",
   "imp": "medio",
   "impMes": 2913056,
   "aud": "Nápoles",
@@ -2308,20 +2714,25 @@
   "fotos": [
    {
     "src": "assets/sitios/OPP-M8-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-M8-a.jpg",
+    "mockup": "Kiven"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-ALM1446",
   "cat": "muro",
   "titulo": "Periférico · López Mateos 1446",
   "ubic": "Blvd. Adolfo López Mateos 1446 · Álvaro Obregón",
-  "medidas": "12 × 8 m",
+  "medidas": "8.5 × 6.5 m",
   "imp": "medio",
   "impMes": 3765198,
   "aud": "Periférico · Álvaro Obregón",
-  "obj": "Muro de 96 m² a la altura del Periférico elevado",
-  "beneficio": "Formato horizontal de 96 m² que queda de frente al conductor sobre los carriles elevados de Periférico.",
+  "obj": "Muro a la altura del Periférico elevado",
+  "beneficio": "Formato horizontal que queda de frente al conductor sobre los carriles elevados de Periférico.",
   "estatus": "disponible",
   "campanas": [
    "Buen Fin",
@@ -2333,7 +2744,7 @@
   "lat": 19.378819,
   "lng": -99.191397,
   "specs": {
-   "material": "Lona Front"
+   "material": "Lona Mesh"
   },
   "zona": "Sur · Poniente",
   "interes": [
@@ -2368,8 +2779,13 @@
    },
    {
     "src": "assets/sitios/OPP-ALM1446-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-ALM1446-a.jpg",
+    "mockup": "Kiven"
    }
-  ]
+  ],
+  "disp": "Todo 2027"
  },
  {
   "id": "OPP-R1386",
