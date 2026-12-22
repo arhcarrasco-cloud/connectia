@@ -9,7 +9,7 @@
 
 | Archivo | Qué es |
 |---|---|
-| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 43 sitios. Editando esto cambia el sitio web Y el PDF. |
+| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 42 sitios. Editando esto cambia el sitio web Y el PDF. |
 | `data/videos.json` | Los 13 videos de la pestaña Videos (fuente: Google Drive o mp4 propio). |
 | `assets/sitios/` | Las fotos con el mockup de campaña aplicado. |
 | `index.html` | El sitio. No necesitas tocarlo para agregar sitios. |
@@ -29,7 +29,6 @@
   "cat": "landmark",
   "titulo": "Nombre del sitio · Zona",
   "ubic": "Avenida y cruce · Ciudad",
-  "tarifa": 500000,
   "medidas": "20.00 × 6.00 m",
   "imp": "alto",
   "impMes": 3000000,
@@ -39,7 +38,8 @@
   "estatus": "disponible",
   "campanas": ["Buen Fin", "Hot Sale"],
   "foto": "assets/sitios/OPP-NUEVO.jpg",
-  "fotoWm": "assets/sitios/OPP-NUEVO.jpg",
+  "fotos": [{"src": "assets/sitios/OPP-NUEVO-2.jpg"}, {"src": "assets/sitios/OPP-NUEVO-marca.jpg", "mockup": "Marca"}],
+  "interes": [{"n": "Metro Mixcoac", "m": 350}],
   "dir": "Dirección completa para el mapa",
   "lat": 19.4200,
   "lng": -99.1600
@@ -69,12 +69,13 @@ git add SitiosConnectia && git commit -m "Sitios Connectia" && git push
 |---|---|---|
 | `id` | texto único | No repetir. Se usa para la selección del cliente. |
 | `cat` | `landmark` · `muro` · `mega` · `dooh` | Define el filtro donde aparece. |
-| `tarifa` | número, sin comas ni `$` | `0` o quitarlo = muestra "Cotizar". |
+| `mockup` | nombre de la marca | Opcional. La foto principal es un montaje: muestra la etiqueta SIMULACIÓN. |
+| `fotos` | lista de `{src, mockup}` | Opcional. Fotos extra de la ficha. |
+| `interes` | lista de `{n, m}` | Sitios de interés: nombre y distancia en metros. El más cercano sale en la tarjeta. |
 | `imp` | `alto` · `medio` · `tactico` | Solo pinta el color del chip. |
-| `impMes` | número | Impactos mensuales. `4100000` se muestra como `4.1 M`. |
+| `impMes` | número | Impactos de la presentación. `4100000` se muestra como `4.1 M`. |
 | `estatus` | `disponible` · `bloqueada` · `no_disponible` | Semáforo verde / naranja / rojo. |
 | `campanas` | lista de textos | Chips amarillos al pie de la ficha. |
-| `fotoWm` | ruta | La que se ve. Si no hay mockup, repite el valor de `foto`. |
 | `lat` / `lng` | decimales | Alimentan el botón "Ver en mapa" (Geonexa). |
 | `video` | ID de Drive o ruta .mp4 | Opcional. Agrega el botón "Ver video". |
 | `pdf` | URL | Opcional. Agrega el botón "Ver presentación". |
@@ -113,7 +114,7 @@ En `data/videos.json`:
 
 Al integrar `Landmarks.pdf`, `Total Muros.pdf` y `Paquete Pantallas.pdf` se detectaron 14 fichas
 repetidas. En todos los casos **se conservó la versión de Sitios Connectia** (que trae el mockup de
-campaña, el copy de venta y la tarifa de venta, no la de compra del proveedor):
+campaña y el copy de venta):
 
 | ID en el PDF | Se conservó |
 |---|---|
@@ -125,8 +126,7 @@ campaña, el copy de venta y la tarifa de venta, no la de compra del proveedor):
 | Hipódromo Condesa · Roma Norte · Glorieta Insurgentes · San Pedro · Ciudad Satélite | OPP-HIPO · OPP-ROMA · OPP-GLORINS · OPP-SANPEDRO · OPP-SATCD |
 | Las 6 pantallas del Paquete | OPP-PANTALLAS (se le agregó el detalle por pantalla) |
 
-> Ojo con las tarifas: `Total Muros.pdf` trae precios de compra (MAC90AB $462,000, MAC2150FACHADA
-> $672,000) más bajos que los de venta que ya estaban en el JSON. No mezclarlos.
+> **Sin costos:** este repositorio es público. No escribir precios de compra ni de venta aquí, en el JSON ni en la página.
 
 El detalle de la deduplicación vive en `_fuentes/merge_pdfs.py` (diccionario `DUPLICADOS`).
 
@@ -140,11 +140,12 @@ El detalle de la deduplicación vive en `_fuentes/merge_pdfs.py` (diccionario `D
   y con la skill de sustitución de marca.
 - **Videos:** carpeta de Drive "Videos Comerciales" + `assets/videos/*.mp4` propios.
 
-> Ojo: los PDFs originales del proveedor traen tarifas de compra. Las tarifas del JSON son
-> las de venta al cliente — no publicar las del PDF fuente.
-
 ## Carga 2026-12-22 · Muros Publicitarios 2026
 
 De `Connectia_Muros_Publicitarios_2026.pdf` (15-dic-2026) se agregaron los 5 espacios que faltaban: I945A, I945B, M8,
 ALM1446 y R1386, y las medidas de RC1728. Los demás ya estaban (MAC2150FACHADA = OPP-SAT, MAC90AB = OPP-TOREO).
-Van sin tarifa. I945A, I945B, M8 y R1386 vienen "[Por confirmar]" en medidas.
+I945A, I945B, M8 y R1386 vienen "[Por confirmar]" en medidas.
+
+Segunda pasada el mismo día: medidas, impactos, direcciones, coordenadas y fotos igualadas a la presentación; se quitó
+MAC495C; sin costos en todo el sitio; mockups con Nu, Barcel, Banco Plata, Netflix, DiDi, Heineken, Lala, Corona, Amazon
+y Banamex. Los sitios de interés salen de OpenStreetMap (distancia en línea recta desde el pin).

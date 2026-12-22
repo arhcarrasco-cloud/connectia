@@ -108,7 +108,7 @@ main{max-width:1780px;margin:0 auto;padding:42px 34px 84px}
 
 .card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--r);
   backdrop-filter:blur(18px);position:relative;overflow:hidden}
-.simtag{position:absolute;top:12px;left:12px;z-index:3;background:rgba(32,16,64,.88);color:#fff;font:700 10.5px/1 inherit;letter-spacing:.14em;padding:6px 10px;border-radius:6px;pointer-events:none}
+.simtag{position:absolute;top:12px;left:12px;z-index:3;background:rgba(32,16,64,.88);color:#fff;font-size:9.5px;font-weight:700;line-height:1;letter-spacing:.12em;padding:6px 9px;border-radius:6px;pointer-events:none}
 .media-visual{position:relative}
 .media-card{padding:0;display:flex;flex-direction:column;cursor:pointer;
   transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
@@ -274,6 +274,38 @@ footer img{height:24px;opacity:.9;margin-bottom:14px}
   .statgrid{grid-template-columns:repeat(2,1fr)!important}
   .mini img{width:88px;height:66px}
 }
+
+/* tarjeta compacta */
+@media(min-width:1440px){.grid{grid-template-columns:repeat(4,1fr)}}
+#ooh-grid .media-body{padding:13px 15px 14px;gap:6px}
+#ooh-grid .title-row h3{font-size:14.5px;line-height:1.22}
+#ooh-grid .act-row{padding-top:10px;gap:7px}
+.uno{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;color:var(--mist);line-height:1.4}
+.resumen{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:13px;font-weight:800}
+.resumen .i{color:var(--lime)}
+.cerca{display:flex;align-items:center;gap:6px}
+.cerca svg,.poi svg{width:13px;height:13px;flex:none;fill:none;stroke:var(--violet-hot);stroke-width:2.2}
+.simtag.der{top:auto;bottom:10px;left:10px}
+/* sitios de interés */
+.pois{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.poi{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.05);border:1px solid var(--glass-border);border-radius:12px;padding:10px 13px;font-size:13px;font-weight:700}
+.poi span{flex:1;min-width:0}.poi b{color:var(--lime);font-size:12px;white-space:nowrap}
+.nota{font-size:11.5px;color:var(--mist);opacity:.75;margin-top:8px}
+/* galería */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.gal button{position:relative;aspect-ratio:16/10;border:2px solid transparent;border-radius:10px;overflow:hidden;padding:0;background:#0b0620;cursor:pointer}
+.gal button.on{border-color:var(--lime)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+/* cuánto te interesa */
+.interes{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.niv{min-height:40px;padding:0 15px;border-radius:999px;border:1.5px solid var(--glass-border);background:rgba(255,255,255,.05);color:var(--mist);font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.niv.on{background:var(--grad-active);color:#fff;border-color:transparent}
+.cartrow{display:flex;gap:13px;align-items:center;flex-wrap:wrap;background:rgba(255,255,255,.05);border:1px solid var(--glass-border);border-radius:15px;padding:11px 14px}
+.cartrow img{width:92px;height:58px;object-fit:cover;border-radius:10px;flex:none;cursor:pointer}
+.cartrow .ct{flex:1;min-width:190px;cursor:pointer}
+.campo{width:100%;min-height:48px;border-radius:13px;border:1.5px solid var(--glass-border);background:rgba(255,255,255,.06);color:#fff;font-family:inherit;font-size:14.5px;padding:12px 15px}
+.campo::placeholder{color:rgba(233,230,240,.6)}
+@media(max-width:760px){.cartrow .niv{padding:0 10px;font-size:11.5px}.cartrow .interes{gap:5px;flex-wrap:nowrap}.pois{grid-template-columns:1fr}.gal{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -334,7 +366,7 @@ footer img{height:24px;opacity:.9;margin-bottom:14px}
 <footer>
   <img src="assets/connectia-white.png" alt="Connectia">
   <p class="body">Connectia · Facilitadores Publicitarios HS, S.A. de C.V.<br>
-  Tarifas y disponibilidad bajo cotización: pmartinez@connectia.mx</p>
+  Disponibilidad: pmartinez@connectia.mx</p>
 </footer>
 
 <div class="sheet-backdrop" id="sheet-backdrop" onclick="closeSheet()"></div>
@@ -369,9 +401,12 @@ const CONTACTO = {
 const $=id=>document.getElementById(id);
 let SITIOS=[], VIDEOS=[], oohFilter='todos', zonaFilter='todas', vidFilter='todos';
 let MAP=null, MARKERS={}, POPUP=null, mapReady=false, activeId=null;
-const SEL=new Set();
-try{ (JSON.parse(localStorage.getItem('sc_sel')||'[]')).forEach(x=>SEL.add(x)); }catch(e){}
-function saveSel(){ try{ localStorage.setItem('sc_sel',JSON.stringify([...SEL])); }catch(e){} }
+/* carrito: id → cuánto interesa (3, 2 o 1) */
+const NIVEL={3:'Me encanta',2:'Me interesa',1:'Tal vez'};
+const SEL=new Map(); let NOTA='';
+try{ (JSON.parse(localStorage.getItem('sc_sel')||'[]')).forEach(x=>Array.isArray(x)?SEL.set(x[0],NIVEL[x[1]]?x[1]:2):SEL.set(x,2));
+  NOTA=localStorage.getItem('sc_nota')||''; }catch(e){}
+function saveSel(){ try{ localStorage.setItem('sc_sel',JSON.stringify([...SEL])); localStorage.setItem('sc_nota',NOTA); }catch(e){} }
 
 const CATS=[['todos','Todos'],['landmark','Landmarks'],['muro','Muros y espectaculares'],
             ['mega','Mega vallas'],['dooh','Pantallas 3D']];
@@ -385,9 +420,12 @@ const ICO={
   play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'
 };
 
-function fmtMXN(n){ return 'A cotizar'; }
 function fmtImp(n){ if(!n) return '—';
   return n>=1e6 ? (n/1e6).toFixed(1).replace('.0','')+' M' : Math.round(n/1e3)+' K'; }
+function fmtDist(m){ return m<1000 ? Math.round(m/10)*10+' m' : (m/1000).toFixed(1)+' km'; }
+const PIN='<svg viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>';
+function cercaTxt(m){ const p=(m.interes||[])[0]; return p?`A ${fmtDist(p.m)} de ${p.n}`:''; }
+function fotosDe(m){ return [{src:m.foto,mockup:m.mockup}].concat(m.fotos||[],(m.gallery||[]).map(g=>({src:g}))); }
 function esc(s){ return String(s||'').replace(/'/g,"\\'").replace(/"/g,'&quot;'); }
 function toast(m){ const t=$('toast'); t.textContent=m; t.classList.add('show');
   clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),2400); }
@@ -399,7 +437,9 @@ Promise.all([
   fetch('data/videos.json'+NC).then(r=>r.json())
 ]).then(([o,v])=>{
   SITIOS=o; VIDEOS=v;
-  buildHero(); buildOoh(); buildVideos(); buildMapList(); selBadge();
+  buildHero(); buildOoh(); buildVideos(); buildMapList();
+  [...SEL.keys()].forEach(id=>{ if(!SITIOS.some(s=>s.id===id)) SEL.delete(id); });
+  selBadge(); abrirHash();
 }).catch(()=>{
   $('ooh-grid').innerHTML='<div class="card" style="grid-column:1/-1;padding:50px;text-align:center">'+
    '<h3>No se pudieron cargar los datos</h3><p class="body mt10">Revisa <code>data/oportunidades.json</code> y '+
@@ -446,7 +486,7 @@ function mailSitio(id,ev){
   const m=SITIOS.find(x=>x.id===id); if(!m) return;
   const body=[`Hola Roger, me interesa este sitio:`,'',
     `Sitio: ${m.titulo}`,`Ubicación: ${m.ubic}`,`Medidas: ${m.medidas}`,
-    `Impactos/mes: ${fmtImp(m.impMes)}`,`Tarifa: A cotizar`,
+    `Impactos: ${fmtImp(m.impMes)}`,SEL.has(id)?`Interés: ${NIVEL[SEL.get(id)]}`:'',
     m.dir?`Dirección: ${m.dir}`:'', '','Nombre:','Empresa:','Teléfono:','Periodo de interés:'
   ].filter(Boolean).join('\n');
   window.location.href=`mailto:${CONTACTO.mail}?cc=${CONTACTO.cc}`+
@@ -456,7 +496,7 @@ function waSitio(id,ev){
   ev&&ev.stopPropagation();
   const m=SITIOS.find(x=>x.id===id); if(!m) return;
   const txt=`Hola Roger, me interesa el sitio *${m.titulo}* (${m.ubic}) — ${m.medidas}, `+
-            `${fmtImp(m.impMes)} impactos/mes, A cotizar. `+
+            `${fmtImp(m.impMes)} impactos. `+
             `Ficha: https://connectia.mx/SitiosConnectia/#${m.id}`;
   if(!CONTACTO.wa){ toast('Falta configurar el número de WhatsApp'); return; }
   window.open('https://wa.me/'+CONTACTO.wa+'?text='+encodeURIComponent(txt),'_blank');
@@ -473,8 +513,8 @@ function buildOoh(){
   $('ooh-grid').innerHTML=items.map(m=>`
    <div class="card media-card" onclick="openSitio('${m.id}')">
      <div class="media-visual">
-       <img src="${m.fotoWm||m.foto}" loading="lazy" alt="${m.titulo}">${m.mockup?'<span class="simtag">SIMULACIÓN</span>':''}
-       <button class="fav-btn${SEL.has(m.id)?' on':''}" title="Guardar en carrito"
+       <img src="${m.foto}" loading="lazy" alt="${m.titulo}">${m.mockup?'<span class="simtag">SIMULACIÓN</span>':''}
+       <button class="fav-btn${SEL.has(m.id)?' on':''}" title="Me interesa" aria-label="Agregar al carrito"
          onclick="event.stopPropagation();toggleSel('${m.id}')">♥</button>
      </div>
      <div class="media-body">
@@ -483,20 +523,14 @@ function buildOoh(){
          ${m.video?`<button class="vid-btn" title="Ver video"
            onclick="event.stopPropagation();playSrc('${esc(m.video)}','${esc(m.titulo)}')">${ICO.play}Video</button>`:''}
        </div>
-       <div class="body" style="font-size:13.5px">${m.ubic}</div>
-       <div class="media-meta">
-         <span class="chip lime">${fmtImp(m.impMes)} impactos/mes</span>
-         <span class="chip wm">A cotizar</span>
-         <span class="chip impact-${m.imp||'alto'}">${m.medidas}</span>
-       </div>
+       <div class="uno">${m.ubic}</div>
+       <div class="resumen"><span>${m.medidas}</span>${m.impMes?`<span class="i">${fmtImp(m.impMes)} impactos</span>`:''}</div>
+       ${cercaTxt(m)?`<div class="cerca">${PIN}<div class="uno">${cercaTxt(m)}</div></div>`:''}
        <div class="act-row">
-         <button class="act-map" title="Ver en el mapa"
-           onclick="event.stopPropagation();verEnMapa('${m.id}')">${ICO.map}Ver mapa</button>
-         <button class="ico" title="Más información"
-           onclick="event.stopPropagation();openSitio('${m.id}')">${ICO.info}</button>
-         <button class="ico mail" title="Enviar por correo"
-           onclick="mailSitio('${m.id}',event)">${ICO.mail}</button>
-         <button class="ico wa" title="Enviar por WhatsApp"
+         <button class="act-map" onclick="event.stopPropagation();openSitio('${m.id}')">Ver ficha</button>
+         <button class="ico" title="Ver en el mapa" aria-label="Ver en el mapa"
+           onclick="event.stopPropagation();verEnMapa('${m.id}')">${ICO.map}</button>
+         <button class="ico wa" title="Enviar por WhatsApp" aria-label="Enviar por WhatsApp"
            onclick="waSitio('${m.id}',event)">${ICO.wa}</button>
        </div>
      </div>
@@ -505,33 +539,43 @@ function buildOoh(){
 function setOoh(f){ oohFilter=f; buildOoh(); }
 function setZona(z){ zonaFilter=z; buildOoh(); }
 
+function interesHtml(id){
+  return `<div class="eyebrow" style="margin-bottom:10px">¿Cuánto te interesa?</div><div class="interes">`+
+    [3,2,1].map(n=>`<button class="niv${SEL.get(id)===n?' on':''}" onclick="setNivel('${id}',${n})">${NIVEL[n]}</button>`).join('')+
+    (SEL.has(id)?`<button class="niv" onclick="toggleSel('${id}')">Quitar</button><button class="niv" onclick="openCart()">Ver carrito</button>`:'')+`</div>`;
+}
+function verFoto(id,i){
+  const f=fotosDe(SITIOS.find(x=>x.id===id))[i];
+  $('foto-main').src=f.src; $('foto-sim').style.display=f.mockup?'':'none';
+  document.querySelectorAll('.gal button').forEach((b,k)=>b.classList.toggle('on',k===i));
+  $('sheet-content').scrollTo({top:0,behavior:'smooth'});
+}
 function openSitio(id){
   const m=SITIOS.find(x=>x.id===id); if(!m) return;
-  const nivel=(m.imp||'alto')==='tactico'?'Táctico':(m.imp||'alto').charAt(0).toUpperCase()+(m.imp||'alto').slice(1);
+  const fs=fotosDe(m);
   openSheet(`
-   <div style="aspect-ratio:16/7;position:relative;overflow:hidden;background:#150a30">
-     <img src="${m.fotoWm||m.foto}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" alt="">${m.mockup?'<span class="simtag">SIMULACIÓN</span>':''}
+   <div style="aspect-ratio:16/8;position:relative;overflow:hidden;background:#150a30">
+     <img id="foto-main" src="${m.foto}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" alt="${m.titulo}">
+     <span class="simtag der" id="foto-sim"${m.mockup?'':' style="display:none"'}>SIMULACIÓN</span>
    </div>
-   <div style="padding:30px 40px 40px">
+   <div style="padding:26px 40px 40px">
+     ${fs.length>1?`<div class="gal" style="margin-bottom:24px">${fs.map((f,i)=>
+       `<button class="${i?'':'on'}" onclick="verFoto('${m.id}',${i})" aria-label="Foto ${i+1}"><img src="${f.src}" loading="lazy" alt=""></button>`).join('')}</div>`:''}
      <div class="eyebrow">Sitio Connectia · ${CATLBL[m.cat]||'Landmark'}</div>
      <h2 style="margin-top:8px">${m.titulo}</h2>
-     <p class="body mt10">${m.ubic} · ${m.medidas}</p>
-     <div style="margin-top:14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-       <div style="background:var(--brand);color:#fff;font-weight:800;font-size:19px;padding:8px 16px;border-radius:12px">
-         A cotizar</div>
-       <button class="ico mail" title="Enviar por correo" onclick="mailSitio('${m.id}',event)">${ICO.mail}</button>
-       <button class="ico wa" title="Enviar por WhatsApp" onclick="waSitio('${m.id}',event)">${ICO.wa}</button>
-     </div>
-     <div class="statgrid" style="grid-template-columns:repeat(4,1fr)">
-       <div><div class="l">Tarifa mensual</div><div class="v">${fmtMXN(m.tarifa)}</div></div>
-       <div><div class="l">Impactos / mes</div><div class="v">${fmtImp(m.impMes)}</div></div>
+     <p class="body mt10">${m.dir||m.ubic}</p>
+     <div class="statgrid" style="grid-template-columns:repeat(3,1fr)">
+       <div><div class="l">Impactos</div><div class="v">${m.impMes?m.impMes.toLocaleString('es-MX'):'—'}</div></div>
+       <div><div class="l">Medidas</div><div class="v">${m.medidas}</div></div>
        <div><div class="l">Audiencia</div><div class="v">${m.aud||'—'}</div></div>
-       <div><div class="l">Nivel de impacto</div><div class="v">${nivel}</div></div>
      </div>
+     <div class="mt20" id="int-box">${interesHtml(m.id)}</div>
+     ${(m.interes||[]).length?`<div class="mt20"><div class="eyebrow">Sitios de interés cercanos</div>
+       <div class="pois mt10">${m.interes.map(p=>`<div class="poi">${PIN}<span>${p.n}</span><b>${fmtDist(p.m)}</b></div>`).join('')}</div>
+       <div class="nota">Distancia aproximada en línea recta · © OpenStreetMap</div></div>`:''}
      ${specsHtml(m.specs)}
      ${m.obj?`<div class="mt20"><div class="eyebrow">Objetivo del sitio</div><p class="body mt10">${m.obj}</p></div>`:''}
      ${m.beneficio?`<div class="mt20"><div class="eyebrow">Por qué funciona</div><p class="body mt10">${m.beneficio}</p></div>`:''}
-     ${m.dir?`<div class="mt20"><div class="eyebrow">Dirección</div><p class="body mt10">${m.dir}</p></div>`:''}
      ${(m.campanas||[]).length?`<div class="mt20"><div class="eyebrow">Campañas sugeridas</div>
        <div class="media-meta mt10">${m.campanas.map(c=>`<span class="chip wm">${c}</span>`).join('')}</div></div>`:''}
      <div class="semaforo mt20">${semaforoHtml(m.estatus)}</div>
@@ -552,20 +596,18 @@ function openSitio(id){
            <td style="padding:9px 10px;text-align:right;color:var(--mist)">${p.exp}</td>
            <td style="padding:9px 10px;text-align:right;color:var(--wm-spark);font-size:11.5px">${p.spot}</td></tr>`).join('')}
        </table></div></div>`:''}
-     ${m.mapa&&m.mapa.length?`<div class="mt20"><div class="eyebrow">Mapa del paquete</div>
-       <div id="mini-map" style="height:360px;border-radius:16px;overflow:hidden;margin-top:10px;border:1px solid var(--glass-border);background:#0b0620"></div></div>`:''}
-     ${m.gallery&&m.gallery.length?`<div class="mt20"><div class="eyebrow">Pantallas del paquete</div>
-       <div class="mt10" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
-       ${m.gallery.map(g=>`<div style="aspect-ratio:16/10;background:#0b0620;border-radius:10px;overflow:hidden">
-         <img src="${g}" loading="lazy" style="width:100%;height:100%;object-fit:cover" alt=""></div>`).join('')}</div></div>`:''}
+     ${m.lat?`<div class="mt20"><div class="eyebrow">${m.mapa?'Mapa del paquete':'Ubicación'}</div>
+       <div id="mini-map" style="height:300px;border-radius:16px;overflow:hidden;margin-top:10px;border:1px solid var(--glass-border);background:#0b0620"></div></div>`:''}
      <div class="mt30" style="display:flex;gap:11px;flex-wrap:wrap">
-       ${m.video?`<button class="btn primary" onclick="playSrc('${esc(m.video)}','${esc(m.titulo)}')">▶ Ver video</button>`:''}
-       <button class="btn ghost" onclick="verEnMapa('${m.id}')">Ver en el mapa</button>
-       ${m.pdf?`<button class="btn ghost" onclick="window.open('${m.pdf}','_blank')">Ver presentación</button>`:''}
-       <button class="btn primary" onclick="toggleSel('${m.id}')">♥ ${SEL.has(m.id)?'Quitar del carrito':'Guardar en carrito'}</button>
+       ${m.video?`<button class="btn primary sm" onclick="playSrc('${esc(m.video)}','${esc(m.titulo)}')">Ver video</button>`:''}
+       <button class="btn ghost sm" onclick="verEnMapa('${m.id}')">Ver en el mapa</button>
+       <button class="btn ghost sm" onclick="mailSitio('${m.id}',event)">Correo</button>
+       <button class="btn wa sm" onclick="waSitio('${m.id}',event)">WhatsApp</button>
      </div>
    </div>`);
-  if(m.mapa&&m.mapa.length) setTimeout(()=>initMiniMap(m.mapa),250);
+  $('sheet-content').dataset.sitio=id;
+  history.replaceState(null,'','#'+id);
+  if(m.lat) setTimeout(()=>initMiniMap(m.mapa||[{n:m.titulo,lat:m.lat,lng:m.lng}]),250);
 }
 function initMiniMap(pts){
   const el=$('mini-map'); if(!el||el.dataset.done) return; el.dataset.done='1';
@@ -581,7 +623,7 @@ function initMiniMap(pts){
       .addTo(mm);
     b.extend([p.lng,p.lat]);
   });
-  mm.fitBounds(b,{padding:60,duration:0});
+  mm.fitBounds(b,{padding:60,duration:0,maxZoom:14.5});
   setTimeout(()=>mm.resize(),300);
 }
 
@@ -590,11 +632,11 @@ function buildMapList(){
   $('mapcount').textContent=SITIOS.length+' sitios en el mapa';
   $('map-list').innerHTML=SITIOS.map((m,i)=>`
     <div class="mini" id="mini-${m.id}" onclick="focusSitio('${m.id}')">
-      <img src="${m.fotoWm||m.foto}" loading="lazy" alt="">
+      <img src="${m.foto}" loading="lazy" alt="">
       <div class="mb">
         <div class="mt">${i+1}. ${m.titulo}</div>
         <div class="ms">${m.ubic}</div>
-        <div class="mr"><span class="i">${fmtImp(m.impMes)} imp/mes</span><span>${fmtMXN(m.tarifa)}</span></div>
+        <div class="mr">${m.impMes?`<span class="i">${fmtImp(m.impMes)} impactos</span>`:''}<span>${m.medidas}</span></div>
       </div>
     </div>`).join('');
 }
@@ -628,9 +670,10 @@ function focusSitio(id,fromMap){
   if(POPUP) POPUP.remove();
   POPUP=new maplibregl.Popup({offset:26,maxWidth:'260px'})
     .setLngLat([m.lng,m.lat])
-    .setHTML(`<div class="pop"><img src="${m.fotoWm||m.foto}" alt="">
-      <div class="pb2"><div class="pt">${m.titulo}</div><div class="pu">${m.ubic} · ${m.medidas}</div>
-      <div class="pc"><span>${fmtImp(m.impMes)} imp/mes</span><span>${fmtMXN(m.tarifa)}</span></div>
+    .setHTML(`<div class="pop"><img src="${m.foto}" alt="">
+      <div class="pb2"><div class="pt">${m.titulo}</div><div class="pu">${m.ubic}</div>
+      <div class="pc">${m.impMes?`<span>${fmtImp(m.impMes)} impactos</span>`:''}<span>${m.medidas}</span></div>
+      ${cercaTxt(m)?`<div class="pu">${cercaTxt(m)}</div>`:''}
       <button onclick="openSitio('${m.id}')">Ver ficha completa</button></div></div>`)
     .addTo(MAP);
 }
@@ -684,78 +727,81 @@ function closePlayer(){ $('player-stage').innerHTML=''; $('player').classList.re
 /* ═══════════ CARRITO ═══════════ */
 function toggleSel(id){
   if(SEL.has(id)){ SEL.delete(id); toast('Eliminado del carrito'); }
-  else{ SEL.add(id); toast('♥ Guardado en el carrito'); }
+  else{ SEL.set(id,2); toast('Agregado al carrito'); }
+  refrescaSel(id);
+}
+function setNivel(id,n){ SEL.set(id,n); toast('En tu carrito: '+NIVEL[n]); refrescaSel(id); }
+function refrescaSel(id){
   saveSel(); selBadge(); buildOoh();
-  if($('sheet').classList.contains('show')){
-    const open=$('sheet-content').dataset.cart==='1';
-    open?openCart():openSitio(id);
-  }
+  if(!$('sheet').classList.contains('show')) return;
+  const c=$('sheet-content');
+  if(c.dataset.cart==='1'){ const y=c.scrollTop; SEL.size?openCart():closeSheet(); c.scrollTop=y; }
+  else if(c.dataset.sitio===id&&$('int-box')) $('int-box').innerHTML=interesHtml(id);
 }
 function selBadge(){ const b=$('selbadge'); b.textContent=SEL.size; b.classList.toggle('on',SEL.size>0); }
-function selItems(){ return SITIOS.filter(s=>SEL.has(s.id)); }
+function selItems(){ return SITIOS.filter(s=>SEL.has(s.id)).sort((a,b)=>SEL.get(b.id)-SEL.get(a.id)); }
+function setNota(v){ NOTA=v; saveSel(); }
 
 function openCart(){
   const items=selItems();
-  if(!items.length){ toast('Aún no has guardado sitios'); return; }
-  const tot=items.reduce((a,b)=>a+(b.tarifa||0),0);
+  if(!items.length){ toast('Toca el corazón de los sitios que te interesen'); return; }
   const imp=items.reduce((a,b)=>a+(b.impMes||0),0);
   openSheet(`
    <div style="padding:58px 40px 40px">
      <div class="eyebrow">Tu carrito</div>
-     <h2 style="margin-top:8px">${items.length} sitio${items.length>1?'s':''} seleccionado${items.length>1?'s':''}</h2>
-     <div class="statgrid" style="grid-template-columns:repeat(3,1fr)">
-       <div><div class="l">Inversión mensual</div><div class="v">${fmtMXN(tot)}</div></div>
-       <div><div class="l">Impactos / mes</div><div class="v">${fmtImp(imp)}</div></div>
-       <div><div class="l">Costo por millar</div><div class="v">${imp?('$'+(tot/(imp/1000)).toFixed(2)):'—'}</div></div>
+     <h2 style="margin-top:8px">${items.length} sitio${items.length>1?'s':''} que te interesa${items.length>1?'n':''}</h2>
+     <div class="statgrid" style="grid-template-columns:repeat(4,1fr)">
+       ${[3,2,1].map(n=>`<div><div class="l">${NIVEL[n]}</div><div class="v">${items.filter(m=>SEL.get(m.id)===n).length}</div></div>`).join('')}
+       <div><div class="l">Suma de impactos</div><div class="v">${fmtImp(imp)}</div></div>
      </div>
      <div class="mt20" style="display:flex;flex-direction:column;gap:11px">
-     ${items.map(m=>`<div style="display:flex;gap:13px;align-items:center;background:rgba(255,255,255,.05);border:1px solid var(--glass-border);border-radius:15px;padding:11px 14px">
-        <img src="${m.fotoWm||m.foto}" style="width:92px;height:58px;object-fit:cover;border-radius:10px;flex:none" alt="">
-        <div style="flex:1;min-width:0"><div style="font-weight:700;font-size:14px">${m.titulo}</div>
-          <div class="body" style="font-size:12.5px">${m.medidas} · A cotizar · ${fmtImp(m.impMes)} imp</div></div>
-        <button class="ico" title="Ver en el mapa" onclick="verEnMapa('${m.id}')">${ICO.map}</button>
-        <button class="btn ghost sm" onclick="toggleSel('${m.id}')">Quitar</button></div>`).join('')}
+     ${items.map(m=>`<div class="cartrow">
+        <img src="${m.foto}" alt="" onclick="openSitio('${m.id}')">
+        <div class="ct" onclick="openSitio('${m.id}')"><div style="font-weight:700;font-size:14px">${m.titulo}</div>
+          <div class="body" style="font-size:12.5px">${m.medidas}${m.impMes?` · ${fmtImp(m.impMes)} impactos`:''}</div></div>
+        <div class="interes">${[3,2,1].map(n=>`<button class="niv${SEL.get(m.id)===n?' on':''}" onclick="setNivel('${m.id}',${n})">${NIVEL[n]}</button>`).join('')}
+        <button class="ico" title="Quitar" aria-label="Quitar" onclick="toggleSel('${m.id}')">✕</button></div></div>`).join('')}
      </div>
-     <div class="mt30" style="display:flex;gap:11px;flex-wrap:wrap">
-       <button class="btn primary" onclick="exportPDF()">Descargar PDF</button>
-       <button class="btn lime" onclick="exportXLSX()">Descargar Excel</button>
-       <button class="btn ghost" onclick="mailCarrito()">Enviar por correo</button>
-       <button class="btn wa" onclick="waCarrito()">WhatsApp</button>
+     <textarea class="campo mt20" id="nota" rows="2" oninput="setNota(this.value)" placeholder="Marca, fechas o comentarios"></textarea>
+     <div class="mt20" style="display:flex;gap:11px;flex-wrap:wrap">
+       <button class="btn wa sm" onclick="waCarrito()">Enviar por WhatsApp</button>
+       <button class="btn primary sm" onclick="mailCarrito()">Enviar por correo</button>
+       <button class="btn ghost sm" onclick="exportPDF()">Descargar PDF</button>
+       <button class="btn ghost sm" onclick="exportXLSX()">Descargar Excel</button>
      </div>
-     <p class="body mt20" style="font-size:13px;opacity:.75">Tarifas y disponibilidad bajo cotización: pmartinez@connectia.mx</p>
    </div>`);
+  $('nota').value=NOTA;
   $('sheet-content').dataset.cart='1';
 }
-
+function listaCarrito(){
+  const items=selItems(), out=[];
+  [3,2,1].forEach(n=>{ const g=items.filter(m=>SEL.get(m.id)===n); if(!g.length) return;
+    out.push(NIVEL[n].toUpperCase()); g.forEach(m=>out.push(`• ${m.titulo} — ${m.medidas}${m.impMes?` — ${fmtImp(m.impMes)} impactos`:''}`)); out.push(''); });
+  if(NOTA.trim()) out.push('Comentarios: '+NOTA.trim(),'');
+  return out;
+}
 function mailCarrito(){
-  const items=selItems(); const tot=items.reduce((a,b)=>a+(b.tarifa||0),0);
-  const imp=items.reduce((a,b)=>a+(b.impMes||0),0);
-  const body=['Hola Roger, me interesan estos sitios de Connectia:','']
-    .concat(items.map((m,i)=>`${i+1}. ${m.titulo} — ${m.ubic} — ${m.medidas} — ${fmtImp(m.impMes)} imp/mes — A cotizar`))
-    .concat(['',`Inversión mensual: ${fmtMXN(tot)}`,`Impactos totales: ${fmtImp(imp)}`,'',
-             'Nombre:','Empresa:','Teléfono:','Periodo de interés:']).join('\n');
+  const body=['Hola Roger, me interesan estos sitios de Connectia:',''].concat(listaCarrito(),
+    ['Nombre:','Empresa:','Teléfono:','Periodo de interés:']).join('\n');
   window.location.href=`mailto:${CONTACTO.mail}?cc=${CONTACTO.cc}`+
-    `&subject=${encodeURIComponent('Sitios Connectia · Solicitud de cotización ('+items.length+' sitios)')}`+
+    `&subject=${encodeURIComponent('Sitios Connectia · Me interesan '+SEL.size+' sitios')}`+
     `&body=${encodeURIComponent(body)}`;
-  toast('Adjunta el PDF o el Excel a tu correo');
 }
 function waCarrito(){
   if(!CONTACTO.wa){ toast('Falta configurar el número de WhatsApp'); return; }
-  const items=selItems(); const tot=items.reduce((a,b)=>a+(b.tarifa||0),0);
-  const txt=['Hola Roger, me interesan estos sitios de Connectia:','']
-    .concat(items.map((m,i)=>`${i+1}. ${m.titulo} — A cotizar`))
-    .concat(['',`Inversión mensual: ${fmtMXN(tot)}`]).join('\n');
+  const txt=['Hola Roger, me interesan estos sitios de Connectia:',''].concat(listaCarrito()).join('\n').trim();
   window.open('https://wa.me/'+CONTACTO.wa+'?text='+encodeURIComponent(txt),'_blank');
 }
 
 /* ─── export PDF ─── */
-function imgToDataURL(src){
+function imgToDataURL(src,ratio){
   return new Promise(res=>{
     const im=new Image(); im.crossOrigin='anonymous';
     im.onload=()=>{ try{
         const c=document.createElement('canvas');
-        const w=900, h=Math.round(im.height*w/im.width);
-        c.width=w; c.height=h; c.getContext('2d').drawImage(im,0,0,w,h);
+        const w=1200, h=Math.round(w/ratio);
+        const e=Math.max(w/im.width,h/im.height), iw=im.width*e, ih=im.height*e;
+        c.width=w; c.height=h; c.getContext('2d').drawImage(im,(w-iw)/2,(h-ih)/2,iw,ih);
         res({d:c.toDataURL('image/jpeg',.82),w,h});
       }catch(e){ res(null); } };
     im.onerror=()=>res(null);
@@ -768,7 +814,7 @@ async function exportPDF(){
   const {jsPDF}=window.jspdf;
   const doc=new jsPDF({orientation:'landscape',unit:'pt',format:'letter'});
   const W=doc.internal.pageSize.getWidth(), H=doc.internal.pageSize.getHeight();
-  const tot=items.reduce((a,b)=>a+(b.tarifa||0),0), imp=items.reduce((a,b)=>a+(b.impMes||0),0);
+  const imp=items.reduce((a,b)=>a+(b.impMes||0),0);
 
   // portada
   doc.setFillColor(32,16,64); doc.rect(0,0,W,H,'F');
@@ -777,7 +823,7 @@ async function exportPDF(){
   doc.text('SITIOS CONNECTIA',48,140);
   doc.setFontSize(15); doc.setFont('helvetica','normal');
   doc.text('Selección del cliente · '+new Date().toLocaleDateString('es-MX',{day:'2-digit',month:'long',year:'numeric'}),48,168);
-  const cards=[['SITIOS',String(items.length)],['IMPACTOS / MES',fmtImp(imp)],['INVERSIÓN MENSUAL',fmtMXN(tot)]];
+  const cards=[['SITIOS',String(items.length)],['SUMA DE IMPACTOS',fmtImp(imp)],['ME ENCANTAN',String(items.filter(m=>SEL.get(m.id)===3).length)]];
   cards.forEach(([l,v],i)=>{
     const x=48+i*212;
     doc.setFillColor(42,26,78); doc.roundedRect(x,220,196,66,8,8,'F');
@@ -787,23 +833,23 @@ async function exportPDF(){
   });
   doc.setFontSize(9); doc.setTextColor(200,195,215);
   doc.text('Connectia · Facilitadores Publicitarios HS, S.A. de C.V. · hola@connectia.mx · connectia.mx/SitiosConnectia',48,H-56);
-  doc.text('Tarifas y disponibilidad bajo cotización: pmartinez@connectia.mx',48,H-40);
+  doc.text('Disponibilidad: pmartinez@connectia.mx',48,H-40);
 
   for(let i=0;i<items.length;i++){
     const m=items[i]; doc.addPage();
     doc.setFillColor(32,16,64); doc.rect(0,0,W,H,'F');
-    const img=await imgToDataURL(m.fotoWm||m.foto);
     const ph=H*0.5;
+    const img=await imgToDataURL(m.foto,W/ph);
     if(img){ try{ doc.addImage(img.d,'JPEG',0,0,W,ph,undefined,'FAST'); }catch(e){} }
     doc.setFillColor(32,16,64); doc.rect(0,ph,W,H-ph,'F');
     doc.setTextColor(255,194,32); doc.setFont('helvetica','bold'); doc.setFontSize(8);
-    doc.text(((CATLBL[m.cat]||'SITIO')+'  ·  '+m.medidas).toUpperCase(),44,ph+26);
+    doc.text(((CATLBL[m.cat]||'SITIO')+(m.mockup?'  ·  SIMULACIÓN':'')).toUpperCase(),44,ph+26);
     doc.setTextColor(255); doc.setFontSize(21);
     doc.text(doc.splitTextToSize(m.titulo,W-88)[0],44,ph+50);
     doc.setFont('helvetica','normal'); doc.setFontSize(11); doc.setTextColor(220,215,235);
     doc.text(m.ubic||'',44,ph+70);
-    const st=[['TARIFA MENSUAL',fmtMXN(m.tarifa)],['IMPACTOS / MES',fmtImp(m.impMes)],
-              ['AUDIENCIA',(m.aud||'—').slice(0,26)],['NIVEL',(m.imp||'alto').toUpperCase()]];
+    const st=[['MEDIDAS',doc.splitTextToSize(m.medidas,108)[0]],['IMPACTOS',m.impMes?m.impMes.toLocaleString('es-MX'):'—'],
+              ['AUDIENCIA',(m.aud||'—').slice(0,26)],['TE INTERESA',NIVEL[SEL.get(m.id)]]];
     st.forEach(([l,v],k)=>{
       const x=44+k*(172+11), y=ph+86;
       doc.setFillColor(42,26,78); doc.roundedRect(x,y,172,48,7,7,'F');
@@ -820,6 +866,12 @@ async function exportPDF(){
       doc.setFont('helvetica','normal'); doc.setFontSize(9.5); doc.setTextColor(220,215,235);
       doc.text(doc.splitTextToSize(m.dir,W/2-60),W/2+10,y+15);
     }
+    if((m.interes||[]).length){
+      doc.setFont('helvetica','bold'); doc.setFontSize(7.5); doc.setTextColor(123,63,242);
+      doc.text('SITIOS DE INTERÉS CERCANOS (OPENSTREETMAP)',44,y+62);
+      doc.setFont('helvetica','normal'); doc.setFontSize(9.5); doc.setTextColor(220,215,235);
+      doc.text(doc.splitTextToSize(m.interes.map(p=>p.n+' '+fmtDist(p.m)).join('  ·  '),W-88).slice(0,2),44,y+76);
+    }
     doc.setFontSize(8); doc.setTextColor(150,140,175);
     doc.text(`${i+1} / ${items.length}`,W-44,H-30,{align:'right'});
     doc.text('hola@connectia.mx · connectia.mx/SitiosConnectia',44,H-30);
@@ -834,18 +886,18 @@ function exportXLSX(){
   const rows=items.map((m,i)=>({
     '#':i+1,'ID':m.id,'Sitio':m.titulo,'Formato':CATLBL[m.cat]||'',
     'Ubicación':m.ubic,'Dirección':m.dir||'','Medidas':m.medidas,
-    'Impactos mensuales':m.impMes||0,'Tarifa mensual (MXN)':m.tarifa||0,
+    'Impactos':m.impMes||0,'Cuánto interesa':NIVEL[SEL.get(m.id)],
+    'Sitios de interés':(m.interes||[]).map(p=>p.n+' ('+fmtDist(p.m)+')').join(', '),
     'Audiencia':m.aud||'','Nivel de impacto':m.imp||'','Estatus':m.estatus||'disponible',
     'Latitud':m.lat,'Longitud':m.lng,
     'Mapa':m.lat?`https://connectia.mx/geonexa/?lat=${m.lat}&lng=${m.lng}&r=500`:''
   }));
   rows.push({});
   rows.push({'Sitio':'TOTAL',
-    'Impactos mensuales':items.reduce((a,b)=>a+(b.impMes||0),0),
-    'Tarifa mensual (MXN)':items.reduce((a,b)=>a+(b.tarifa||0),0)});
+    'Impactos':items.reduce((a,b)=>a+(b.impMes||0),0)});
   const ws=XLSX.utils.json_to_sheet(rows);
   ws['!cols']=[{wch:4},{wch:15},{wch:42},{wch:17},{wch:34},{wch:44},{wch:26},
-               {wch:19},{wch:20},{wch:30},{wch:16},{wch:14},{wch:11},{wch:11},{wch:52}];
+               {wch:14},{wch:16},{wch:70},{wch:30},{wch:16},{wch:14},{wch:11},{wch:11},{wch:52}];
   const wb=XLSX.utils.book_new();
   XLSX.utils.book_append_sheet(wb,ws,'Selección');
   XLSX.writeFile(wb,'Sitios-Connectia-Seleccion.xlsx');
@@ -862,9 +914,13 @@ function showPane(p){
   if(p==='mapa'){ initMap(); setTimeout(()=>MAP&&MAP.resize(),260); }
   window.scrollTo({top:0,behavior:'smooth'});
 }
-function openSheet(html){ const c=$('sheet-content'); c.dataset.cart=''; c.innerHTML=html;
+function openSheet(html){ const c=$('sheet-content'); c.dataset.cart=''; c.dataset.sitio=''; c.innerHTML=html;
   c.scrollTop=0; $('sheet-backdrop').classList.add('show'); $('sheet').classList.add('show'); }
-function closeSheet(){ $('sheet-backdrop').classList.remove('show'); $('sheet').classList.remove('show'); }
+function abrirHash(){ const id=decodeURIComponent(location.hash.slice(1)); if(SITIOS.some(s=>s.id===id)) openSitio(id); }
+window.addEventListener('hashchange',abrirHash);
+function closeSheet(){ if(location.hash) history.replaceState(null,'',location.pathname+location.search);
+   $('sheet-backdrop').classList.remove('show'); $('sheet').classList.remove('show'); }
+$('sheet-content').addEventListener('scroll',e=>{ document.querySelector('.sheet-logo').style.opacity=e.target.scrollTop>20?0:''; });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ closeSheet(); closePlayer(); } });
 </script>
 </body>

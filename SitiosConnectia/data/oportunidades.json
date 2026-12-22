@@ -4,7 +4,6 @@
   "cat": "muro",
   "titulo": "Unipolar Doble Encino · Interlomas",
   "ubic": "Vialidad de la Barranca · Interlomas",
-  "tarifa": 0,
   "medidas": "Unipolar doble · 12.90 × 10.80 m",
   "imp": "alto",
   "impMes": 0,
@@ -29,19 +28,43 @@
    ]
   },
   "foto": "assets/sitios/OPP-ENCINO.jpg",
-  "fotoWm": "assets/sitios/OPP-ENCINO.jpg",
   "dir": "Encino 6, Col. El Olivo, CP 52789, Huixquilucan, Edo. Méx.",
   "lat": 19.388173,
   "lng": -99.2786,
   "zona": "Interlomas · Santa Fe",
-  "mockup": "Mercado Libre"
+  "mockup": "Mercado Libre",
+  "interes": [
+   {
+    "n": "Hospital Ángeles Lomas",
+    "m": 834
+   },
+   {
+    "n": "Liverpool",
+    "m": 984
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 1071
+   },
+   {
+    "n": "Paseo Interlomas",
+    "m": 1193
+   },
+   {
+    "n": "Pabellón Bosques",
+    "m": 1234
+   },
+   {
+    "n": "Parque Interlomas",
+    "m": 1321
+   }
+  ]
  },
  {
   "id": "OPP-HAMB",
   "cat": "landmark",
   "titulo": "Landmark Hamburgo · Col. Juárez",
   "ubic": "Hamburgo esq. Florencia · CDMX",
-  "tarifa": 0,
   "medidas": "12.9 × 7.2 m · Pantalla LED",
   "imp": "alto",
   "impMes": 4100000,
@@ -55,7 +78,6 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-HAMB.jpg",
-  "fotoWm": "assets/sitios/OPP-HAMB.jpg",
   "video": "1D0DnEIbXdSnb0J0N5GKAs-VMKwn68Jm9",
   "dir": "Hamburgo esq. Florencia, Col. Juárez, CDMX",
   "lat": 19.42531,
@@ -74,20 +96,45 @@
    "marcas": "Smart Fit · Cinépolis · Starbucks · Tim Hortons · McDonald's"
   },
   "mockup": "Starbucks",
-  "zona": "Roma · Condesa · Reforma"
+  "zona": "Roma · Condesa · Reforma",
+  "interes": [
+   {
+    "n": "Ángel de la Independencia",
+    "m": 206
+   },
+   {
+    "n": "Plaza La Rosa",
+    "m": 247
+   },
+   {
+    "n": "Metro Insurgentes",
+    "m": 419
+   },
+   {
+    "n": "Glorieta de los Insurgentes",
+    "m": 450
+   },
+   {
+    "n": "Cinépolis Diana",
+    "m": 497
+   },
+   {
+    "n": "Centro Comercial Reforma 222",
+    "m": 627
+   }
+  ]
  },
  {
   "id": "OPP-MEGA",
   "cat": "mega",
   "titulo": "Mega Valla · Churubusco",
   "ubic": "Calz. de Tlalpan esq. Río Churubusco · CDMX",
-  "tarifa": 0,
   "medidas": "108 × 3.05 m",
   "imp": "alto",
   "impMes": 1200000,
   "aud": "Vehicular masivo · Calz. Tlalpan",
   "obj": "Cobertura monumental de 108 m",
-  "beneficio": "La valla seguida más grande de CDMX: 108 m de dominio visual absoluto la marca.",
+  "beneficio": "108 m continuos de dominio visual para una sola marca.",
   "estatus": "disponible",
   "campanas": [
    "Lanzamientos",
@@ -95,7 +142,6 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MEGA.jpg",
-  "fotoWm": "assets/sitios/OPP-MEGA.jpg",
   "video": "10XR-D7nKMJaNoZANdOtn1wy-be7IOmV5",
   "dir": "Calz. de Tlalpan esq. Río Churubusco, Coyoacán, CDMX",
   "lat": 19.356059,
@@ -112,33 +158,58 @@
     "CDMX Centro 9 km"
    ]
   },
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Metro General Anaya",
+    "m": 330
+   },
+   {
+    "n": "Metro Ermita",
+    "m": 452
+   },
+   {
+    "n": "CENART",
+    "m": 499
+   },
+   {
+    "n": "Museo de las Intervenciones",
+    "m": 529
+   },
+   {
+    "n": "Cineteca Nacional de las Artes",
+    "m": 936
+   },
+   {
+    "n": "Centro Comercial San Ignacio",
+    "m": 968
+   }
+  ],
+  "mockup": "Lala"
  },
  {
   "id": "OPP-SAT",
   "cat": "landmark",
   "titulo": "Muro Galerías Satélite · Fachada",
   "ubic": "Periférico Norte · Naucalpan",
-  "tarifa": 0,
-  "medidas": "44 × 8 m · 3 caras",
+  "medidas": "40 × 11 m",
   "imp": "alto",
-  "impMes": 5400000,
+  "impMes": 5622280,
   "aud": "NSE ABC+ · Satélite",
-  "obj": "Fachada icónica de 3 caras",
+  "obj": "Fachada icónica de Galerías Satélite sobre Periférico",
   "beneficio": "Presencia dominante en el principal nodo comercial del norte del Valle de México.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Regreso a clases"
   ],
   "foto": "assets/sitios/OPP-SAT.jpg",
-  "fotoWm": "assets/sitios/OPP-SAT.jpg",
-  "dir": "Periférico Norte, Galerías Satélite, Naucalpan, Edo. Méx.",
+  "dir": "Perif. Blvd. Manuel Ávila Camacho 2150, Naucalpan de Juárez, 53100, Edo. Méx.",
   "lat": 19.507206,
   "lng": -99.237164,
   "specs": {
-   "material": "Lona Front",
+   "material": "Lona Mesh",
    "vista": "Lateral",
    "nse": "C+ C",
    "iluminacion": "Sí",
@@ -152,20 +223,53 @@
    ],
    "marcas": "Liverpool · Sears · Palacio de Hierro · Costco · Cinépolis · Sanborns"
   },
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Sears",
+    "m": 339
+   },
+   {
+    "n": "Cinépolis VIP",
+    "m": 374
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 421
+   },
+   {
+    "n": "Plaza Satélite",
+    "m": 462
+   },
+   {
+    "n": "Liverpool",
+    "m": 624
+   },
+   {
+    "n": "Hospital Ciudad Satélite",
+    "m": 718
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-SAT-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-SAT-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-TOREO",
   "cat": "landmark",
   "titulo": "Landmark Toreo · Periférico",
   "ubic": "Periférico Norte · Toreo",
-  "tarifa": 0,
-  "medidas": "Lona · 43.4 × 5.2 m",
+  "medidas": "43.5 × 12 m",
   "imp": "alto",
-  "impMes": 6300000,
+  "impMes": 4586437,
   "aud": "Vehicular masivo · Toreo",
-  "obj": "Máximos impactos del corredor",
-  "beneficio": "La ubicación con más impactos mensuales: entrada a CDMX por Periférico.",
+  "obj": "Muro de gran formato en la entrada a CDMX",
+  "beneficio": "522 m² sobre Periférico, en el acceso a la ciudad por Toreo.",
   "estatus": "disponible",
   "campanas": [
    "Lanzamientos",
@@ -173,13 +277,12 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-TOREO.jpg",
-  "fotoWm": "assets/sitios/OPP-TOREO.jpg",
   "video": "https://connectia.mx/RecorridoAdri/assets/videos/toreo.mp4",
-  "dir": "Blvd. Manuel Ávila Camacho (Periférico), Toreo, Naucalpan",
+  "dir": "Perif. Blvd. Manuel Ávila Camacho 90, Naucalpan de Juárez, 53398, Edo. Méx.",
   "lat": 19.456654,
   "lng": -99.220322,
   "specs": {
-   "material": "Lona Front",
+   "material": "Lona Mesh",
    "vista": "Lateral",
    "nse": "C+ C",
    "iluminacion": "Sí",
@@ -193,16 +296,72 @@
    ],
    "marcas": "Liverpool · Coppel · Chedraui Selecto · Telcel · Cinépolis · Sanborns"
   },
-  "mockup": "Audi",
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Cinépolis Parque Toreo",
+    "m": 258
+   },
+   {
+    "n": "Toreo Parque Central",
+    "m": 314
+   },
+   {
+    "n": "Liverpool",
+    "m": 393
+   },
+   {
+    "n": "Pericentro",
+    "m": 495
+   },
+   {
+    "n": "Cinemex Cuatro Caminos",
+    "m": 584
+   },
+   {
+    "n": "Metro Cuatro Caminos",
+    "m": 616
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-TOREO-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-corona.jpg",
+    "mockup": "Corona"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-nu.jpg",
+    "mockup": "Nu"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-heineken.jpg",
+    "mockup": "Heineken"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-amazon.jpg",
+    "mockup": "Amazon"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-didi.jpg",
+    "mockup": "DiDi"
+   },
+   {
+    "src": "assets/sitios/OPP-TOREO-banamex.jpg",
+    "mockup": "Banamex"
+   }
+  ]
  },
  {
   "id": "OPP-GLORIETA",
   "cat": "landmark",
-  "titulo": "Landmark Glorieta Interlomas · Walmart",
+  "titulo": "Landmark Glorieta Interlomas",
   "ubic": "Glorieta Interlomas · Huixquilucan",
-  "tarifa": 0,
-  "medidas": "Glorieta 60 × 29 m · Spark 19 m · Pantalla 3D",
+  "medidas": "Glorieta 60 × 29 m · Pantalla 3D",
   "imp": "alto",
   "impMes": 2200000,
   "aud": "NSE ABC+ · corazón de Interlomas",
@@ -210,24 +369,49 @@
   "beneficio": "Dominio de marca en el punto más icónico de Interlomas, con producción 3D y viralidad en redes.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
-   "Walmart Pass"
+   "Lanzamientos"
   ],
   "foto": "assets/sitios/GLORIETA-LMK.jpg",
-  "fotoWm": "assets/sitios/GLORIETA-LMK.jpg",
   "video": "https://connectia.mx/RecorridoAdri/assets/videos/glorieta.mp4",
   "dir": "Glorieta Av. San Mateo Santa Rosa / Blvd. Palmas Hills, Interlomas, Huixquilucan",
   "lat": 19.39,
   "lng": -99.2925,
-  "zona": "Interlomas · Santa Fe"
+  "zona": "Interlomas · Santa Fe",
+  "interes": [
+   {
+    "n": "Espacio Interlomas",
+    "m": 658
+   },
+   {
+    "n": "Parque Interlomas",
+    "m": 761
+   },
+   {
+    "n": "Hospital Ángeles Lomas",
+    "m": 1233
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 1295
+   },
+   {
+    "n": "Paseo Interlomas",
+    "m": 1341
+   },
+   {
+    "n": "Liverpool",
+    "m": 1359
+   }
+  ],
+  "mockup": "Walmart"
  },
  {
   "id": "OPP-HIPO",
   "cat": "landmark",
   "titulo": "Espectacular Hipódromo Condesa",
   "ubic": "Av. Insurgentes Sur · CDMX",
-  "tarifa": 0,
   "medidas": "13.35 × 7.00 m",
   "imp": "alto",
   "impMes": 3500000,
@@ -241,10 +425,9 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-HIPO.jpg",
-  "fotoWm": "assets/sitios/OPP-HIPO.jpg",
   "dir": "Insurgentes Sur 513, Col. Hipódromo Condesa, CDMX",
-  "lat": 19.4085,
-  "lng": -99.172,
+  "lat": 19.403322,
+  "lng": -99.169734,
   "specs": {
    "material": "Lona Front",
    "vista": "Natural",
@@ -252,14 +435,39 @@
    "clasificacion": "AAA"
   },
   "mockup": "Magnum",
-  "zona": "Roma · Condesa · Reforma"
+  "zona": "Roma · Condesa · Reforma",
+  "interes": [
+   {
+    "n": "Hospital Ángeles Dalinde",
+    "m": 302
+   },
+   {
+    "n": "Metro Chilpancingo",
+    "m": 314
+   },
+   {
+    "n": "Plaza Puerta Condesa",
+    "m": 361
+   },
+   {
+    "n": "Metro Patriotismo",
+    "m": 993
+   },
+   {
+    "n": "WTC Ciudad de México",
+    "m": 1086
+   },
+   {
+    "n": "Plaza Insurgentes",
+    "m": 1101
+   }
+  ]
  },
  {
   "id": "OPP-ROMA",
   "cat": "landmark",
   "titulo": "Espectacular Roma Norte",
   "ubic": "Av. Insurgentes / Monterrey · CDMX",
-  "tarifa": 0,
   "medidas": "20.00 × 6.00 m",
   "imp": "alto",
   "impMes": 3200000,
@@ -273,23 +481,47 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-ROMA.jpg",
-  "fotoWm": "assets/sitios/OPP-ROMA.jpg",
   "dir": "Av. Insurgentes / Monterrey, Roma Norte, CDMX",
-  "lat": 19.419,
-  "lng": -99.162,
+  "lat": 19.41554,
+  "lng": -99.16343,
   "specs": {
    "iluminacion": "No",
    "clasificacion": "AAA"
   },
   "mockup": "Johnnie Walker",
-  "zona": "Roma · Condesa · Reforma"
+  "zona": "Roma · Condesa · Reforma",
+  "interes": [
+   {
+    "n": "Plaza Insurgentes",
+    "m": 413
+   },
+   {
+    "n": "Sears",
+    "m": 425
+   },
+   {
+    "n": "Plaza Luis Cabrera",
+    "m": 444
+   },
+   {
+    "n": "Cinemex Insurgentes",
+    "m": 452
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 655
+   },
+   {
+    "n": "Plaza Río de Janeiro",
+    "m": 695
+   }
+  ]
  },
  {
   "id": "OPP-GLORINS",
   "cat": "landmark",
   "titulo": "Glorieta de Insurgentes",
   "ubic": "Glorieta de Insurgentes · CDMX",
-  "tarifa": 0,
   "medidas": "19.00 × 29.00 m",
   "imp": "alto",
   "impMes": 5500000,
@@ -303,23 +535,47 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-GLORINS.jpg",
-  "fotoWm": "assets/sitios/OPP-GLORINS.jpg",
   "dir": "Glorieta de Insurgentes, Roma Norte, CDMX",
-  "lat": 19.4234,
-  "lng": -99.1631,
+  "lat": 19.423396,
+  "lng": -99.162361,
   "specs": {
    "iluminacion": "No",
    "clasificacion": "AAA"
   },
   "mockup": "Minions & Monsters",
-  "zona": "Roma · Condesa · Reforma"
+  "zona": "Roma · Condesa · Reforma",
+  "interes": [
+   {
+    "n": "Metro Insurgentes",
+    "m": 103
+   },
+   {
+    "n": "Plaza La Rosa",
+    "m": 348
+   },
+   {
+    "n": "Plaza del Ángel",
+    "m": 407
+   },
+   {
+    "n": "Centro Comercial Reforma 222",
+    "m": 557
+   },
+   {
+    "n": "Escuela Bancaria y Comercial",
+    "m": 567
+   },
+   {
+    "n": "Ángel de la Independencia",
+    "m": 686
+   }
+  ]
  },
  {
   "id": "OPP-SANPEDRO",
   "cat": "landmark",
   "titulo": "San Pedro de los Pinos",
   "ubic": "Periférico / Eje 5 Sur · CDMX",
-  "tarifa": 0,
   "medidas": "29.50 × 15.50 m",
   "imp": "alto",
   "impMes": 4500000,
@@ -333,7 +589,6 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-SANPEDRO.jpg",
-  "fotoWm": "assets/sitios/OPP-SANPEDRO.jpg",
   "dir": "Periférico / Eje 5 Sur, San Pedro de los Pinos, CDMX",
   "lat": 19.384961,
   "lng": -99.19213,
@@ -342,14 +597,39 @@
    "clasificacion": "AAA",
    "marcas": "Costco · Martí · Banorte · Santander"
   },
-  "mockup": "Coppel"
+  "mockup": "Coppel",
+  "interes": [
+   {
+    "n": "Zona arqueológica de Mixcoac",
+    "m": 282
+   },
+   {
+    "n": "Cinemex San Antonio",
+    "m": 426
+   },
+   {
+    "n": "Plaza Exhibimex",
+    "m": 444
+   },
+   {
+    "n": "Metro San Antonio",
+    "m": 579
+   },
+   {
+    "n": "Metro San Pedro de los Pinos",
+    "m": 990
+   },
+   {
+    "n": "Plaza México",
+    "m": 1281
+   }
+  ]
  },
  {
   "id": "OPP-SATCD",
   "cat": "landmark",
   "titulo": "Ciudad Satélite",
   "ubic": "Pafnuncio Padilla 28, junto a Plaza Satélite · Edo. Méx.",
-  "tarifa": 0,
   "medidas": "25.00 × 16.20 m",
   "imp": "alto",
   "impMes": 4000000,
@@ -363,7 +643,6 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-SATCD.jpg",
-  "fotoWm": "assets/sitios/OPP-SATCD.jpg",
   "dir": "Pafnuncio Padilla 28, Ciudad Satélite, 53100, Naucalpan, Edo. Méx.",
   "lat": 19.512873,
   "lng": -99.23271,
@@ -373,14 +652,39 @@
    "marcas": "Liverpool · Costco Wholesale · Walmart · Pizza Hut"
   },
   "mockup": "Bimbo",
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Liverpool",
+    "m": 160
+   },
+   {
+    "n": "Plaza Satélite",
+    "m": 329
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 367
+   },
+   {
+    "n": "Cinépolis",
+    "m": 442
+   },
+   {
+    "n": "Sears",
+    "m": 463
+   },
+   {
+    "n": "Hospital Ciudad Satélite",
+    "m": 498
+   }
+  ]
  },
  {
   "id": "OPP-PANTALLAS",
   "cat": "landmark",
   "titulo": "Multinaming · 6 Pantallas Landmark",
   "ubic": "CDMX & AMCM · 6 ubicaciones",
-  "tarifa": 0,
   "medidas": "6 pantallas LED · DOOH 3D · 2 spots c/u",
   "imp": "alto",
   "impMes": 19677627,
@@ -394,7 +698,6 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-PANTALLAS.jpg",
-  "fotoWm": "assets/sitios/OPP-PANTALLAS.jpg",
   "gallery": [
    "assets/sitios/PANT-1.jpg",
    "assets/sitios/PANT-2.jpg",
@@ -403,7 +706,6 @@
    "assets/sitios/PANT-5.jpg",
    "assets/sitios/PANT-6.jpg"
   ],
-  "pdf": "https://connectia.mx/RecorridoAdri/assets/docs/pantallas-dooh.pdf",
   "dir": "CDMX y Área Metropolitana",
   "lat": 19.3958,
   "lng": -99.281,
@@ -443,8 +745,8 @@
    },
    {
     "n": "Avenida Río Churubusco",
-    "lat": 19.3565,
-    "lng": -99.1443,
+    "lat": 19.357593,
+    "lng": -99.145965,
     "imp": 5098787,
     "uni": 270177,
     "frec": "18.87×",
@@ -454,8 +756,8 @@
    },
    {
     "n": "Viaducto Miguel Alemán",
-    "lat": 19.4022,
-    "lng": -99.1608,
+    "lat": 19.404163,
+    "lng": -99.145983,
     "imp": 2579780,
     "uni": 139436,
     "frec": "26.64×",
@@ -465,8 +767,8 @@
    },
    {
     "n": "Avenida Revolución",
-    "lat": 19.3766,
-    "lng": -99.1867,
+    "lat": 19.366308,
+    "lng": -99.188601,
     "imp": 1873962,
     "uni": 95553,
     "frec": "14.97×",
@@ -480,7 +782,7 @@
    "Landmark 24/7 · branding de la marca",
    "Diseño · Producción · Colocación y desinstalación",
    "2 spots por pantalla · contenido pre-programado por día y hora",
-   "Diseño 3D DOOH incluido sin costo"
+   "Diseño 3D DOOH incluido"
   ],
   "mapa": [
    {
@@ -500,27 +802,27 @@
    },
    {
     "n": "Avenida Río Churubusco",
-    "lat": 19.3565,
-    "lng": -99.1443
+    "lat": 19.357593,
+    "lng": -99.145965
    },
    {
     "n": "Viaducto Miguel Alemán",
-    "lat": 19.4022,
-    "lng": -99.1608
+    "lat": 19.404163,
+    "lng": -99.145983
    },
    {
     "n": "Avenida Revolución",
-    "lat": 19.3766,
-    "lng": -99.1867
+    "lat": 19.366308,
+    "lng": -99.188601
    }
-  ]
+  ],
+  "mockup": "Nu"
  },
  {
   "id": "OPP-CUBO",
   "cat": "landmark",
   "titulo": "Cubo Digital Magnocentro · Interlomas",
   "ubic": "Blvd. Magnocentro y Blvd. Interlomas · Huixquilucan",
-  "tarifa": 0,
   "medidas": "18.7 × 10 m · 4 caras · Cubo 360°",
   "imp": "alto",
   "impMes": 4000000,
@@ -534,7 +836,6 @@
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-CUBO.jpg",
-  "fotoWm": "assets/sitios/OPP-CUBO.jpg",
   "dir": "Blvd. Magnocentro y Blvd. Interlomas, Huixquilucan, Edo. Méx.",
   "lat": 19.4022,
   "lng": -99.2716,
@@ -553,28 +854,52 @@
    "marcas": "Costco · Liverpool · Sears"
   },
   "mockup": "Banorte",
-  "zona": "Interlomas · Santa Fe"
+  "zona": "Interlomas · Santa Fe",
+  "interes": [
+   {
+    "n": "Centro Comercial Interlomas",
+    "m": 159
+   },
+   {
+    "n": "Cinépolis Interlomas",
+    "m": 185
+   },
+   {
+    "n": "Centro Comercial Magnocentro",
+    "m": 532
+   },
+   {
+    "n": "Universidad Anáhuac",
+    "m": 755
+   },
+   {
+    "n": "Paseo Interlomas",
+    "m": 1280
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 1294
+   }
+  ]
  },
  {
   "id": "OPP-MAC2610",
   "cat": "muro",
   "titulo": "Tlalnepantla · Periférico Norte",
   "ubic": "Manuel Ávila Camacho 2610 · Tlalnepantla",
-  "tarifa": 0,
-  "medidas": "71 × 26 m · Vinil microperforado",
+  "medidas": "71 × 26 m",
   "imp": "alto",
-  "impMes": 6200000,
+  "impMes": 6108649,
   "aud": "NSE C+/C · Periférico Norte",
   "obj": "El muro más grande del corredor: 71 m de frente sobre Periférico",
   "beneficio": "1,846 m² de superficie sobre Periférico Norte con vista sur e iluminación. Anchor: C. Comercial Sentura (10 M visitas). Atizapán 3 km · Satélite 4 km · CDMX 8 km.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC2610.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC2610.jpg",
   "dir": "Manuel Ávila Camacho 2610, Tlalnepantla, Edo. Méx.",
   "lat": 19.540734,
   "lng": -99.213977,
@@ -592,28 +917,60 @@
    ],
    "marcas": "Smart Fit · Cinépolis · Starbucks · Tim Hortons"
   },
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Centro Comercial Sentura",
+    "m": 208
+   },
+   {
+    "n": "Walmart",
+    "m": 246
+   },
+   {
+    "n": "Cinépolis",
+    "m": 268
+   },
+   {
+    "n": "Office Depot",
+    "m": 636
+   },
+   {
+    "n": "City Shops Valle Dorado",
+    "m": 823
+   },
+   {
+    "n": "Liverpool",
+    "m": 877
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC2610-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2610-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MAC2610B",
   "cat": "muro",
   "titulo": "Tlalnepantla Norte · Periférico",
   "ubic": "Manuel Ávila Camacho 2610 · Tlalnepantla",
-  "tarifa": 0,
-  "medidas": "48 × 25 m · Vinil microperforado",
+  "medidas": "48 × 25 m",
   "imp": "alto",
-  "impMes": 6200000,
+  "impMes": 5278034,
   "aud": "NSE C+/C · Periférico Norte",
-  "obj": "Gran formato de cara norte con el mismo aforo, a un tercio del costo",
-  "beneficio": "Cara norte del complejo Sentura: 6.2 M de impactos mensuales con la mejor relación costo-impacto del inventario. Atizapán 1 km · Satélite 2 km.",
+  "obj": "Gran formato de 1,200 m² sobre Periférico Norte",
+  "beneficio": "Complejo Sentura, sobre Periférico Norte: 5.3 M de impactos en una superficie de 48 × 25 m.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC2610B.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC2610B.jpg",
   "dir": "Manuel Ávila Camacho 2610, Tlalnepantla, Edo. Méx.",
   "lat": 19.540934,
   "lng": -99.213977,
@@ -631,28 +988,60 @@
    ],
    "marcas": "Smart Fit · Cinépolis · Starbucks · Tim Hortons"
   },
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Centro Comercial Sentura",
+    "m": 208
+   },
+   {
+    "n": "Walmart",
+    "m": 246
+   },
+   {
+    "n": "Cinépolis",
+    "m": 268
+   },
+   {
+    "n": "Office Depot",
+    "m": 636
+   },
+   {
+    "n": "City Shops Valle Dorado",
+    "m": 823
+   },
+   {
+    "n": "Liverpool",
+    "m": 877
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC2610B-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2610B-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MAC2150A",
   "cat": "muro",
   "titulo": "Galerías Satélite A · Periférico",
   "ubic": "Blvd. Manuel Ávila Camacho 2150 · Naucalpan",
-  "tarifa": 0,
-  "medidas": "24.6 × 7.3 m · Lona front",
+  "medidas": "24.6 × 7.3 m",
   "imp": "alto",
-  "impMes": 5400000,
+  "impMes": 5622280,
   "aud": "NSE C+/C · Satélite",
   "obj": "Refuerzo lateral de la fachada de Galerías Satélite",
   "beneficio": "Cara A del complejo Galerías Satélite (70 M de visitas anuales): Liverpool, Sears, Palacio de Hierro, Costco y Cinépolis a pie de muro.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC2150A.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC2150A.jpg",
   "dir": "Boulevard Manuel Ávila Camacho 2150, Naucalpan, Edo. Méx.",
   "lat": 19.507006,
   "lng": -99.237164,
@@ -671,28 +1060,60 @@
    ],
    "marcas": "Liverpool · Sears · Palacio de Hierro · Costco · Cinépolis · Sanborns"
   },
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Sears",
+    "m": 339
+   },
+   {
+    "n": "Cinépolis VIP",
+    "m": 374
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 421
+   },
+   {
+    "n": "Plaza Satélite",
+    "m": 462
+   },
+   {
+    "n": "Liverpool",
+    "m": 624
+   },
+   {
+    "n": "Hospital Ciudad Satélite",
+    "m": 718
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC2150A-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2150A-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MAC2150B",
   "cat": "muro",
   "titulo": "Galerías Satélite B · Periférico",
   "ubic": "Blvd. Manuel Ávila Camacho 2150 · Naucalpan",
-  "tarifa": 0,
-  "medidas": "15 × 10 m · Lona front · Vista cruzada",
+  "medidas": "15 × 10 m",
   "imp": "alto",
-  "impMes": 5400000,
+  "impMes": 5622280,
   "aud": "NSE C+/C · Satélite",
   "obj": "Formato vertical con vista cruzada sobre Periférico",
   "beneficio": "Vista cruzada que captura el flujo en ambos sentidos del Periférico Norte, dentro del polo comercial de Galerías Satélite.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC2150B.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC2150B.jpg",
   "dir": "Boulevard Manuel Ávila Camacho 2150, Naucalpan, Edo. Méx.",
   "lat": 19.507406,
   "lng": -99.237164,
@@ -711,28 +1132,60 @@
    ],
    "marcas": "Liverpool · Sears · Palacio de Hierro · Costco · Cinépolis · Sanborns"
   },
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Sears",
+    "m": 339
+   },
+   {
+    "n": "Cinépolis VIP",
+    "m": 374
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 421
+   },
+   {
+    "n": "Plaza Satélite",
+    "m": 462
+   },
+   {
+    "n": "Liverpool",
+    "m": 624
+   },
+   {
+    "n": "Hospital Ciudad Satélite",
+    "m": 718
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC2150B-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2150B-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MAC2150C",
   "cat": "muro",
   "titulo": "Galerías Satélite C · Periférico",
   "ubic": "Blvd. Manuel Ávila Camacho 2150 · Naucalpan",
-  "tarifa": 0,
-  "medidas": "5 × 14.5 m · Lona front",
+  "medidas": "5 × 14.5 m",
   "imp": "medio",
-  "impMes": 5400000,
+  "impMes": 5622280,
   "aud": "NSE C+/C · Satélite",
   "obj": "Formato vertical de acompañamiento en el complejo Satélite",
   "beneficio": "Torre vertical que completa la dominación del complejo Galerías Satélite cuando se contrata junto con la fachada.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC2150C.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC2150C.jpg",
   "dir": "Boulevard Manuel Ávila Camacho 2150, Naucalpan, Edo. Méx.",
   "lat": 19.507606,
   "lng": -99.237164,
@@ -751,28 +1204,60 @@
    ],
    "marcas": "Liverpool · Sears · Palacio de Hierro · Costco · Cinépolis · Sanborns"
   },
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Sears",
+    "m": 339
+   },
+   {
+    "n": "Cinépolis VIP",
+    "m": 374
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 421
+   },
+   {
+    "n": "Plaza Satélite",
+    "m": 462
+   },
+   {
+    "n": "Liverpool",
+    "m": 624
+   },
+   {
+    "n": "Hospital Ciudad Satélite",
+    "m": 718
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC2150C-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2150C-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MAC495AB",
   "cat": "muro",
   "titulo": "Naucalpan A+B · Periférico Norte",
   "ubic": "Blvd. Manuel Ávila Camacho 495 · Naucalpan",
-  "tarifa": 0,
-  "medidas": "(A) 9.4 × 12 m · (B) 12 × 12 m",
+  "medidas": "A 9.4 × 12 m · B 12 × 12 m",
   "imp": "alto",
-  "impMes": 4200000,
+  "impMes": 1735045,
   "aud": "NSE C+/C · Naucalpan",
   "obj": "Doble muro consecutivo: dos impactos en la misma pasada",
   "beneficio": "Dos caras seguidas sobre Periférico Norte a 2 km de CDMX y 3 km de Polanco. El doble impacto multiplica el recuerdo de marca en un solo trayecto.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC495AB.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC495AB.jpg",
   "dir": "Boulevard Manuel Ávila Camacho 495, Naucalpan, Edo. Méx.",
   "lat": 19.470101,
   "lng": -99.226353,
@@ -789,69 +1274,56 @@
     "Polanco 3 km"
    ]
   },
-  "zona": "Periférico Norte · Satélite"
- },
- {
-  "id": "OPP-MAC495C",
-  "cat": "muro",
-  "titulo": "Naucalpan C · Periférico Norte",
-  "ubic": "Blvd. Manuel Ávila Camacho 495 · Naucalpan",
-  "tarifa": 0,
-  "medidas": "22.5 × 10.5 m · Lona front",
-  "imp": "alto",
-  "impMes": 4200000,
-  "aud": "NSE C+/C · Naucalpan",
-  "obj": "Gran formato horizontal de entrada a CDMX por Periférico",
-  "beneficio": "236 m² horizontales sobre Periférico Norte, en el tramo de acceso a la ciudad desde Satélite y Atizapán.",
-  "estatus": "disponible",
-  "campanas": [
-   "Precios bajos todos los días",
-   "Buen Fin",
-   "Hot Sale"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Parque Revolución",
+    "m": 738
+   },
+   {
+    "n": "IMSS Hospital General de Zona 194",
+    "m": 834
+   },
+   {
+    "n": "Elektra",
+    "m": 1123
+   },
+   {
+    "n": "Museo Tlatilca",
+    "m": 1160
+   },
+   {
+    "n": "Cinemex Plaza San Esteban",
+    "m": 1485
+   }
   ],
-  "foto": "assets/sitios/OPP-MAC495C.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC495C.jpg",
-  "dir": "Boulevard Manuel Ávila Camacho 495, Naucalpan, Edo. Méx.",
-  "lat": 19.470301,
-  "lng": -99.226353,
-  "specs": {
-   "material": "Lona Front",
-   "vista": "Natural",
-   "nse": "C+ C",
-   "iluminacion": "Sí",
-   "clasificacion": "AAA",
-   "zonas": [
-    "Satélite 4 km",
-    "Atizapán 6 km",
-    "CDMX 2 km",
-    "Polanco 3 km"
-   ]
-  },
-  "zona": "Periférico Norte · Satélite"
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC495AB-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-I253A",
   "cat": "muro",
   "titulo": "Insurgentes 253 A · Roma",
   "ubic": "Av. Insurgentes Sur 253 · Roma Norte",
-  "tarifa": 0,
-  "medidas": "21.5 × 18 m · Lona mesh",
+  "medidas": "21.5 × 18 m",
   "imp": "medio",
-  "impMes": 1800000,
+  "impMes": 7741046,
   "aud": "NSE C+/C · Roma–Condesa",
   "obj": "Muro monumental de 387 m² sobre Insurgentes",
-  "beneficio": "Fachada completa del Hotel Hive sobre Insurgentes Sur, a 300 m de Reforma 222. Formato casi cuadrado ideal para creatividad de marca, no solo de precio.",
+  "beneficio": "Fachada completa del Hotel Hive sobre Insurgentes Sur. Formato casi cuadrado, ideal para creatividad de marca.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-I253A.jpg",
-  "fotoWm": "assets/sitios/OPP-I253A.jpg",
-  "dir": "Insurgentes Sur 253, Hotel Hive, Roma Norte, CDMX",
-  "lat": 19.4185,
-  "lng": -99.1605,
+  "dir": "Av. Insurgentes Sur 253, Cuauhtémoc, 06700, CDMX",
+  "lat": 19.417844,
+  "lng": -99.164925,
   "specs": {
    "material": "Lona Mesh",
    "vista": "Natural",
@@ -862,31 +1334,63 @@
     "Reforma 222 300 m"
    ]
   },
-  "zona": "Roma · Condesa · Reforma"
+  "zona": "Roma · Condesa · Reforma",
+  "interes": [
+   {
+    "n": "El Palacio de Hierro",
+    "m": 405
+   },
+   {
+    "n": "Plaza Río de Janeiro",
+    "m": 594
+   },
+   {
+    "n": "Plaza Insurgentes",
+    "m": 609
+   },
+   {
+    "n": "Cinemex Insurgentes",
+    "m": 631
+   },
+   {
+    "n": "Glorieta de los Insurgentes",
+    "m": 679
+   },
+   {
+    "n": "Parque México",
+    "m": 769
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-I253A-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-I253A-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-I253B",
   "cat": "muro",
   "titulo": "Insurgentes 253 B · Roma",
   "ubic": "Av. Insurgentes Sur 253 · Roma Norte",
-  "tarifa": 0,
-  "medidas": "8.5 × 18.5 m · Lona mesh",
+  "medidas": "8.5 × 18.5 m",
   "imp": "medio",
-  "impMes": 1800000,
+  "impMes": 7741046,
   "aud": "NSE C+/C · Roma–Condesa",
   "obj": "Formato vertical sobre el corredor Insurgentes",
   "beneficio": "Cara vertical del Hotel Hive: lectura larga para quien avanza sobre Insurgentes en el tramo Roma–Reforma.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-I253B.jpg",
-  "fotoWm": "assets/sitios/OPP-I253B.jpg",
-  "dir": "Insurgentes Sur 253, Hotel Hive, Roma Norte, CDMX",
-  "lat": 19.4186,
-  "lng": -99.1607,
+  "dir": "Av. Insurgentes Sur 253, Cuauhtémoc, 06700, CDMX",
+  "lat": 19.417954,
+  "lng": -99.164885,
   "specs": {
    "material": "Lona Mesh",
    "vista": "Natural",
@@ -897,28 +1401,63 @@
     "Reforma 222 300 m"
    ]
   },
-  "zona": "Roma · Condesa · Reforma"
+  "zona": "Roma · Condesa · Reforma",
+  "interes": [
+   {
+    "n": "El Palacio de Hierro",
+    "m": 405
+   },
+   {
+    "n": "Plaza Río de Janeiro",
+    "m": 594
+   },
+   {
+    "n": "Plaza Insurgentes",
+    "m": 609
+   },
+   {
+    "n": "Cinemex Insurgentes",
+    "m": 631
+   },
+   {
+    "n": "Glorieta de los Insurgentes",
+    "m": 679
+   },
+   {
+    "n": "Parque México",
+    "m": 769
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-I253B-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-I253B-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-I253B-4.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MAC126",
   "cat": "muro",
   "titulo": "Lomas de Chapultepec · Periférico",
   "ubic": "Blvd. Manuel Ávila Camacho 126 · Lomas",
-  "tarifa": 0,
-  "medidas": "16 × 11 m · Lona front",
+  "medidas": "16 × 11 m",
   "imp": "medio",
-  "impMes": 2200000,
+  "impMes": 6741986,
   "aud": "NSE A/B · Lomas–Polanco",
   "obj": "Audiencia de mayor poder adquisitivo del corredor",
   "beneficio": "Periférico a la altura de Lomas de Chapultepec, con Polanco a 500 m. El público de mayor ingreso del Valle de México pasa por aquí a diario.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MAC126.jpg",
-  "fotoWm": "assets/sitios/OPP-MAC126.jpg",
   "dir": "Boulevard Manuel Ávila Camacho 126, Lomas de Chapultepec, CDMX",
   "lat": 19.432775,
   "lng": -99.209853,
@@ -934,28 +1473,60 @@
     "Juárez 1 km"
    ]
   },
-  "zona": "Polanco · Lomas"
+  "zona": "Polanco · Lomas",
+  "interes": [
+   {
+    "n": "Conservatorio Nacional de Música",
+    "m": 306
+   },
+   {
+    "n": "Lomas Plaza",
+    "m": 448
+   },
+   {
+    "n": "Hospital Central Militar",
+    "m": 833
+   },
+   {
+    "n": "Museo Soumaya",
+    "m": 1048
+   },
+   {
+    "n": "Antara Polanco",
+    "m": 1056
+   },
+   {
+    "n": "Plaza Carso",
+    "m": 1182
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MAC126-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC126-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-PSC18",
   "cat": "muro",
   "titulo": "Periférico Sur · Mixcoac",
   "ubic": "Periférico Sur y calle 18 · Benito Juárez",
-  "tarifa": 0,
-  "medidas": "3 caras · 4.4 × 7.5 m, 8.5 × 7.5 m",
+  "medidas": "2 laterales 4.4 × 7.5 m · central 8.5 × 7.5 m",
   "imp": "medio",
-  "impMes": 3400000,
+  "impMes": 4198575,
   "aud": "NSE C/C+ · Mixcoac–Del Valle",
   "obj": "Tres caras consecutivas frente a Costco Mixcoac",
   "beneficio": "Conjunto de tres caras sobre Periférico Sur, con Costco y Bodega Aurrerá como anchor. Mixcoac 0.5 km · Del Valle 1 km · Tacubaya 1 km.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-PSC18.jpg",
-  "fotoWm": "assets/sitios/OPP-PSC18.jpg",
   "dir": "Periférico Sur y calle 18, Benito Juárez, CDMX",
   "lat": 19.38781,
   "lng": -99.189871,
@@ -973,31 +1544,60 @@
     "Coyoacán 2 km"
    ]
   },
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Zona arqueológica de Mixcoac",
+    "m": 167
+   },
+   {
+    "n": "Plaza Exhibimex",
+    "m": 222
+   },
+   {
+    "n": "Cinemex San Antonio",
+    "m": 231
+   },
+   {
+    "n": "Metro San Antonio",
+    "m": 490
+   },
+   {
+    "n": "Metro San Pedro de los Pinos",
+    "m": 597
+   },
+   {
+    "n": "Plaza México",
+    "m": 1157
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-PSC18-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-EN1031",
   "cat": "muro",
   "titulo": "Ejército Nacional · Pabellón Polanco",
   "ubic": "Av. Ejército Nacional · Miguel Hidalgo",
-  "tarifa": 0,
-  "medidas": "7 × 23 m · Lona front",
+  "medidas": "7 × 23 m",
   "imp": "medio",
-  "impMes": 2700000,
+  "impMes": 3663827,
   "aud": "NSE A/B/C+ · Polanco",
   "obj": "Vertical de 161 m² en el corazón comercial de Polanco",
   "beneficio": "Sobre Ejército Nacional junto a Pabellón Polanco, con Antara como anchor: Palacio de Hierro, Nike, Apple, Cinépolis e Inditex a la redonda.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-EN1031.jpg",
-  "fotoWm": "assets/sitios/OPP-EN1031.jpg",
-  "dir": "Av. Ejército Nacional, Pabellón Polanco, Miguel Hidalgo, CDMX",
-  "lat": 19.44,
-  "lng": -99.2,
+  "dir": "Av. Ejército Nacional Mexicano 1031, Miguel Hidalgo, 11500, CDMX",
+  "lat": 19.438784,
+  "lng": -99.208601,
   "specs": {
    "material": "Lona Front",
    "vista": "Lateral",
@@ -1011,31 +1611,63 @@
    ],
    "marcas": "Palacio de Hierro · Nike · Cinépolis · BBVA · Apple · Inditex"
   },
-  "zona": "Polanco · Lomas"
+  "zona": "Polanco · Lomas",
+  "interes": [
+   {
+    "n": "Plaza Polanco",
+    "m": 225
+   },
+   {
+    "n": "Museo Soumaya",
+    "m": 477
+   },
+   {
+    "n": "Museo Jumex",
+    "m": 548
+   },
+   {
+    "n": "Plaza Carso",
+    "m": 596
+   },
+   {
+    "n": "Antara Polanco",
+    "m": 644
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 766
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-EN1031-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-EN1031-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-H1818",
   "cat": "muro",
   "titulo": "Homero 1818 · Polanco",
   "ubic": "Homero 1818 · Polanco",
-  "tarifa": 0,
-  "medidas": "7 × 23 m · Lona front",
+  "medidas": "6.2 × 27 m",
   "imp": "medio",
-  "impMes": 1300000,
+  "impMes": 5628757,
   "aud": "NSE A/B/C+ · Polanco",
   "obj": "Presencia premium en la calle de oficinas de Polanco",
-  "beneficio": "Vertical sobre Homero, corredor de oficinas corporativas y retail de lujo. Audiencia de altísimo valor aunque el volumen sea menor.",
+  "beneficio": "Vertical de 27 m sobre Homero, corredor de oficinas corporativas y retail de lujo.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-H1818.jpg",
-  "fotoWm": "assets/sitios/OPP-H1818.jpg",
-  "dir": "Homero 1818, Polanco, Miguel Hidalgo, CDMX",
-  "lat": 19.4395,
-  "lng": -99.2008,
+  "dir": "Av. Homero 1818, Polanco, Miguel Hidalgo, 11510, CDMX",
+  "lat": 19.43688,
+  "lng": -99.210826,
   "specs": {
    "material": "Lona Front",
    "vista": "Lateral",
@@ -1049,31 +1681,60 @@
    ],
    "marcas": "Palacio de Hierro · Nike · Cinépolis · BBVA · Apple · Inditex"
   },
-  "zona": "Polanco · Lomas"
+  "zona": "Polanco · Lomas",
+  "interes": [
+   {
+    "n": "Plaza Polanco",
+    "m": 107
+   },
+   {
+    "n": "Hospital Central Militar",
+    "m": 563
+   },
+   {
+    "n": "Museo Soumaya",
+    "m": 786
+   },
+   {
+    "n": "Museo Jumex",
+    "m": 848
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 906
+   },
+   {
+    "n": "Antara Polanco",
+    "m": 913
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-H1818-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MO193A",
   "cat": "muro",
   "titulo": "Melchor Ocampo A · Circuito Interior",
   "ubic": "Cto. Interior Melchor Ocampo · Verónica Anzures",
-  "tarifa": 0,
-  "medidas": "24 × 7.5 m · Lona mesh",
+  "medidas": "24 × 7.5 m",
   "imp": "alto",
-  "impMes": 7200000,
+  "impMes": 6820759,
   "aud": "Vehicular masivo · Circuito Interior",
-  "obj": "El sitio con más impactos mensuales del inventario de muros",
-  "beneficio": "7.2 M de impactos al mes sobre Circuito Interior, la vialidad de mayor aforo continuo de la ciudad. Polanco 0.5 km · Roma Norte 1 km · Chapultepec 1 km.",
+  "obj": "Aforo continuo sobre Circuito Interior",
+  "beneficio": "6.8 M de impactos sobre Circuito Interior, junto a Galerías Plaza de las Estrellas. Polanco 0.5 km · Roma Norte 1 km · Chapultepec 1 km.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MO193A.jpg",
-  "fotoWm": "assets/sitios/OPP-MO193A.jpg",
-  "dir": "Cto. Interior Melchor Ocampo, Verónica Anzures, CDMX",
-  "lat": 19.4378,
-  "lng": -99.1748,
+  "dir": "Cto. Interior Melchor Ocampo 193, Miguel Hidalgo, 11300, CDMX",
+  "lat": 19.435152,
+  "lng": -99.170517,
   "specs": {
    "material": "Lona Mesh",
    "vista": "Lateral",
@@ -1089,31 +1750,63 @@
    ],
    "marcas": "Cinemex · Vips · AT&T · Circle K"
   },
-  "zona": "Polanco · Lomas"
+  "zona": "Polanco · Lomas",
+  "interes": [
+   {
+    "n": "Cinemex Galerías",
+    "m": 73
+   },
+   {
+    "n": "Galerías Plaza de las Estrellas",
+    "m": 134
+   },
+   {
+    "n": "Ángel de la Independencia",
+    "m": 954
+   },
+   {
+    "n": "Cinépolis Diana",
+    "m": 1037
+   },
+   {
+    "n": "Metro Normal",
+    "m": 1098
+   },
+   {
+    "n": "Centro Comercial Reforma 222",
+    "m": 1179
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MO193A-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MO193A-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-MO193B",
   "cat": "muro",
   "titulo": "Melchor Ocampo B · Circuito Interior",
   "ubic": "Cto. Interior Melchor Ocampo · Verónica Anzures",
-  "tarifa": 0,
-  "medidas": "21.2 × 5.8 m · Lona mesh",
+  "medidas": "21.2 × 5.8 m",
   "imp": "alto",
-  "impMes": 7200000,
+  "impMes": 6820759,
   "aud": "Vehicular masivo · Circuito Interior",
-  "obj": "Segunda cara del mismo punto de máximo aforo",
-  "beneficio": "Cara complementaria sobre Circuito Interior. Contratadas juntas, A y B dominan el tramo completo con 7.2 M de impactos mensuales.",
+  "obj": "Segunda cara del mismo punto de Circuito Interior",
+  "beneficio": "Cara complementaria sobre Circuito Interior. Contratadas juntas, A y B dominan el tramo completo.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-MO193B.jpg",
-  "fotoWm": "assets/sitios/OPP-MO193B.jpg",
-  "dir": "Cto. Interior Melchor Ocampo, Verónica Anzures, CDMX",
-  "lat": 19.438,
-  "lng": -99.175,
+  "dir": "Cto. Interior Melchor Ocampo 193, Miguel Hidalgo, 11300, CDMX",
+  "lat": 19.435252,
+  "lng": -99.170437,
   "specs": {
    "material": "Lona Mesh",
    "vista": "Lateral",
@@ -1129,31 +1822,63 @@
    ],
    "marcas": "Cinemex · Vips · AT&T · Circle K"
   },
-  "zona": "Polanco · Lomas"
+  "zona": "Polanco · Lomas",
+  "interes": [
+   {
+    "n": "Cinemex Galerías",
+    "m": 73
+   },
+   {
+    "n": "Galerías Plaza de las Estrellas",
+    "m": 134
+   },
+   {
+    "n": "Ángel de la Independencia",
+    "m": 954
+   },
+   {
+    "n": "Cinépolis Diana",
+    "m": 1037
+   },
+   {
+    "n": "Metro Normal",
+    "m": 1098
+   },
+   {
+    "n": "Centro Comercial Reforma 222",
+    "m": 1179
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-MO193B-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MO193B-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-RC1728",
   "cat": "muro",
   "titulo": "Río Consulado 1728 · Tepeyac",
   "ubic": "Av. Río Consulado 1728 · Gustavo A. Madero",
-  "tarifa": 0,
-  "medidas": "11 × 5.5 m · Lona front",
+  "medidas": "11 × 5.5 m",
   "imp": "alto",
-  "impMes": 6200000,
+  "impMes": 4025915,
   "aud": "NSE C/D · Nororiente CDMX",
-  "obj": "Cobertura masiva del nororiente a costo bajo",
-  "beneficio": "6.2 M de impactos sobre Río Consulado por $210,000 al mes: el costo por millar más bajo del portafolio. Anchor: Plaza Parque Tepeyac.",
+  "obj": "Cobertura masiva del nororiente de la ciudad",
+  "beneficio": "4 M de impactos sobre Río Consulado, con Plaza Parque Tepeyac como punto ancla.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-RC1728.jpg",
-  "fotoWm": "assets/sitios/OPP-RC1728.jpg",
-  "dir": "Av. Río Consulado 1728, Gustavo A. Madero, CDMX",
-  "lat": 19.465,
-  "lng": -99.128,
+  "dir": "Av. Río Consulado 1728, Gustavo A. Madero, 07840, CDMX",
+  "lat": 19.46129,
+  "lng": -99.125566,
   "specs": {
    "material": "Lona Front",
    "vista": "Lateral",
@@ -1167,31 +1892,64 @@
    ],
    "marcas": "Cinemex · Vips · AT&T · Circle K"
   },
-  "zona": "Centro · Norte"
+  "zona": "Centro · Norte",
+  "interes": [
+   {
+    "n": "Cinemex Misterios",
+    "m": 176
+   },
+   {
+    "n": "Elektra",
+    "m": 253
+   },
+   {
+    "n": "Metro Misterios",
+    "m": 554
+   },
+   {
+    "n": "Metro Valle Gómez",
+    "m": 626
+   },
+   {
+    "n": "Sanborns",
+    "m": 954
+   },
+   {
+    "n": "Cinépolis Plaza Tepeyac",
+    "m": 1346
+   }
+  ],
+  "mockup": "Takis",
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-RC1728-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-RC1728-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-RSC40",
   "cat": "muro",
   "titulo": "Ribera de San Cosme · Cuauhtémoc",
   "ubic": "Av. Ribera de San Cosme · Cuauhtémoc",
-  "tarifa": 0,
-  "medidas": "8.3 × 10 m · Lona front · Vista frontal",
+  "medidas": "8.3 × 10 m",
   "imp": "medio",
-  "impMes": 2300000,
+  "impMes": 2441583,
   "aud": "NSE C/C+ · Centro–Buenavista",
   "obj": "Vista frontal directa en el corredor San Cosme",
   "beneficio": "Vista frontal — el formato de mayor retención visual — sobre Ribera de San Cosme, a 500 m de Buenavista y de la Juárez.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-RSC40.jpg",
-  "fotoWm": "assets/sitios/OPP-RSC40.jpg",
-  "dir": "Av. Ribera de San Cosme, Cuauhtémoc, CDMX",
-  "lat": 19.448,
-  "lng": -99.155,
+  "dir": "Av. Ribera de San Cosme 40, Cuauhtémoc, 06470, CDMX",
+  "lat": 19.440474,
+  "lng": -99.15794,
   "specs": {
    "material": "Lona Front",
    "vista": "Frontal",
@@ -1203,31 +1961,63 @@
     "Buenavista 0.5 km"
    ]
   },
-  "zona": "Centro · Norte"
+  "zona": "Centro · Norte",
+  "interes": [
+   {
+    "n": "Museo del Chopo",
+    "m": 207
+   },
+   {
+    "n": "Metro San Cosme",
+    "m": 331
+   },
+   {
+    "n": "Sanborns",
+    "m": 381
+   },
+   {
+    "n": "Metro Revolución",
+    "m": 390
+   },
+   {
+    "n": "Monumento a la Revolución",
+    "m": 592
+   },
+   {
+    "n": "Metro Buenavista",
+    "m": 870
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-RSC40-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-RSC40-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-R813",
   "cat": "muro",
   "titulo": "Av. Revolución · Del Valle",
   "ubic": "Av. Revolución · Benito Juárez",
-  "tarifa": 0,
-  "medidas": "6 × 9 m · Lona front · Vista frontal",
+  "medidas": "6 × 9 m",
   "imp": "medio",
-  "impMes": 2500000,
+  "impMes": 3919350,
   "aud": "NSE C/D · Del Valle–Nápoles",
   "obj": "Táctico de proximidad frente a Soriana Híper",
-  "beneficio": "Vista frontal sobre Av. Revolución con Soriana Híper como anchor. Ideal para mensaje de precio y tráfico a tienda. Del Valle 0.5 km.",
+  "beneficio": "Vista frontal sobre Av. Revolución con Soriana Híper como punto ancla. Ideal para tráfico a tienda. Del Valle 0.5 km.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-R813.jpg",
-  "fotoWm": "assets/sitios/OPP-R813.jpg",
-  "dir": "Av. Revolución, Benito Juárez, CDMX",
-  "lat": 19.385,
-  "lng": -99.188,
+  "dir": "Av. Revolución 813, Benito Juárez, 03700, CDMX",
+  "lat": 19.378977,
+  "lng": -99.187325,
   "specs": {
    "material": "Lona Front",
    "vista": "Frontal",
@@ -1242,14 +2032,44 @@
     "Coyoacán 2 km"
    ]
   },
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Metro Mixcoac",
+    "m": 309
+   },
+   {
+    "n": "Hospital San Ángel Inn Patriotismo",
+    "m": 321
+   },
+   {
+    "n": "Coppel",
+    "m": 558
+   },
+   {
+    "n": "Universidad Panamericana",
+    "m": 740
+   },
+   {
+    "n": "Parque Hundido",
+    "m": 867
+   },
+   {
+    "n": "Plaza México",
+    "m": 879
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-R813-2.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-AJ254",
   "cat": "muro",
   "titulo": "Av. Jalisco · Tacubaya",
   "ubic": "Av. Jalisco · Tacubaya",
-  "tarifa": 0,
   "medidas": "2 caras · 10.2 × 6 m y 5 × 8 m",
   "imp": "tactico",
   "impMes": 1200000,
@@ -1258,12 +2078,11 @@
   "beneficio": "Dos caras en Av. Jalisco, junto a Plaza Tacubaya y uno de los nodos de transporte más transitados de la ciudad. Condesa y Nápoles a 500 m.",
   "estatus": "disponible",
   "campanas": [
-   "Precios bajos todos los días",
+   "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
   "foto": "assets/sitios/OPP-AJ254.jpg",
-  "fotoWm": "assets/sitios/OPP-AJ254.jpg",
   "dir": "Av. Jalisco, Tacubaya, Miguel Hidalgo, CDMX",
   "lat": 19.403,
   "lng": -99.187,
@@ -1281,15 +2100,40 @@
     "Chapultepec 1 km"
    ]
   },
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Metro Tacubaya",
+    "m": 117
+   },
+   {
+    "n": "Museo Casa de la Bola",
+    "m": 269
+   },
+   {
+    "n": "Coppel",
+    "m": 357
+   },
+   {
+    "n": "Universidad La Salle",
+    "m": 809
+   },
+   {
+    "n": "Metrópoli Patriotismo",
+    "m": 1013
+   },
+   {
+    "n": "Casa Luis Barragán",
+    "m": 1067
+   }
+  ]
  },
  {
   "id": "OPP-I945A",
   "cat": "muro",
   "titulo": "Insurgentes 945 A · Nápoles",
   "ubic": "Av. Insurgentes Sur 945 · Benito Juárez",
-  "tarifa": 0,
-  "medidas": "Por confirmar · Lona front",
+  "medidas": "Medidas por confirmar",
   "imp": "alto",
   "impMes": 7741046,
   "aud": "Nápoles–Del Valle",
@@ -1302,7 +2146,6 @@
    "Lanzamientos"
   ],
   "foto": "assets/sitios/OPP-I945A.jpg",
-  "fotoWm": "assets/sitios/OPP-I945A.jpg",
   "dir": "Av. Insurgentes Sur 945, Benito Juárez, 03710, CDMX",
   "lat": 19.385028,
   "lng": -99.175564,
@@ -1310,15 +2153,50 @@
    "material": "Lona Front"
   },
   "zona": "Sur · Poniente",
-  "mockup": "Mercedes-Benz"
+  "interes": [
+   {
+    "n": "Estadio Ciudad de los Deportes",
+    "m": 333
+   },
+   {
+    "n": "Plaza México",
+    "m": 527
+   },
+   {
+    "n": "Parque Hundido",
+    "m": 834
+   },
+   {
+    "n": "WTC Ciudad de México",
+    "m": 1040
+   },
+   {
+    "n": "Cinemex WTC",
+    "m": 1058
+   },
+   {
+    "n": "Metro San Antonio",
+    "m": 1160
+   }
+  ],
+  "mockup": "Mercedes-Benz",
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-I945A-2.jpg",
+    "mockup": "Mercedes-Benz"
+   },
+   {
+    "src": "assets/sitios/OPP-I945A-3.jpg",
+    "mockup": "Mercedes-Benz"
+   }
+  ]
  },
  {
   "id": "OPP-I945B",
   "cat": "muro",
   "titulo": "Insurgentes 945 B · Nápoles",
   "ubic": "Av. Insurgentes Sur 945 · Benito Juárez",
-  "tarifa": 0,
-  "medidas": "Por confirmar · Lona front",
+  "medidas": "Medidas por confirmar",
   "imp": "alto",
   "impMes": 7741046,
   "aud": "Nápoles–Del Valle",
@@ -1331,7 +2209,6 @@
    "Lanzamientos"
   ],
   "foto": "assets/sitios/OPP-I945B.jpg",
-  "fotoWm": "assets/sitios/OPP-I945B.jpg",
   "dir": "Av. Insurgentes Sur 945, Benito Juárez, 03710, CDMX",
   "lat": 19.385028,
   "lng": -99.175564,
@@ -1339,15 +2216,49 @@
    "material": "Lona Front"
   },
   "zona": "Sur · Poniente",
-  "mockup": "LEGO"
+  "interes": [
+   {
+    "n": "Estadio Ciudad de los Deportes",
+    "m": 333
+   },
+   {
+    "n": "Plaza México",
+    "m": 527
+   },
+   {
+    "n": "Parque Hundido",
+    "m": 834
+   },
+   {
+    "n": "WTC Ciudad de México",
+    "m": 1040
+   },
+   {
+    "n": "Cinemex WTC",
+    "m": 1058
+   },
+   {
+    "n": "Metro San Antonio",
+    "m": 1160
+   }
+  ],
+  "mockup": "LEGO",
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-I945B-2.jpg",
+    "mockup": "Mercedes-Benz"
+   },
+   {
+    "src": "assets/sitios/OPP-I945B-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-M8",
   "cat": "muro",
   "titulo": "Minnesota 8 · Nápoles",
   "ubic": "Minnesota 8, Col. Nápoles · Benito Juárez",
-  "tarifa": 0,
-  "medidas": "Por confirmar · Lona front",
+  "medidas": "Medidas por confirmar",
   "imp": "medio",
   "impMes": 2913056,
   "aud": "Nápoles",
@@ -1360,7 +2271,6 @@
    "Lanzamientos"
   ],
   "foto": "assets/sitios/OPP-M8.jpg",
-  "fotoWm": "assets/sitios/OPP-M8.jpg",
   "dir": "Minnesota 8, Col. Nápoles, Benito Juárez, 03810, CDMX",
   "lat": 19.39392,
   "lng": -99.175985,
@@ -1368,15 +2278,45 @@
    "material": "Lona Front"
   },
   "zona": "Sur · Poniente",
-  "mockup": "Pepsi"
+  "interes": [
+   {
+    "n": "Polyforum Cultural Siqueiros",
+    "m": 275
+   },
+   {
+    "n": "WTC Ciudad de México",
+    "m": 303
+   },
+   {
+    "n": "Cinemex WTC",
+    "m": 328
+   },
+   {
+    "n": "Sanborns",
+    "m": 544
+   },
+   {
+    "n": "Metrópoli Patriotismo",
+    "m": 545
+   },
+   {
+    "n": "Metro San Pedro de los Pinos",
+    "m": 1063
+   }
+  ],
+  "mockup": "Pepsi",
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-M8-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-ALM1446",
   "cat": "muro",
   "titulo": "Periférico · López Mateos 1446",
   "ubic": "Blvd. Adolfo López Mateos 1446 · Álvaro Obregón",
-  "tarifa": 0,
-  "medidas": "12 × 8 m · Lona front",
+  "medidas": "12 × 8 m",
   "imp": "medio",
   "impMes": 3765198,
   "aud": "Periférico · Álvaro Obregón",
@@ -1389,22 +2329,54 @@
    "Lanzamientos"
   ],
   "foto": "assets/sitios/OPP-ALM1446.jpg",
-  "fotoWm": "assets/sitios/OPP-ALM1446.jpg",
   "dir": "Blvd. Adolfo López Mateos 1446, Álvaro Obregón, 03700, CDMX",
   "lat": 19.378819,
   "lng": -99.191397,
   "specs": {
    "material": "Lona Front"
   },
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Metro Mixcoac",
+    "m": 477
+   },
+   {
+    "n": "Hospital San Ángel Inn Patriotismo",
+    "m": 611
+   },
+   {
+    "n": "Coppel",
+    "m": 627
+   },
+   {
+    "n": "Zona arqueológica de Mixcoac",
+    "m": 849
+   },
+   {
+    "n": "Universidad Panamericana",
+    "m": 1000
+   },
+   {
+    "n": "Cinemex San Antonio",
+    "m": 1109
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-ALM1446-2.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-ALM1446-3.jpg"
+   }
+  ]
  },
  {
   "id": "OPP-R1386",
   "cat": "muro",
   "titulo": "Av. Revolución 1386 · Álvaro Obregón",
   "ubic": "Av. Revolución 1386 · Álvaro Obregón",
-  "tarifa": 0,
-  "medidas": "Por confirmar · Lona mesh",
+  "medidas": "Medidas por confirmar",
   "imp": "medio",
   "impMes": 3919350,
   "aud": "Av. Revolución · Álvaro Obregón",
@@ -1417,14 +2389,48 @@
    "Lanzamientos"
   ],
   "foto": "assets/sitios/OPP-R1386.jpg",
-  "fotoWm": "assets/sitios/OPP-R1386.jpg",
   "dir": "Av. Revolución 1386, Álvaro Obregón, 01020, CDMX",
   "lat": 19.356781,
   "lng": -99.189654,
   "specs": {
    "material": "Lona Mesh"
   },
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Portal San Ángel",
+    "m": 469
+   },
+   {
+    "n": "Cinépolis Portal San Ángel",
+    "m": 486
+   },
+   {
+    "n": "Sears",
+    "m": 494
+   },
+   {
+    "n": "Metro Barranca del Muerto",
+    "m": 532
+   },
+   {
+    "n": "Plaza Inn",
+    "m": 587
+   },
+   {
+    "n": "Museo de Arte Carrillo Gil",
+    "m": 835
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-R1386-2.jpg",
+    "mockup": "Telcel"
+   },
+   {
+    "src": "assets/sitios/OPP-R1386-3.jpg"
+   }
+  ]
  },
  {
   "id": "PANT-01",
@@ -1438,7 +2444,6 @@
   ],
   "titulo": "Pantalla Landmark · Paseo Interlomas",
   "ubic": "Vialidad frente a Paseo Interlomas · Huixquilucan",
-  "tarifa": 0,
   "medidas": "Pantalla LED · 2 spots · 10 s c/u",
   "impMes": 1835257,
   "aud": "64,155 personas únicas · frecuencia 28.62×",
@@ -1451,11 +2456,37 @@
    "2 spots · 10 s c/u · contenido pre-programado por día y hora"
   ],
   "foto": "assets/sitios/PANT-1.jpg",
-  "fotoWm": "assets/sitios/PANT-1.jpg",
   "dir": "Vialidad frente a Paseo Interlomas, Huixquilucan",
   "lat": 19.3962,
   "lng": -99.2811,
-  "zona": "Interlomas · Santa Fe"
+  "zona": "Interlomas · Santa Fe",
+  "interes": [
+   {
+    "n": "Liverpool",
+    "m": 64
+   },
+   {
+    "n": "Hospital Ángeles Lomas",
+    "m": 167
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 186
+   },
+   {
+    "n": "Paseo Interlomas",
+    "m": 287
+   },
+   {
+    "n": "Parque Interlomas",
+    "m": 767
+   },
+   {
+    "n": "Espacio Interlomas",
+    "m": 855
+   }
+  ],
+  "mockup": "Barcel"
  },
  {
   "id": "PANT-02",
@@ -1469,7 +2500,6 @@
   ],
   "titulo": "Pantalla Landmark · Cruce Blvr. Magnocentro × Interlomas",
   "ubic": "Blvd. Magnocentro y Blvd. Interlomas · Huixquilucan",
-  "tarifa": 0,
   "medidas": "Pantalla LED · 2 spots · 10 s c/u",
   "impMes": 1979854,
   "aud": "111,969 personas únicas · frecuencia 17.68×",
@@ -1482,11 +2512,37 @@
    "2 spots · 10 s c/u · contenido pre-programado por día y hora"
   ],
   "foto": "assets/sitios/PANT-2.jpg",
-  "fotoWm": "assets/sitios/PANT-2.jpg",
   "dir": "Blvd. Magnocentro y Blvd. Interlomas, Huixquilucan",
   "lat": 19.4022,
   "lng": -99.2716,
-  "zona": "Interlomas · Santa Fe"
+  "zona": "Interlomas · Santa Fe",
+  "interes": [
+   {
+    "n": "Centro Comercial Interlomas",
+    "m": 159
+   },
+   {
+    "n": "Cinépolis Interlomas",
+    "m": 185
+   },
+   {
+    "n": "Centro Comercial Magnocentro",
+    "m": 532
+   },
+   {
+    "n": "Universidad Anáhuac",
+    "m": 755
+   },
+   {
+    "n": "Paseo Interlomas",
+    "m": 1280
+   },
+   {
+    "n": "El Palacio de Hierro",
+    "m": 1294
+   }
+  ],
+  "mockup": "Banco Plata"
  },
  {
   "id": "PANT-03",
@@ -1500,7 +2556,6 @@
   ],
   "titulo": "Pantalla Landmark · Periférico Toreo",
   "ubic": "Blvd. M. Ávila Camacho (Periférico) · Naucalpan",
-  "tarifa": 0,
   "medidas": "Pantalla LED · 2 spots · 10 s c/u",
   "impMes": 6309987,
   "aud": "402,685 personas únicas · frecuencia 15.67×",
@@ -1513,11 +2568,37 @@
    "2 spots · 10 s c/u · contenido pre-programado por día y hora"
   ],
   "foto": "assets/sitios/PANT-3.jpg",
-  "fotoWm": "assets/sitios/PANT-3.jpg",
   "dir": "Blvd. M. Ávila Camacho (Periférico), Toreo, Naucalpan",
   "lat": 19.4602,
   "lng": -99.222,
-  "zona": "Periférico Norte · Satélite"
+  "zona": "Periférico Norte · Satélite",
+  "interes": [
+   {
+    "n": "Metro Cuatro Caminos",
+    "m": 666
+   },
+   {
+    "n": "Cinépolis Parque Toreo",
+    "m": 689
+   },
+   {
+    "n": "Toreo Parque Central",
+    "m": 746
+   },
+   {
+    "n": "Sears",
+    "m": 755
+   },
+   {
+    "n": "Liverpool",
+    "m": 823
+   },
+   {
+    "n": "Pericentro",
+    "m": 921
+   }
+  ],
+  "mockup": "Netflix"
  },
  {
   "id": "PANT-04",
@@ -1531,7 +2612,6 @@
   ],
   "titulo": "Pantalla Landmark · Avenida Río Churubusco",
   "ubic": "Av. Río Churubusco · CDMX",
-  "tarifa": 0,
   "medidas": "Pantalla LED · 2 spots · 20 s c/u",
   "impMes": 5098787,
   "aud": "270,177 personas únicas · frecuencia 18.87×",
@@ -1544,11 +2624,37 @@
    "2 spots · 20 s c/u · contenido pre-programado por día y hora"
   ],
   "foto": "assets/sitios/PANT-4.jpg",
-  "fotoWm": "assets/sitios/PANT-4.jpg",
   "dir": "Av. Río Churubusco, CDMX",
-  "lat": 19.3565,
-  "lng": -99.1443,
-  "zona": "Sur · Poniente"
+  "lat": 19.357593,
+  "lng": -99.145965,
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Metro General Anaya",
+    "m": 330
+   },
+   {
+    "n": "Metro Ermita",
+    "m": 452
+   },
+   {
+    "n": "CENART",
+    "m": 499
+   },
+   {
+    "n": "Museo de las Intervenciones",
+    "m": 529
+   },
+   {
+    "n": "Cineteca Nacional de las Artes",
+    "m": 936
+   },
+   {
+    "n": "Centro Comercial San Ignacio",
+    "m": 968
+   }
+  ],
+  "mockup": "DiDi"
  },
  {
   "id": "PANT-05",
@@ -1562,7 +2668,6 @@
   ],
   "titulo": "Pantalla Landmark · Viaducto Miguel Alemán",
   "ubic": "Av. Viad. Miguel Alemán · CDMX",
-  "tarifa": 0,
   "medidas": "Pantalla LED · 2 spots · 20 s c/u",
   "impMes": 2579780,
   "aud": "139,436 personas únicas · frecuencia 26.64×",
@@ -1575,11 +2680,37 @@
    "2 spots · 20 s c/u · contenido pre-programado por día y hora"
   ],
   "foto": "assets/sitios/PANT-5.jpg",
-  "fotoWm": "assets/sitios/PANT-5.jpg",
   "dir": "Av. Viad. Miguel Alemán, Col. Buenos Aires, CDMX",
-  "lat": 19.4022,
-  "lng": -99.1608,
-  "zona": "Sur · Poniente"
+  "lat": 19.404163,
+  "lng": -99.145983,
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Cinemex Parque Delta",
+    "m": 816
+   },
+   {
+    "n": "Parque Delta",
+    "m": 883
+   },
+   {
+    "n": "Centro Médico Nacional Siglo XXI",
+    "m": 916
+   },
+   {
+    "n": "Liverpool",
+    "m": 941
+   },
+   {
+    "n": "Metro Centro Médico",
+    "m": 997
+   },
+   {
+    "n": "Metro Viaducto",
+    "m": 1023
+   }
+  ],
+  "mockup": "Heineken"
  },
  {
   "id": "PANT-06",
@@ -1593,7 +2724,6 @@
   ],
   "titulo": "Pantalla Landmark · Avenida Revolución",
   "ubic": "Av. Revolución · CDMX",
-  "tarifa": 0,
   "medidas": "Pantalla LED · 2 spots · 20 s c/u",
   "impMes": 1873962,
   "aud": "95,553 personas únicas · frecuencia 14.97×",
@@ -1606,11 +2736,36 @@
    "2 spots · 20 s c/u · contenido pre-programado por día y hora"
   ],
   "foto": "assets/sitios/PANT-6.jpg",
-  "fotoWm": "assets/sitios/PANT-6.jpg",
   "dir": "Av. Revolución, CDMX",
-  "lat": 19.3766,
-  "lng": -99.1867,
+  "lat": 19.366308,
+  "lng": -99.188601,
   "mockup": "Coca-Cola",
-  "zona": "Sur · Poniente"
+  "zona": "Sur · Poniente",
+  "interes": [
+   {
+    "n": "Metro Barranca del Muerto",
+    "m": 533
+   },
+   {
+    "n": "Portal San Ángel",
+    "m": 627
+   },
+   {
+    "n": "Cinépolis Portal San Ángel",
+    "m": 669
+   },
+   {
+    "n": "Teatro de los Insurgentes",
+    "m": 682
+   },
+   {
+    "n": "Cinemex Manacar",
+    "m": 853
+   },
+   {
+    "n": "Universidad Panamericana",
+    "m": 892
+   }
+  ]
  }
 ]

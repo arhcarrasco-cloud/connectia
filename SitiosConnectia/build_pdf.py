@@ -41,10 +41,6 @@ CAT_LBL = {"landmark": "Landmark", "muro": "Muro / espectacular",
            "mega": "Mega valla", "dooh": "Pantalla DOOH 3D"}
 
 
-def mxn(n):
-    return "$" + format(int(n), ",d") if n else "Cotizar"
-
-
 def imp(n):
     if not n:
         return "—"
@@ -135,13 +131,13 @@ def cover(c, sitios):
 
     y = H - 300
     for ln in ["Inventario de alto impacto en los cruces de mayor aforo del Valle de México.",
-               "Cada sitio con medidas verificadas, impactos mensuales, audiencia y mockup de campaña."]:
+               "Cada sitio con medidas verificadas, impactos, audiencia y mockup de campaña."]:
         c.setFont("Helvetica", 11); c.setFillColor(Color(1, 1, 1, alpha=.94))
         c.drawString(52, y, ln); y -= 17
 
     total_imp = sum(s.get("impMes") or 0 for s in sitios)
     cards = [("Sitios", str(len(sitios))),
-             ("Impactos / mes", imp(total_imp)),
+             ("Impactos", imp(total_imp)),
              ("Formatos", str(len({s.get("cat") for s in sitios}))),
              ("Cobertura", "CDMX + AMCM")]
     bx, bw, bh = 52, 152, 56
@@ -157,7 +153,7 @@ def cover(c, sitios):
 
     c.setFillColor(Color(1, 1, 1, alpha=.85)); c.setFont("Helvetica", 8)
     c.drawString(52, 58, "Connectia · Facilitadores Publicitarios HS, S.A. de C.V.  ·  hola@connectia.mx  ·  connectia.mx")
-    c.drawString(52, 44, "Tarifas mensuales en MXN sin IVA. Disponibilidad sujeta a confirmación.")
+    c.drawString(52, 44, "Disponibilidad sujeta a confirmación.")
     c.showPage()
 
 
@@ -178,7 +174,7 @@ def index_page(c, sitios):
         y = H - 172
         c.setFillColor(HOT); c.setFont("Helvetica-Bold", 7)
         for lbl, x in [("#", 52), ("SITIO", 78), ("FORMATO", 356), ("MEDIDAS", 468),
-                       ("IMP/MES", 604), ("TARIFA", 678)]:
+                       ("IMPACTOS", 640)]:
             c.drawString(x, y, lbl)
         y -= 8
         c.setStrokeColor(HexColor("#4B2E86")); c.setLineWidth(.8); c.line(52, y, W - 52, y)
@@ -195,18 +191,15 @@ def index_page(c, sitios):
             c.drawString(356, y, CAT_LBL.get(s.get("cat"), "—"))
             c.drawString(468, y, s.get("medidas", "")[:26])
             c.setFillColor(LIME); c.setFont("Helvetica-Bold", 8.5)
-            c.drawString(604, y, imp(s.get("impMes")))
-            c.setFillColor(SPARK); c.drawString(678, y, mxn(s.get("tarifa")))
+            c.drawString(640, y, imp(s.get("impMes")))
             y -= 24
 
         if bi == len(bloques) - 1:
-            tot_t = sum(s.get("tarifa") or 0 for s in sitios)
             tot_i = sum(s.get("impMes") or 0 for s in sitios)
             c.setStrokeColor(HexColor("#4B2E86")); c.line(52, y + 12, W - 52, y + 12)
             c.setFillColor(WHITE); c.setFont("Helvetica-Bold", 9.5)
             c.drawString(78, y - 4, "TOTAL DEL PORTAFOLIO")
-            c.setFillColor(LIME); c.drawString(604, y - 4, imp(tot_i))
-            c.setFillColor(SPARK); c.drawString(678, y - 4, mxn(tot_t))
+            c.setFillColor(LIME); c.drawString(640, y - 4, imp(tot_i))
 
         c.setFillColor(HexColor("#8A7FA8")); c.setFont("Helvetica", 7.5)
         c.drawString(52, 34, "Sitios Connectia · Índice")
@@ -219,7 +212,7 @@ def site_page(c, s, n, total):
 
     # foto: mitad superior a sangre
     ph = H * 0.505
-    foto = s.get("fotoWm") or s.get("foto") or ""
+    foto = s.get("foto") or ""
     fit_cover(c, os.path.join(HERE, foto), 0, H - ph, W, ph)
     # velo inferior para el título
     for i in range(60):
@@ -245,8 +238,8 @@ def site_page(c, s, n, total):
 
     bw, bh, gap = 168, 46, 12
     by = top - bh - 14
-    stats = [("Tarifa mensual", mxn(s.get("tarifa")), SPARK),
-             ("Impactos / mes", imp(s.get("impMes")), LIME),
+    stats = [("Medidas", s.get("medidas") or "—", SPARK),
+             ("Impactos", imp(s.get("impMes")), LIME),
              ("Audiencia", (s.get("aud") or "—"), HOT),
              ("Nivel de impacto", (s.get("imp") or "alto").replace("tactico", "Táctico").capitalize(), MAGENTA)]
     for i, (l, v, col) in enumerate(stats):
@@ -330,7 +323,7 @@ def closing(c):
     c.drawString(52, H / 2 + 20, "ARMEMOS TU PLAN")
     c.setFont("Helvetica", 13); c.setFillColor(Color(1, 1, 1, alpha=.93))
     c.drawString(52, H / 2 - 12, "Selecciona los sitios en connectia.mx/SitiosConnectia y te enviamos")
-    c.drawString(52, H / 2 - 32, "la cotización formal con disponibilidad y calendario de producción.")
+    c.drawString(52, H / 2 - 32, "la propuesta con disponibilidad y calendario de producción.")
     c.setFont("Helvetica-Bold", 12); c.setFillColor(LIME)
     c.drawString(52, H / 2 - 76, "hola@connectia.mx")
     c.setFillColor(Color(1, 1, 1, alpha=.8)); c.setFont("Helvetica", 8)
