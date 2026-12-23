@@ -10,7 +10,7 @@
 | Archivo | Qué es |
 |---|---|
 | `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 46 sitios. Editando esto cambia el sitio web Y el PDF. |
-| `data/videos.json` | Los 13 videos de la pestaña Videos (fuente: Google Drive o mp4 propio). |
+| `data/videos.json` | Los 13 videos de la pestaña Videos (mp4 en `assets/videos/`; no usar ligas de Drive privadas: el visitante no las ve). |
 | `assets/sitios/` | Las fotos con el mockup de campaña aplicado. |
 | `index.html` | El sitio. No necesitas tocarlo para agregar sitios. |
 | `build_pdf.py` | Genera el file de venta desde el JSON. |

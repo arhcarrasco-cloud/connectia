@@ -1507,8 +1507,8 @@
    "Buen Fin",
    "Hot Sale"
   ],
-  "foto": "assets/sitios/OPP-TIBER100.jpg",
-  "mockup": "Corona",
+  "foto": "assets/sitios/OPP-TIBER100-bc.jpg",
+  "mockup": "Beauty Creations",
   "dir": "Río Tíber 100, Cuauhtémoc, 06500, CDMX",
   "lat": 19.429194,
   "lng": -99.168574,
@@ -1545,16 +1545,8 @@
   ],
   "fotos": [
    {
-    "src": "assets/sitios/OPP-TIBER100-2.jpg",
-    "mockup": "Liverpool"
-   },
-   {
-    "src": "assets/sitios/OPP-TIBER100-3.jpg",
-    "mockup": "Nu"
-   },
-   {
-    "src": "assets/sitios/OPP-TIBER100-4.jpg",
-    "mockup": "Patrón"
+    "src": "assets/sitios/OPP-TIBER100-esp.jpg",
+    "mockup": "Esperanza"
    }
   ]
  },
