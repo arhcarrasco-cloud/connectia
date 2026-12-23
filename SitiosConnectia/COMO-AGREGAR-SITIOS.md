@@ -9,7 +9,7 @@
 
 | Archivo | Qué es |
 |---|---|
-| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 48 sitios. Editando esto cambia el sitio web Y el PDF. |
+| `data/oportunidades.json` | **La fuente de verdad.** Aquí viven los 46 sitios. Editando esto cambia el sitio web Y el PDF. |
 | `data/videos.json` | Los 13 videos de la pestaña Videos (fuente: Google Drive o mp4 propio). |
 | `assets/sitios/` | Las fotos con el mockup de campaña aplicado. |
 | `index.html` | El sitio. No necesitas tocarlo para agregar sitios. |
@@ -155,3 +155,6 @@ Tercera pasada (22-dic-2026): cruce con el catálogo 2027 del proveedor (28 espa
 puentes PLVA, PLVB, PTA y PTB; medidas de I945A, I945B, M8, ALM1446, RC1728 e I253B; disponibilidad 2027 al 18-dic.
 **Mockups a tamaño real:** el arte se arma con la misma proporción ancho × alto del soporte y nunca se estira; en la mega
 valla la foto muestra unos 22 de los 108 m, así que el arte se repite en módulos.
+
+Cuarta pasada (22-dic-2026), indicada por Roger: R1386 ya no existe; Naucalpan 495 es solo A y B (sin C); Galerías Satélite A y B
+van juntas (MAC2150AB); se agregó Río Tíber 100. **Un catálogo nuevo complementa: solo se quita lo que Roger indique.**

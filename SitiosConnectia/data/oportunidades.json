@@ -256,6 +256,10 @@
    },
    {
     "src": "assets/sitios/OPP-SAT-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-SAT-4.jpg",
+    "mockup": "Walmart"
    }
   ],
   "disp": "Febrero a diciembre de 2027"
@@ -1029,23 +1033,23 @@
   "disp": "Todo 2027"
  },
  {
-  "id": "OPP-MAC2150A",
+  "id": "OPP-MAC2150AB",
   "cat": "muro",
-  "titulo": "Galerías Satélite A · Periférico",
+  "titulo": "Galerías Satélite A+B · Periférico",
   "ubic": "Blvd. Manuel Ávila Camacho 2150 · Naucalpan",
-  "medidas": "24.6 × 7.3 m",
+  "medidas": "A 24.6 × 7.3 m · B 15 × 10 m",
   "imp": "alto",
   "impMes": 5622280,
   "aud": "NSE C+/C · Satélite",
-  "obj": "Refuerzo lateral de la fachada de Galerías Satélite",
-  "beneficio": "Cara A del complejo Galerías Satélite (70 M de visitas anuales): Liverpool, Sears, Palacio de Hierro, Costco y Cinépolis a pie de muro.",
+  "obj": "Dos caras juntas del mismo edificio sobre Periférico",
+  "beneficio": "A y B se contratan juntas: dos caras en la misma vista desde Periférico Norte, dentro del polo comercial de Galerías Satélite (70 M de visitas anuales).",
   "estatus": "disponible",
   "campanas": [
    "Lanzamientos",
    "Buen Fin",
    "Hot Sale"
   ],
-  "foto": "assets/sitios/OPP-MAC2150A.jpg",
+  "foto": "assets/sitios/OPP-MAC2150AB.jpg",
   "dir": "Boulevard Manuel Ávila Camacho 2150, Naucalpan, Edo. Méx.",
   "lat": 19.507006,
   "lng": -99.237164,
@@ -1093,86 +1097,26 @@
   ],
   "fotos": [
    {
-    "src": "assets/sitios/OPP-MAC2150A-2.jpg"
+    "src": "assets/sitios/OPP-MAC2150B.jpg"
    },
    {
-    "src": "assets/sitios/OPP-MAC2150A-3.jpg"
-   }
-  ],
-  "disp": "Todo 2027"
- },
- {
-  "id": "OPP-MAC2150B",
-  "cat": "muro",
-  "titulo": "Galerías Satélite B · Periférico",
-  "ubic": "Blvd. Manuel Ávila Camacho 2150 · Naucalpan",
-  "medidas": "15 × 10 m",
-  "imp": "alto",
-  "impMes": 5622280,
-  "aud": "NSE C+/C · Satélite",
-  "obj": "Formato vertical con vista cruzada sobre Periférico",
-  "beneficio": "Vista cruzada que captura el flujo en ambos sentidos del Periférico Norte, dentro del polo comercial de Galerías Satélite.",
-  "estatus": "disponible",
-  "campanas": [
-   "Lanzamientos",
-   "Buen Fin",
-   "Hot Sale"
-  ],
-  "foto": "assets/sitios/OPP-MAC2150B.jpg",
-  "dir": "Boulevard Manuel Ávila Camacho 2150, Naucalpan, Edo. Méx.",
-  "lat": 19.507406,
-  "lng": -99.237164,
-  "specs": {
-   "material": "Lona Front",
-   "vista": "Cruzado",
-   "nse": "C+ C",
-   "iluminacion": "Sí",
-   "clasificacion": "AAA",
-   "anchor": "Galerías Satélite 70M",
-   "zonas": [
-    "Valle Dorado 4 km",
-    "Atizapán 4 km",
-    "CDMX 4 km",
-    "Polanco 4 km"
-   ],
-   "marcas": "Liverpool · Sears · Palacio de Hierro · Costco · Cinépolis · Sanborns"
-  },
-  "zona": "Periférico Norte · Satélite",
-  "interes": [
-   {
-    "n": "Sears",
-    "m": 339
+    "src": "assets/sitios/OPP-MAC2150B-3.jpg"
    },
-   {
-    "n": "Cinépolis VIP",
-    "m": 374
-   },
-   {
-    "n": "El Palacio de Hierro",
-    "m": 421
-   },
-   {
-    "n": "Plaza Satélite",
-    "m": 462
-   },
-   {
-    "n": "Liverpool",
-    "m": 624
-   },
-   {
-    "n": "Hospital Ciudad Satélite",
-    "m": 718
-   }
-  ],
-  "fotos": [
    {
     "src": "assets/sitios/OPP-MAC2150B-2.jpg"
    },
    {
-    "src": "assets/sitios/OPP-MAC2150B-3.jpg"
+    "src": "assets/sitios/OPP-MAC2150A.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2150A-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-MAC2150A-2.jpg"
    }
   ],
-  "disp": "Todo 2027"
+  "disp": "Todo 2027",
+  "mockup": "Walmart"
  },
  {
   "id": "OPP-MAC2150C",
@@ -1243,6 +1187,10 @@
    },
    {
     "src": "assets/sitios/OPP-MAC2150C-3.jpg"
+   },
+   {
+    "src": "assets/sitios/OPP-SAT-4.jpg",
+    "mockup": "Walmart"
    }
   ],
   "disp": "Todo 2027"
@@ -1310,70 +1258,6 @@
    },
    {
     "src": "assets/sitios/OPP-MAC495AB-a.jpg"
-   }
-  ],
-  "disp": "Todo 2027"
- },
- {
-  "id": "OPP-MAC495C",
-  "cat": "muro",
-  "imp": "alto",
-  "estatus": "disponible",
-  "campanas": [
-   "Lanzamientos",
-   "Buen Fin",
-   "Hot Sale"
-  ],
-  "zona": "Periférico Norte · Satélite",
-  "titulo": "Naucalpan C · Periférico Norte",
-  "ubic": "Blvd. Manuel Ávila Camacho 495 · Naucalpan",
-  "medidas": "22.5 × 10.5 m",
-  "impMes": 1735045,
-  "aud": "NSE C+/C · Naucalpan",
-  "obj": "Gran formato horizontal de entrada a CDMX por Periférico",
-  "beneficio": "236 m² horizontales sobre Periférico Norte, en el tramo de acceso a la ciudad desde Satélite y Atizapán.",
-  "foto": "assets/sitios/OPP-MAC495C.jpg",
-  "dir": "Boulevard Manuel Ávila Camacho 495, Naucalpan, Edo. Méx.",
-  "lat": 19.470301,
-  "lng": -99.226353,
-  "specs": {
-   "material": "Lona Front",
-   "vista": "Natural",
-   "nse": "C+ C",
-   "iluminacion": "Sí",
-   "clasificacion": "AAA",
-   "zonas": [
-    "Satélite 4 km",
-    "Atizapán 6 km",
-    "CDMX 2 km",
-    "Polanco 3 km"
-   ]
-  },
-  "interes": [
-   {
-    "n": "Parque Revolución",
-    "m": 738
-   },
-   {
-    "n": "IMSS Hospital General de Zona 194",
-    "m": 834
-   },
-   {
-    "n": "Elektra",
-    "m": 1123
-   },
-   {
-    "n": "Museo Tlatilca",
-    "m": 1160
-   },
-   {
-    "n": "Cinemex Plaza San Esteban",
-    "m": 1485
-   }
-  ],
-  "fotos": [
-   {
-    "src": "assets/sitios/OPP-MAC495C-2.jpg"
    }
   ],
   "disp": "Todo 2027"
@@ -1605,6 +1489,74 @@
    }
   ],
   "disp": "Todo 2027"
+ },
+ {
+  "id": "OPP-TIBER100",
+  "cat": "muro",
+  "titulo": "Río Tíber 100 · Cuauhtémoc",
+  "ubic": "Río Tíber 100 · a 255 m del Ángel",
+  "medidas": "8 × 2 m · 7 × 5 m",
+  "imp": "alto",
+  "impMes": 8800000,
+  "aud": "Vehicular y peatonal · Reforma",
+  "obj": "Dos lonas en esquina, una sola marca",
+  "beneficio": "Dos lonas para una misma marca frente al tránsito de Río Tíber, a 255 m del Ángel de la Independencia. Impactos de la zona de 1 km: 5.2 M de personas y 3.6 M de vehículos al mes.",
+  "estatus": "disponible",
+  "campanas": [
+   "Lanzamientos",
+   "Buen Fin",
+   "Hot Sale"
+  ],
+  "foto": "assets/sitios/OPP-TIBER100.jpg",
+  "mockup": "Corona",
+  "dir": "Río Tíber 100, Cuauhtémoc, 06500, CDMX",
+  "lat": 19.429194,
+  "lng": -99.168574,
+  "zona": "Roma · Condesa · Reforma",
+  "specs": {
+   "material": "Lona impresa gran formato",
+   "vista": "Natural"
+  },
+  "interes": [
+   {
+    "n": "Sheraton María Isabel",
+    "m": 185
+   },
+   {
+    "n": "Cinemex Reforma Casa de Arte",
+    "m": 213
+   },
+   {
+    "n": "Ángel de la Independencia",
+    "m": 255
+   },
+   {
+    "n": "Cinépolis Diana",
+    "m": 485
+   },
+   {
+    "n": "St. Regis Mexico City",
+    "m": 559
+   },
+   {
+    "n": "Reforma 222",
+    "m": 710
+   }
+  ],
+  "fotos": [
+   {
+    "src": "assets/sitios/OPP-TIBER100-2.jpg",
+    "mockup": "Liverpool"
+   },
+   {
+    "src": "assets/sitios/OPP-TIBER100-3.jpg",
+    "mockup": "Nu"
+   },
+   {
+    "src": "assets/sitios/OPP-TIBER100-4.jpg",
+    "mockup": "Patrón"
+   }
+  ]
  },
  {
   "id": "OPP-I253A",
@@ -2786,67 +2738,6 @@
    }
   ],
   "disp": "Todo 2027"
- },
- {
-  "id": "OPP-R1386",
-  "cat": "muro",
-  "titulo": "Av. Revolución 1386 · Álvaro Obregón",
-  "ubic": "Av. Revolución 1386 · Álvaro Obregón",
-  "medidas": "Medidas por confirmar",
-  "imp": "medio",
-  "impMes": 3919350,
-  "aud": "Av. Revolución · Álvaro Obregón",
-  "obj": "Muro de gran formato sobre Av. Revolución",
-  "beneficio": "Fachada lateral completa de un edificio sobre Av. Revolución, visible desde el semáforo.",
-  "estatus": "disponible",
-  "campanas": [
-   "Buen Fin",
-   "Hot Sale",
-   "Lanzamientos"
-  ],
-  "foto": "assets/sitios/OPP-R1386.jpg",
-  "dir": "Av. Revolución 1386, Álvaro Obregón, 01020, CDMX",
-  "lat": 19.356781,
-  "lng": -99.189654,
-  "specs": {
-   "material": "Lona Mesh"
-  },
-  "zona": "Sur · Poniente",
-  "interes": [
-   {
-    "n": "Portal San Ángel",
-    "m": 469
-   },
-   {
-    "n": "Cinépolis Portal San Ángel",
-    "m": 486
-   },
-   {
-    "n": "Sears",
-    "m": 494
-   },
-   {
-    "n": "Metro Barranca del Muerto",
-    "m": 532
-   },
-   {
-    "n": "Plaza Inn",
-    "m": 587
-   },
-   {
-    "n": "Museo de Arte Carrillo Gil",
-    "m": 835
-   }
-  ],
-  "fotos": [
-   {
-    "src": "assets/sitios/OPP-R1386-2.jpg",
-    "mockup": "Telcel"
-   },
-   {
-    "src": "assets/sitios/OPP-R1386-3.jpg"
-   }
-  ]
  },
  {
   "id": "PANT-01",

@@ -404,7 +404,8 @@ let MAP=null, MARKERS={}, POPUP=null, mapReady=false, activeId=null;
 /* carrito: id → cuánto interesa (3, 2 o 1) */
 const NIVEL={3:'Me encanta',2:'Me interesa',1:'Tal vez'};
 const SEL=new Map(); let NOTA='';
-try{ (JSON.parse(localStorage.getItem('sc_sel')||'[]')).forEach(x=>Array.isArray(x)?SEL.set(x[0],NIVEL[x[1]]?x[1]:2):SEL.set(x,2));
+const JUNTOS={'OPP-MAC2150A':'OPP-MAC2150AB','OPP-MAC2150B':'OPP-MAC2150AB'}; // caras que ahora se ofrecen juntas
+try{ (JSON.parse(localStorage.getItem('sc_sel')||'[]')).forEach(x=>{ const [i,n]=Array.isArray(x)?x:[x,2], id=JUNTOS[i]||i; SEL.set(id,Math.max(SEL.get(id)||0,NIVEL[n]?n:2)); });
   NOTA=localStorage.getItem('sc_nota')||''; }catch(e){}
 function saveSel(){ try{ localStorage.setItem('sc_sel',JSON.stringify([...SEL])); localStorage.setItem('sc_nota',NOTA); }catch(e){} }
 
@@ -917,7 +918,7 @@ function showPane(p){
 }
 function openSheet(html){ const c=$('sheet-content'); c.dataset.cart=''; c.dataset.sitio=''; c.innerHTML=html;
   c.scrollTop=0; $('sheet-backdrop').classList.add('show'); $('sheet').classList.add('show'); }
-function abrirHash(){ const id=decodeURIComponent(location.hash.slice(1)); if(SITIOS.some(s=>s.id===id)) openSitio(id); }
+function abrirHash(){ const h=decodeURIComponent(location.hash.slice(1)), id=JUNTOS[h]||h; if(SITIOS.some(s=>s.id===id)) openSitio(id); }
 window.addEventListener('hashchange',abrirHash);
 function closeSheet(){ if(location.hash) history.replaceState(null,'',location.pathname+location.search);
    $('sheet-backdrop').classList.remove('show'); $('sheet').classList.remove('show'); }
