@@ -1507,8 +1507,8 @@
    "Buen Fin",
    "Hot Sale"
   ],
-  "foto": "assets/sitios/OPP-TIBER100-bc.jpg",
-  "mockup": "Beauty Creations",
+  "foto": "assets/sitios/OPP-TIBER100-esp.jpg",
+  "mockup": "Esperanza",
   "dir": "Río Tíber 100, Cuauhtémoc, 06500, CDMX",
   "lat": 19.429194,
   "lng": -99.168574,
@@ -1541,12 +1541,6 @@
    {
     "n": "Reforma 222",
     "m": 710
-   }
-  ],
-  "fotos": [
-   {
-    "src": "assets/sitios/OPP-TIBER100-esp.jpg",
-    "mockup": "Esperanza"
    }
   ]
  },

@@ -73,19 +73,19 @@
   },
   {
     "id": "v2",
-    "titulo": "Branding Sam's Club",
+    "titulo": "Walmart · Impresión e instalación",
     "dur": "",
-    "cat": "Sam's Club",
-    "desc": "Presencia de marca Sam's Club en punto de venta y ciudad.",
+    "cat": "Walmart",
+    "desc": "Del plotter a la camioneta: impresión e instalación del vinil de Walmart.",
     "mp4": "assets/videos/v2.mp4",
     "poster": "assets/videos/v2.jpg"
   },
   {
     "id": "v3",
-    "titulo": "Branding Bodega Aurrerá",
+    "titulo": "Walmart · Producción de flotilla",
     "dur": "",
-    "cat": "Bodega Aurrerá",
-    "desc": "Activación y branding Bodega Aurrerá.",
+    "cat": "Walmart",
+    "desc": "Proceso completo: impresión, preparación e instalación en camioneta Walmart.",
     "mp4": "assets/videos/v3.mp4",
     "poster": "assets/videos/v3.jpg"
   },
